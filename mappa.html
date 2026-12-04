@@ -269,6 +269,33 @@
       }
       #sidebar.open { transform: translateX(0); }
     }
+    body.embed-mode #sidebar,
+    body.embed-mode #mobile-sidebar-btn {
+      display: none !important;
+    }
+    #embed-toolbar {
+      display: none;
+      position: absolute;
+      bottom: 14px;
+      right: 12px;
+      z-index: 1100;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      box-shadow: var(--shadow-sm);
+      flex-wrap: wrap;
+    }
+    body.embed-mode #embed-toolbar {
+      display: flex;
+    }
+    #embed-toolbar input[type="range"] {
+      width: 78px;
+    }
   </style>
 </head>
 <body class="page-webgis">
@@ -303,6 +330,7 @@
       <div id="map" role="application" aria-label="Mappa WebGIS interattiva multistrato di Parma 2050"></div>
       <div id="swipe-handle" title="Trascina per confrontare lo strato superiore"><div id="swipe-knob">&harr;</div></div>
       <div id="feature-inspector"></div>
+      <div id="embed-toolbar" aria-label="Controlli mappa incorporata"></div>
     </div>
   </div>
 
@@ -311,6 +339,9 @@
     var DEFAULT_LAYER_IDS = ['a001', 'e002'];
     var GEOREF_PREFIX = 'parma2050_georef_';
     var FAMILY_PREFIX = 'parma2050_georef_family_';
+    var URL_PARAMS = new URLSearchParams(window.location.search);
+    var IS_EMBED = URL_PARAMS.get('embed') === '1';
+    var INIT_ZOOM = parseInt(URL_PARAMS.get('zoom') || '', 10);
 
     var map, canvasRenderer, swipePane;
     var catalogMaps = [];
@@ -322,6 +353,9 @@
     var swipePercent = 50;
 
     document.addEventListener('DOMContentLoaded', function() {
+      if (IS_EMBED) {
+        document.body.classList.add('embed-mode');
+      }
       initMap();
       loadCatalog();
       initSwipeDrag();
@@ -329,11 +363,13 @@
     });
 
     function initMap() {
+      var initialZoom = (!isNaN(INIT_ZOOM) && INIT_ZOOM >= 10 && INIT_ZOOM <= 19) ? INIT_ZOOM : 12;
       map = L.map('map', {
         center: PARMA_CENTER,
-        zoom: 12,
+        zoom: initialZoom,
         minZoom: 10,
-        maxZoom: 19
+        maxZoom: 19,
+        scrollWheelZoom: !IS_EMBED
       });
 
       canvasRenderer = L.canvas({ padding: 0.5 });
@@ -660,16 +696,42 @@
       listEl.innerHTML = html;
     }
 
+    function renderEmbedToolbar() {
+      var bar = document.getElementById('embed-toolbar');
+      if (!bar) return;
+      if (activeOrder.length === 0) {
+        bar.innerHTML = '';
+        return;
+      }
+      var id = activeOrder[activeOrder.length - 1];
+      var entry = loadedLayers[id];
+      if (!entry) return;
+      var m = entry.meta;
+      var rasterBtn = m.isVector
+        ? '<button class="mini-btn" onclick="toggleRasterOverlay(\'' + id + '\')">' +
+          (entry.showRaster ? 'Nascondi raster' : 'Mostra raster') + '</button>'
+        : '';
+      bar.innerHTML =
+        '<strong>' + m.code + '</strong>' +
+        '<input type="range" min="0.1" max="1" step="0.05" value="' + entry.opacity + '" oninput="setOpacity(\'' + id + '\', this.value)" title="Opacità" aria-label="Opacità strato">' +
+        rasterBtn +
+        '<button class="mini-btn" onclick="zoomToLayer(\'' + id + '\')">Zoom</button>';
+    }
+
     function syncUiAndUrl() {
       renderActiveList();
       // Sync checkboxes in catalog
       document.querySelectorAll('#catalog-list input[type="checkbox"]').forEach(function(cb) {
         cb.checked = activeOrder.indexOf(cb.getAttribute('data-id')) !== -1;
       });
-      var url = new URL(window.location.href);
-      if (activeOrder.length > 0) url.searchParams.set('layers', activeOrder.join(','));
-      else url.searchParams.delete('layers');
-      history.replaceState(null, '', url.toString());
+      if (IS_EMBED) {
+        renderEmbedToolbar();
+      } else {
+        var url = new URL(window.location.href);
+        if (activeOrder.length > 0) url.searchParams.set('layers', activeOrder.join(','));
+        else url.searchParams.delete('layers');
+        history.replaceState(null, '', url.toString());
+      }
 
       if (activeOrder.length < 2 && swipeActive) toggleSwipe();
       updateSwipeClip();
@@ -679,10 +741,11 @@
       var box = document.getElementById('feature-inspector');
       var fill = props.fill || 'Nessuno';
       var stroke = props.stroke || 'Nessuno';
+      var linkTarget = IS_EMBED ? ' target="_blank" rel="noopener"' : '';
       box.innerHTML = '<strong>' + meta.code + ' — ' + meta.title + '</strong><br>' +
         '<span class="swatch" style="background:' + (props.fill || 'transparent') + '"></span>Riempimento: ' + fill + '<br>' +
         '<span class="swatch" style="background:' + (props.stroke || 'transparent') + '"></span>Tratto: ' + stroke + '<br>' +
-        '<a href="' + meta.pageUrl + '" style="font-weight:700;">Apri scheda completa &rarr;</a>';
+        '<a href="' + meta.pageUrl + '"' + linkTarget + ' style="font-weight:700;">Apri scheda completa &rarr;</a>';
       box.style.display = 'block';
     }
 

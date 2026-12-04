@@ -941,6 +941,61 @@ details.catalog-group .doc-row:first-child {
 }
 
 /* ==========================================================================
+   Inline Interactive WebGIS Embeds (replaces static plate scans in prose)
+   ========================================================================== */
+
+figure.webgis-embed {
+  margin: 22px 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.webgis-embed-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 10px 14px;
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-style: normal;
+}
+
+.webgis-embed-title {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.webgis-embed-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.webgis-embed-frame {
+  width: 100%;
+  height: 540px;
+  max-height: 75vh;
+  border: 0;
+  display: block;
+  background: var(--surface-alt);
+}
+
+@media only screen and (max-width: 760px) {
+  .webgis-embed-frame {
+    height: 420px;
+  }
+}
+
+/* ==========================================================================
    Site Footer
    ========================================================================== */
 

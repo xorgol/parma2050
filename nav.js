@@ -1,4 +1,9 @@
 document.addEventListener("DOMContentLoaded", function() {
+    var urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get("embed") === "1") {
+        return;
+    }
+
     var rootPath = "./";
     var scripts = document.getElementsByTagName("script");
     for (var i = 0; i < scripts.length; i++) {
