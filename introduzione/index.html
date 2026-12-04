@@ -1269,30 +1269,19 @@
             maxZoom: 18
           });
 
-          // 1. Light background base map (CartoDB Light)
-          var light = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-            subdomains: 'abcd',
-            maxZoom: 20
-          });
-
-          // 2. OpenStreetMap Standard
-          var osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          // 1. OpenStreetMap Standard (Default)
+          var osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             maxZoom: 19,
-            attribution: '© OpenStreetMap contributors'
-          });
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          }).addTo(map);
 
-          // 3. Satellite Imagery (Esri)
+          // 2. Satellite Imagery (Esri)
           var satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{x}/{y}', {
             attribution: 'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community'
           });
 
-          // Set default base map
-          light.addTo(map);
-
           // Register base maps in layers control
           var baseMaps = {
-            "Mappa Chiara (CartoDB)": light,
             "OpenStreetMap": osm,
             "Mappa Satellitare (Esri)": satellite
           };

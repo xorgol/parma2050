@@ -253,17 +253,14 @@
       });
 
       mapOsm = L.map('map-osm').setView([44.8015, 10.3280], 12);
-      var light = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap &copy; CARTO', subdomains: 'abcd', maxZoom: 20
-      });
-      var osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      var osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap', maxZoom: 19
       });
       var sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{x}/{y}', {
         attribution: 'Tiles &copy; Esri', maxZoom: 19
       }).addTo(mapOsm);
 
-      L.control.layers({ 'Satellite (Esri)': sat, 'OpenStreetMap': osm, 'CartoDB Light': light }, null).addTo(mapOsm);
+      L.control.layers({ 'Satellite (Esri)': sat, 'OpenStreetMap': osm }, null).addTo(mapOsm);
 
       mapOsm.on('click', function(e) {
         if (pickState !== 'wait_osm' || !pendingPdfLatLng) return;
