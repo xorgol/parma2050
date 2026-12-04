@@ -9,17 +9,15 @@
   <script src="leaflet/leaflet.js"></script>
   <script src="nav.js"></script>
   <style>
-    * { box-sizing: border-box; }
-    body {
-      max-width: 100% !important;
-      margin: 0 !important;
-      padding: 0 !important;
+    body.page-webgis {
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
       display: flex;
       flex-direction: column;
       height: 100vh;
       overflow: hidden;
     }
-    .persistent-nav { margin-bottom: 0 !important; border-radius: 0 !important; flex-shrink: 0; }
     #webgis-shell {
       display: flex;
       flex: 1;
@@ -29,36 +27,32 @@
     #sidebar {
       width: 360px;
       max-width: 90vw;
-      background: #f6f8fb;
-      color: #1a2230;
-      border-right: 2px solid #334466;
+      background: var(--surface);
+      color: var(--ink);
+      border-right: 1px solid var(--border-strong);
       display: flex;
       flex-direction: column;
       overflow: hidden;
       flex-shrink: 0;
     }
-    #sidebar * { background-color: transparent; color: inherit; }
     .sb-head {
       padding: 12px 14px;
-      background: #eef2f8 !important;
-      border-bottom: 1px solid #cbd5e1;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
     }
     .sb-head h1 {
       font-size: 1.05rem;
       margin: 0 0 8px 0;
-      padding: 6px 8px;
-      background: #334466 !important;
-      color: #fff !important;
-      border-radius: 4px;
-      text-align: left;
+      padding: 0;
+      color: var(--brand);
     }
     #layer-search {
       width: 100%;
       padding: 7px 10px;
-      border: 1px solid #94a3b8;
-      border-radius: 4px;
-      background: #fff !important;
-      color: #111 !important;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
       font-size: 0.9rem;
     }
     .filter-row {
@@ -68,9 +62,9 @@
       flex-wrap: wrap;
     }
     .chip-btn {
-      border: 1px solid #334466;
-      background: #fff !important;
-      color: #334466 !important;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
       border-radius: 999px;
       padding: 3px 10px;
       font-size: 0.78rem;
@@ -78,13 +72,14 @@
       cursor: pointer;
     }
     .chip-btn.active {
-      background: #334466 !important;
-      color: #fff !important;
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
     }
     #active-panel {
       padding: 10px 14px;
-      background: #e6eef8 !important;
-      border-bottom: 1px solid #cbd5e1;
+      background: var(--brand-soft);
+      border-bottom: 1px solid var(--border);
       max-height: 34%;
       overflow-y: auto;
     }
@@ -97,9 +92,9 @@
       margin-bottom: 6px;
     }
     .active-item {
-      background: #fff !important;
-      border: 1px solid #cbd5e1;
-      border-left: 4px solid #1c6b48;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
       border-radius: 4px;
       padding: 6px 8px;
       margin-bottom: 6px;
@@ -119,16 +114,16 @@
       flex-wrap: wrap;
     }
     .mini-btn {
-      border: 1px solid #64748b;
-      background: #f1f5f9 !important;
-      color: #1e293b !important;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--ink);
       border-radius: 3px;
       padding: 2px 6px;
       font-size: 0.72rem;
       cursor: pointer;
       text-decoration: none;
     }
-    .mini-btn:hover { background: #e2e8f0 !important; }
+    .mini-btn:hover { background: var(--border); text-decoration: none; }
     #catalog-list {
       flex: 1;
       overflow-y: auto;
@@ -136,22 +131,23 @@
     }
     details.sec-group {
       margin-bottom: 8px;
-      border: 1px solid #cbd5e1;
-      border-radius: 4px;
-      background: #fff !important;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      overflow: hidden;
     }
     details.sec-group summary {
       cursor: pointer;
       padding: 8px 10px;
       font-weight: 700;
       font-size: 0.86rem;
-      background: #edf2f7 !important;
+      background: var(--surface-alt);
     }
     .layer-row {
       display: flex;
       flex-direction: column;
       padding: 7px 10px;
-      border-top: 1px solid #e2e8f0;
+      border-top: 1px solid var(--border);
       font-size: 0.84rem;
     }
     .layer-row label {
@@ -176,24 +172,23 @@
       border-radius: 3px;
       font-weight: 700;
       font-size: 0.7rem;
-      color: #fff !important;
-      background: #475569 !important;
+      color: #ffffff;
+      background: var(--ink-muted);
     }
-    .tag-vec { background: #1c6b48 !important; }
-    .tag-cal { background: #b45309 !important; }
+    .tag-vec { background: var(--accent); }
+    .tag-cal { background: var(--warn); }
     #map-stage {
       flex: 1;
       position: relative;
       min-width: 0;
-      background: #e9eef3;
+      background: var(--surface-alt);
     }
     #map {
       width: 100%;
       height: 100%;
       background: #ffffff;
     }
-    #map * { background-color: transparent; }
-    .leaflet-control, .leaflet-control * { background-color: initial; color: #111; }
+    .leaflet-control, .leaflet-control * { color: #111; }
     .leaflet-control-layers, .leaflet-bar a { background-color: #fff !important; color: #111 !important; }
     #mobile-sidebar-btn {
       display: none;
@@ -201,10 +196,10 @@
       top: 10px;
       left: 52px;
       z-index: 1200;
-      background: #334466 !important;
-      color: #fff !important;
+      background: var(--brand);
+      color: #fff;
       border: 2px solid #fff;
-      border-radius: 4px;
+      border-radius: var(--radius-sm);
       padding: 6px 12px;
       font-weight: 700;
       cursor: pointer;
@@ -214,17 +209,16 @@
       bottom: 18px;
       left: 14px;
       z-index: 1100;
-      background: rgba(255, 255, 255, 0.95) !important;
-      color: #111 !important;
-      border: 2px solid #334466;
-      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.96);
+      color: #111;
+      border: 1px solid var(--brand);
+      border-radius: var(--radius-sm);
       padding: 10px 14px;
       max-width: 340px;
       font-size: 0.85rem;
       display: none;
-      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+      box-shadow: var(--shadow-md);
     }
-    #feature-inspector * { background: transparent !important; color: #111 !important; }
     .swatch {
       display: inline-block;
       width: 14px;
@@ -240,7 +234,7 @@
       top: 0;
       bottom: 0;
       width: 4px;
-      background: #d97706 !important;
+      background: #d97706;
       z-index: 1150;
       cursor: ew-resize;
     }
@@ -252,8 +246,8 @@
       height: 36px;
       margin-top: -18px;
       border-radius: 50%;
-      background: #d97706 !important;
-      color: #fff !important;
+      background: #d97706;
+      color: #fff;
       font-weight: 900;
       display: flex;
       align-items: center;
@@ -275,21 +269,9 @@
       }
       #sidebar.open { transform: translateX(0); }
     }
-    @media (prefers-color-scheme: dark) {
-      #sidebar { background: #121722; color: #e2e8f0; border-right-color: #334466; }
-      .sb-head { background: #192130 !important; border-bottom-color: #2d3748; }
-      #layer-search { background: #0d111a !important; color: #f8fafc !important; border-color: #475569; }
-      #active-panel { background: #172030 !important; border-bottom-color: #2d3748; }
-      .active-item, details.sec-group { background: #1a2232 !important; border-color: #334155; }
-      details.sec-group summary { background: #222c40 !important; }
-      .layer-row { border-top-color: #2d3748; }
-      .chip-btn { background: #1e293b !important; color: #e2e8f0 !important; border-color: #64748b; }
-      .chip-btn.active { background: #3b82f6 !important; color: #fff !important; }
-      .mini-btn { background: #243044 !important; color: #e2e8f0 !important; border-color: #475569; }
-    }
   </style>
 </head>
-<body>
+<body class="page-webgis">
   <div id="webgis-shell">
     <aside id="sidebar" aria-label="Controllo strati WebGIS">
       <div class="sb-head">

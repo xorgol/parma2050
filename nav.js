@@ -13,6 +13,9 @@ document.addEventListener("DOMContentLoaded", function() {
     nav.className = "persistent-nav";
     nav.setAttribute("aria-label", "Navigazione principale");
 
+    var inner = document.createElement("div");
+    inner.className = "nav-inner";
+
     // Top row: brand, WebGIS CTA, section jump selector, mobile menu toggle
     var topRow = document.createElement("div");
     topRow.className = "nav-top";
@@ -23,6 +26,11 @@ document.addEventListener("DOMContentLoaded", function() {
     brandLink.href = rootPath + "index.html";
     brandLink.textContent = "Parma 2050";
     brandDiv.appendChild(brandLink);
+
+    var brandTag = document.createElement("span");
+    brandTag.className = "nav-brand-tag";
+    brandTag.textContent = "PUG PR050";
+    brandDiv.appendChild(brandTag);
     topRow.appendChild(brandDiv);
 
     var actionsDiv = document.createElement("div");
@@ -34,14 +42,19 @@ document.addEventListener("DOMContentLoaded", function() {
     webgisLink.textContent = "Mappa WebGIS";
     actionsDiv.appendChild(webgisLink);
 
-    // Build "In questa pagina..." selector if headings exist
-    var headers = document.querySelectorAll("main h2, main h3, main h4, article h2, article h3, article h4, body > h2, body > h3");
+    // Build "In questa pagina..." selector skipping chrome and TOC containers
+    var headers = document.querySelectorAll("main h2, main h3, article h2, article h3");
     var pageLinks = [];
     headers.forEach(function(header, index) {
-        if (header.closest("nav") || header.closest("header") || header.closest("#dati-accessibili") || header.closest("#mappa-sezione")) {
+        if (
+            header.closest("nav") ||
+            header.closest("header") ||
+            header.closest("#dati-accessibili") ||
+            header.closest("#mappa-sezione")
+        ) {
             return;
         }
-        var text = header.textContent.trim();
+        var text = header.textContent.replace(/\s+/g, " ").trim();
         if (!text) return;
         var id = header.getAttribute("id");
         if (!id) {
@@ -63,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
         pageLinks.forEach(function(link) {
             var option = document.createElement("option");
-            option.text = link.text.length > 32 ? link.text.substring(0, 29) + "..." : link.text;
+            option.text = link.text.length > 34 ? link.text.substring(0, 31) + "..." : link.text;
             option.value = "#" + link.id;
             select.add(option);
         });
@@ -78,7 +91,7 @@ document.addEventListener("DOMContentLoaded", function() {
     toggleBtn.className = "nav-toggle";
     toggleBtn.type = "button";
     toggleBtn.setAttribute("aria-label", "Apri o chiudi menu");
-    toggleBtn.textContent = "☰ Menu";
+    toggleBtn.textContent = "Menu";
     toggleBtn.onclick = function() {
         var menu = document.getElementById("navMenu");
         if (menu) menu.classList.toggle("active");
@@ -86,10 +99,11 @@ document.addEventListener("DOMContentLoaded", function() {
     actionsDiv.appendChild(toggleBtn);
 
     topRow.appendChild(actionsDiv);
-    nav.appendChild(topRow);
+    inner.appendChild(topRow);
 
-    // Second row: wrapping section links
+    // Second row: section navigation tabs
     var sections = [
+        { label: "Home", path: "index.html", match: "__ROOT__" },
         { label: "Introduzione", path: "introduzione/index.html", match: "/introduzione/" },
         { label: "Temi", path: "temi/index.html", match: "/temi/" },
         { label: "Vision", path: "vision/index.html", match: "/vision/" },
@@ -103,6 +117,7 @@ document.addEventListener("DOMContentLoaded", function() {
     ];
 
     var currentPath = window.location.pathname;
+    var isHome = rootPath === "./" && (currentPath.endsWith("/") || currentPath.endsWith("/index.html"));
     var linksRow = document.createElement("div");
     linksRow.className = "nav-links-row";
     linksRow.id = "navMenu";
@@ -111,12 +126,30 @@ document.addEventListener("DOMContentLoaded", function() {
         var a = document.createElement("a");
         a.href = rootPath + sec.path;
         a.textContent = sec.label;
-        if (currentPath.indexOf(sec.match) !== -1) {
+        var active = sec.match === "__ROOT__" ? isHome : currentPath.indexOf(sec.match) !== -1;
+        if (active) {
             a.className = "nav-active";
         }
         linksRow.appendChild(a);
     });
 
-    nav.appendChild(linksRow);
+    inner.appendChild(linksRow);
+    nav.appendChild(inner);
     document.body.insertBefore(nav, document.body.firstChild);
+
+    // Append clean shared footer on non-WebGIS pages when missing
+    var isWebGis = document.body.classList.contains("page-webgis") || currentPath.endsWith("/mappa.html");
+    if (!isWebGis && !document.querySelector("body > footer")) {
+        var footer = document.createElement("footer");
+        footer.className = "site-footer";
+        footer.innerHTML =
+            '<span><strong>Parma 2050 (non ufficiale)</strong> — Documenti ufficiali del PUG PR050 accessibili sul web.</span>' +
+            '<div class="site-footer-links">' +
+            '<a href="' + rootPath + 'index.html">Indice</a>' +
+            '<a href="' + rootPath + 'mappa.html">Mappa WebGIS</a>' +
+            '<a href="' + rootPath + 'colophon.html">Colophon</a>' +
+            '<a href="https://pianificazioneterritoriale.comune.parma.it/ADOZIONE-PUG-PR050.aspx">Archivio Comune di Parma</a>' +
+            '</div>';
+        document.body.appendChild(footer);
+    }
 });

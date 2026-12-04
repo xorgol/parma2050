@@ -9,34 +9,56 @@
   <script src="../../../leaflet/leaflet.js"></script>
   <script src="../../../nav.js"></script>
   <style>
-    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
-    .sheet-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; padding: 10px; background: #f4f6fa; border-left: 4px solid #346; }
-    #map { width: 100%; height: 76vh; min-height: 500px; border: 2px solid #346; background: #f8f9fa; }
-    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 7px 12px; font-size: 14px; cursor: pointer; border-radius: 4px; font-weight: 600; }
-    .accessibility-btn:hover { background-color: #234; }
-    @media (prefers-color-scheme: dark) {
-      .sheet-bar { background: #161b26; color: #eee; }
-      #map { background: #1a1d24; }
+    .sheet-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 12px 0;
+      padding: 12px 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand);
+      border-radius: var(--radius-sm);
+    }
+    #sheet-select {
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+    #map {
+      width: 100%;
+      height: 74vh;
+      min-height: 500px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      background: var(--surface-alt);
+      box-shadow: var(--shadow-sm);
     }
   </style>
 </head>
-<body>
-  <header>
+<body class="page-map">
+  <header class="doc-header">
     <p class="doc-breadcrumb">
       <a href="../../../index.html">Home</a> &rsaquo;
       <a href="../index.html">Allegato C — Microzonazione Sismica</a> &rsaquo;
       <strong>C006 (MS2 A6)</strong>
     </p>
     <h1>MS2 — Velocità delle onde di taglio VS (Tavole 1-7)</h1>
-    <p><strong>C006 (MS2 A6)</strong> &mdash; Scala 1:10.000 / 1:25.000 &mdash; 7 tavole</p>
+    <div class="doc-meta">
+      <strong>Elaborato ufficiale:</strong> C006 (MS2 A6) &mdash; Scala 1:10.000 / 1:25.000 &mdash; 7 tavole
+    </div>
   </header>
   <main>
     <div class="sheet-bar">
-      <button class="accessibility-btn" onclick="stepSheet(-1)">&laquo; Precedente</button>
+      <button class="btn" type="button" onclick="stepSheet(-1)">&laquo; Precedente</button>
       <label for="sheet-select"><strong>Tavola:</strong></label>
       <select id="sheet-select" onchange="loadSheet(parseInt(this.value, 10))"></select>
-      <button class="accessibility-btn" onclick="stepSheet(1)">Successiva &raquo;</button>
-      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+      <button class="btn" type="button" onclick="stepSheet(1)">Successiva &raquo;</button>
+      <button class="btn btn-secondary" type="button" onclick="toggleContrast()">Alto Contrasto</button>
     </div>
     <div id="map" role="img" aria-label="Visualizzatore tavole MS2 — Velocità delle onde di taglio VS (Tavole 1-7)"></div>
   </main>
