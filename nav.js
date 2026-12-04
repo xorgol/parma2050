@@ -44,17 +44,22 @@ document.addEventListener("DOMContentLoaded", function() {
     var siteSection = document.createElement("div");
     siteSection.className = "nav-section";
     siteSection.innerHTML = '<span class="nav-section-title">Site:</span>' +
+        '<a href="' + rootPath + 'mappa.html"><strong>Mappa WebGIS</strong></a>' +
+        '<a href="' + rootPath + 'georef_tool.html">Georeferenzia</a>' +
         '<a href="' + rootPath + 'introduzione/index.html">Introduzione</a>' +
         '<a href="' + rootPath + 'temi/index.html">Temi</a>' +
         '<a href="' + rootPath + 'vision/index.html">Vision</a>' +
         '<a href="' + rootPath + 'scenari/index.html">Scenari</a>' +
+        '<a href="' + rootPath + 'schemi/index.html">Schemi</a>' +
         '<a href="' + rootPath + 'atlante/index.html">Atlante</a>' +
         '<a href="' + rootPath + 'disciplina/index.html">Disciplina</a>' +
-        '<a href="' + rootPath + 'valsat/index.html">VALSAT</a>';
+        '<a href="' + rootPath + 'vincoli/index.html">Vincoli</a>' +
+        '<a href="' + rootPath + 'valsat/index.html">VALSAT</a>' +
+        '<a href="' + rootPath + 'controdeduzioni/index.html">Controdeduzioni</a>';
     menuDiv.appendChild(siteSection);
     
     // 3. Scan the page headings to build a dynamic "Jump to section" drop-down
-    var headers = document.querySelectorAll("main h2, main h3, main h4, body > h2, body > h3");
+    var headers = document.querySelectorAll("main h2, main h3, main h4, article h2, article h3, article h4, body > h2, body > h3");
     var pageLinks = [];
     headers.forEach(function(header, index) {
         // Skip headers inside navigation elements, page footers, or maps

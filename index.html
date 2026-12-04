@@ -5,17 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="shome.css" media="all" />
     <title>Parma 2050 - sito non ufficiale!</title>
-      <script src="../nav.js"></script>
+    <script src="nav.js"></script>
+    <style>
+      .hero-tools {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 18px 0;
+        padding: 14px;
+        background: #eef4fa;
+        border-left: 4px solid #1c6b48;
+        border-radius: 6px;
+      }
+      .hero-btn {
+        background: #1c6b48;
+        color: #fff !important;
+        padding: 10px 16px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .hero-btn.secondary {
+        background: #334466;
+      }
+      @media (prefers-color-scheme: dark) {
+        .hero-tools { background: #141c28; }
+      }
+    </style>
   </head>
   <body>
-    <!-- <nav>
-      <div id="contents">
-        <ul>
-          <li><a href="#intro">Introduzione</a></li>
-          <li><a href="#indice">Indice</a></li>
-        </ul>
-      </div>
-    </nav> -->
     <main>
       <h1 id="intro">Parma 2050 - sito non ufficiale!</h1>
       <p>
@@ -23,244 +41,252 @@
         <a href="https://web.archive.org/web/20250321040149/https://www.parma2050.eu/">www.parma2050.eu</a>.
       </p>
       <p>
-        Purtroppo ha grossi limiti di accessibilità, e in gran parte si
-        limitava a riprodurre i PDF, addirittura
-        <a
-          href="https://web.archive.org/web/20241107100631/https://www.parma2050.eu/introduzione-approccio-metodologico-leggere-il-piano-pr050/"
-          >come immagini sgranate</a
-        >, del tutto inapprocciabile per chi ha problemi visivi. Per questo ho
-        creato questa versione alternativa, che riproduce i contenuti dei PDF
-        ufficiali sul web, senza dover scaricare file.
+        Purtroppo ha grossi limiti di accessibilità, e in gran parte si limitava a riprodurre i PDF
+        come immagini sgranate, poco adatte alla consultazione da cellulare o con screen reader.
+        Questo sito converte tutti gli elaborati ufficiali del PUG PR050 in pagine web statiche
+        leggere, accessibili e complete di mappe vettoriali interattive.
       </p>
 
-      <p>
-        I PDF ufficiali <strong>erano</strong> disponibili
-        <a
-          href="https://ssl.comune.parma.it/RicercaAtti/Pages/Ricerca.aspx?tipo=DGC&anno=2023&numero=241"
-          >sull'archivio degli atti</a
-        >
-        del Comune di Parma, ma sono decine di file, e in tutto sono più di un
-        gigabyte, decisamente infattibile per chi tenta la consultazione da
-        cellulare. Temo che i cittadini con a disposizione solo il cellulare non
-        siano così pochi.
-        <br />
-      </p>
+      <div class="hero-tools">
+        <a class="hero-btn" href="mappa.html">🗺️ Apri Mappa WebGIS Multistrato (Confronta tutte le mappe)</a>
+        <a class="hero-btn secondary" href="georef_tool.html">🎯 Strumento di Georeferenziazione (Punti di Controllo)</a>
+      </div>
+
       <p class="update">
-        <strong>Ricontrollando nel 2025</strong>, l'indirizzo è cambiato, quello
-        che funziona è:
-        <a
-          href="https://atti.comune.parma.it/AttiVisualizzatore/visualizza/delibera/900362"
-          >https://atti.comune.parma.it/AttiVisualizzatore/visualizza/delibera/900362</a
-        >
-        <br />
-
-        Con la delibera
-        <a
-          href="https://atti.comune.parma.it/AttiVisualizzatore/download/delibera/3031307?fId=3043270"
-          >N. GC-94-2025 DEL 19/03/2025</a
-        >
-        il PUG è stato adottato. <br />La documentazione aggiornata dovrebbe
-        essere quella linkata in questo articolo:
-        <a
-          href="https://pianificazioneterritoriale.comune.parma.it/ADOZIONE-PUG-PR050.aspx"
-          >https://pianificazioneterritoriale.comune.parma.it/ADOZIONE-PUG-PR050.aspx</a
-        >
+        <strong>Stato del Piano:</strong> Con la delibera
+        <a href="https://atti.comune.parma.it/AttiVisualizzatore/download/delibera/3031307?fId=3043270">N. GC-94-2025 DEL 19/03/2025</a>
+        il PUG PR050 è stato adottato. La documentazione ufficiale è raccolta nell'archivio comunale
+        (<a href="https://pianificazioneterritoriale.comune.parma.it/ADOZIONE-PUG-PR050.aspx">Adozione PUG PR050</a>).
       </p>
 
+      <h2 id="indice">Indice Completo degli Elaborati (PUG PR050)</h2>
       <p>
-        Intendo rendere disponibili tutte le mappe e le carte in modalità
-        dinamica (lo si potrebbe chiamare un WebGIS, in gergo), consentendo
-        all'utente di selezionare e manipolare quali dati sono visualizzati, e
-        consentendo quindi giustapposizioni e confronti. Essendo il materiale
-        messo a disposizione in raster mi sto limitando a georeferenziarlo con
-        <a href="https://qgis.org">QGIS</a> e renderlo disponibile sotto forma di
-        <a href="temi/#QCcarte">mappe Leaflet interattive su questo sito.</a>
-      </p>
-
-      <p>
-        Il testo presenta inoltre molte sigle e molti termini specifici del
-        contesto architettonico e urbanistico. Intendo inserire spiegazioni
-        appropriate utilizzando, ad esempio, i
-        <abbr title="(più propriamente un elemento)">tag</abbr>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr"
-          >abbr</a
-        >.
-      </p>
-
-      <p>
-        Il Piano Urbanistico Generale è stato
-        <a
-          href="https://www.comune.parma.it/pianificazioneterritoriale/PUG-Assunzione.aspx"
-          >"assunto"</a
-        >
-        dalla Giunta Comunale con l'atto n.241 del 12 luglio 2023. Dal 30 agosto
-        è disponibile un servizio online per inviare osservazioni sul sito del
-        comune:
-        <a
-          href="https://comuneparma.elixforms.it/rwe2/module_preview.jsp?MODULE_TAG=PUG"
-          >https://comuneparma.elixforms.it/rwe2/module_preview.jsp?MODULE_TAG=PUG</a
-        >.
-      </p>
-
-      <p>
-        Trattandosi di documentazione pubblica dovrebbe essere priva di diritto
-        d'autore, almeno moralmente, un po' come le foto della NASA. Nei PDF c'è
-        invece la seguente dicitura:
-      </p>
-      <blockquote>
-        I testi e le immagini presenti in questo dossier sono da intendersi solo
-        ed esclusivamente ad uso del progetto “Parma 2050” e base di discussione
-        in ambito di redazione del Piano Urbanistico Generale di Parma.
-      </blockquote>
-      <p>
-        Questo sito vuole essere una conversione in un formato più accessibile,
-        fatta per senso civico proprio per aiutare il processo partecipativo.
-        Credo quindi di non far nulla di male nel riprodurre questo materiale.
-      </p>
-
-      <h2 id="indice">Indice</h2>
-      <p>
-        La conversione in sito web è iniziata il 2023-08-03. Ultimo
-        aggiornamento il 2023-09-08. Il processo di conversione non è ancora
-        ultimato, come evidenziato dalle voci dell'indice prive di link.
+        Struttura allineata all'<em>Elenco elaborati costituenti il PUG PR050</em> ufficiale:
       </p>
 
       <ol>
         <li>
+          <a href="introduzione/index.html"><strong>Allegato A — Introduzione Generale</strong></a>
           <ul>
-            <li><a href="introduzione">Introduzione</a></li>
-            <li><a href="introduzione/#premessa">Premessa</a></li>
-            <li><a href="introduzione/#introPUG">Introduzione al PUG</a></li>
-            <li><a href="introduzione/#metodo">Approccio metodologico</a></li>
-            <li>
-              <a href="introduzione/#territorio"
-                >Il territorio e la città: il caso Parma</a
-              >
-            </li>
-            <li>
-              <a href="introduzione/#leggeRegionale"
-                >Note a margine della legge regionale 24/17</a
-              >
-            </li>
-            <li>
-              <a href="introduzione/#struttura"
-                >La struttura del piano e la sua rappresentazione</a
-              >
-            </li>
+            <li><a href="introduzione/index.html#premessa">Premessa e Introduzione al PUG (A001)</a></li>
+            <li><a href="introduzione/index.html#territorio">Il territorio e Perimetro TU georeferenziato</a> (<a href="mappa.html?layers=a001">WebGIS</a>)</li>
+            <li><a href="introduzione/index.html#struttura">La struttura del piano e la sua rappresentazione</a></li>
+            <li><a href="colophon.html">Colophon e gruppo di lavoro</a></li>
           </ul>
         </li>
         <li>
-          <a
-            href="https://www.comune.parma.it/pianificazioneterritoriale/news/2023-07-12/PUG-PR050-ASSUNZIONE.aspx"
-            >Assunzione PUG_PR050</a
-          >
-        </li>
-        <li>
+          <a href="temi/index.html"><strong>Allegato B — Quadro Conoscitivo (Temi)</strong></a>
           <ul>
-            <li><a href="temi/">Temi</a></li>
-            <li>
-              <a href="temi/QC"
-                >Quadro Conoscitivo (QC): temi e il progetto partecipativo e
-                dell'ascolto</a
-              >
-            </li>
-            <li>
-              <a href="temi/indagine">Indagine socio-economica e demografica</a
-              >⚠
-            </li>
-            <li><a href="temi/bilancio/">Bilancio dei servizi e dotazioni</a></li>
-            <li><a href="temi/#QCcarte">Quadro Conoscitivo (QC) - Elaborazioni cartografiche (Mappe)</a></li>
-            <li>Microzonazione sismica</li>
-            <li>Tavole dei Vincoli e Schede</li>
+            <li><a href="temi/QC/index.html">B001 (QC.TM.1.0.1) — I Temi e il Progetto partecipativo e dell&#x27;ascolto</a></li>
+            <li><a href="temi/indagine/index.html">B002 (QC.TM.1.0.2) — Indagine socio-economica e demografica</a></li>
+            <li><a href="temi/bilancio/index.html">B003 (QC.TM.1.0.3) — Bilancio dei servizi e delle dotazioni</a></li>
+            <li><a href="temi/territorio/index.html">QC.TM.1.1 — La città e il territorio</a> (<a href="mappa.html?layers=b004">WebGIS</a>)</li>
+            <li><a href="temi/tessuti/index.html">QC.TM.1.1.1 — Analisi storica dei tessuti urbani</a> (<a href="mappa.html?layers=b005">WebGIS</a>)</li>
+            <li><a href="temi/censimento_edifici/index.html">QC.TM.1.1.2 — Censimento storico degli edifici</a> (<a href="mappa.html?layers=b006">WebGIS</a>)</li>
+            <li><a href="temi/mobilita/index.html">QC.TM.1.2 — La città e la mobilità</a> (<a href="mappa.html?layers=b007">WebGIS</a>)</li>
+            <li><a href="temi/agricoltura/index.html">QC.TM.1.3 — La città e l&#x27;agricoltura</a> (<a href="mappa.html?layers=b008">WebGIS</a>)</li>
+            <li><a href="temi/lavoro/index.html">QC.TM.1.4 — La città e il lavoro</a> (<a href="mappa.html?layers=b009">WebGIS</a>)</li>
+            <li><a href="temi/cultura/index.html">QC.TM.1.5 — La città e la cultura</a> (<a href="mappa.html?layers=b010">WebGIS</a>)</li>
+            <li><a href="temi/scuola/index.html">QC.TM.1.6 — La città e la scuola</a> (<a href="mappa.html?layers=b011">WebGIS</a>)</li>
+            <li><a href="temi/scuola_pop/index.html">QC.TM.1.6.1 — Fabbisogno scolastico — Popolazione residente</a> (<a href="mappa.html?layers=b012">WebGIS</a>)</li>
+            <li><a href="temi/scuola_nido/index.html">QC.TM.1.6.2 — Fabbisogno scolastico — 0-3 anni</a> (<a href="mappa.html?layers=b013">WebGIS</a>)</li>
+            <li><a href="temi/scuola_materna/index.html">QC.TM.1.6.3 — Fabbisogno scolastico — 3-6 anni</a> (<a href="mappa.html?layers=b014">WebGIS</a>)</li>
+            <li><a href="temi/scuola_elementare/index.html">QC.TM.1.6.4 — Fabbisogno scolastico — 6-11 anni</a> (<a href="mappa.html?layers=b015">WebGIS</a>)</li>
+            <li><a href="temi/scuola_media/index.html">QC.TM.1.6.5 — Fabbisogno scolastico — 11-15 anni</a> (<a href="mappa.html?layers=b016">WebGIS</a>)</li>
+            <li><a href="temi/sport/index.html">QC.TM.1.7 — La città e lo sport</a> (<a href="mappa.html?layers=b017">WebGIS</a>)</li>
+            <li><a href="temi/salute/index.html">QC.TM.1.8 — La città, la salute e la cura</a> (<a href="mappa.html?layers=b018">WebGIS</a>)</li>
+            <li><a href="temi/verde/index.html">QC.TM.1.9 — La città e il verde</a> (<a href="mappa.html?layers=b019">WebGIS</a>)</li>
+            <li><a href="temi/comunita/index.html">QC.TM.1.10 — La città e la comunità</a> (<a href="mappa.html?layers=b020">WebGIS</a>)</li>
+            <li><a href="temi/casa/index.html">QC.TM.1.11 — La città e la casa</a> (<a href="mappa.html?layers=b021">WebGIS</a>)</li>
+            <li><a href="temi/sostenibilita/index.html">QC.TM.1.12 — La città e la sostenibilità</a> (<a href="mappa.html?layers=b022">WebGIS</a>)</li>
           </ul>
         </li>
         <li>
-          <a href="vision/"><strong>Vision e Obiettivi</strong></a>
+          <a href="temi/microzonazione/index.html"><strong>Allegato C — Microzonazione Sismica (MS2, MS3) e CLE</strong></a>
           <ul>
-            <li><a href="vision/">La Vision e gli Obiettivi del Piano</a></li>
-            <li>VS - Elaborazioni cartografiche</li>
+            <li><a href="temi/microzonazione/c001_relazione_ms2/index.html">C001 (MS2 A1) — Microzonazione Sismica II Livello — Relazione Illustrativa</a></li>
+            <li><a href="temi/microzonazione/c011_relazione_cle/index.html">C011 (CLE B1) — Condizione Limite per l&#x27;Emergenza — Relazione Illustrativa</a></li>
+            <li><a href="temi/microzonazione/c015_schede_cle/index.html">C015 (CLE B5) — CLE — Schede degli elementi essenziali (Indice e sintesi)</a></li>
+            <li><a href="temi/microzonazione/c119_relazione_ms3/index.html">C119 (MS3 24) — Microzonazione Sismica III Livello — Relazione Illustrativa</a></li>
+            <li><a href="temi/microzonazione/c120_indirizzi_sismici/index.html">C120 (MS3 25) — Indirizzi per la riduzione del rischio sismico</a></li>
+            <li><a href="temi/microzonazione/c121_relazione_geologica/index.html">C121 (RG) — Aspetti correlati alla Relazione Geologica</a></li>
+            <li><a href="temi/microzonazione/c012_cle_generale/index.html">C012 (CLE B2) — CLE — Tavola Generale</a> (<a href="mappa.html?layers=c012">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c013_cle_ms/index.html">C013 (CLE B3) — Carta di sovrapposizione CLE / MS</a> (<a href="mappa.html?layers=c013">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c002_ms2_indagini/index.html">C002 (MS2 A2) — MS2 — Carta delle indagini (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c003_ms2_geologica/index.html">C003 (MS2 A3) — MS2 — Carta geologico-tecnica (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c004_ms2_frequenze/index.html">C004 (MS2 A4) — MS2 — Carta delle frequenze naturali (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c005_ms2_mops/index.html">C005 (MS2 A5) — MS2 — Carta delle MOPS (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c006_ms2_vs/index.html">C006 (MS2 A6) — MS2 — Velocità delle onde di taglio VS (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c007_ms2_fapga/index.html">C007 (MS2 A7) — MS2 — Microzonazione sismica FAPGA (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c008_ms2_fasi1/index.html">C008 (MS2 A8) — MS2 — Microzonazione sismica FASI1 (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c009_ms2_fasi2/index.html">C009 (MS2 A9) — MS2 — Microzonazione sismica FASI2 (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c010_ms2_fasi3/index.html">C010 (MS2 A10) — MS2 — Microzonazione sismica FASI3 (Tavole 1-7)</a></li>
+            <li><a href="temi/microzonazione/c014_cle_dettaglio/index.html">C014 (CLE B4) — CLE — Edifici strategici e aree di emergenza (20 tavole)</a></li>
+            <li><a href="temi/microzonazione/c016_ms3_indagini/index.html">C016 (MS3 1) — MS3 — Carta delle indagini</a> (<a href="mappa.html?layers=c016">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c022_ms3_frequenze/index.html">C022 (MS3 2) — MS3 — Carta delle frequenze naturali</a> (<a href="mappa.html?layers=c022">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c028_ms3_effetti/index.html">C028 (MS3 3) — MS3 — Aree suscettibili di effetti locali</a> (<a href="mappa.html?layers=c028">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c034_ms3_vs/index.html">C034 (MS3 4) — MS3 — Velocità onde di taglio S (VS)</a> (<a href="mappa.html?layers=c034">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c040_ms3_fapga/index.html">C040 (MS3 5) — MS3 — Microzonazione sismica FAPGA</a> (<a href="mappa.html?layers=c040">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c046_ms3_fasa_01_05/index.html">C046 (MS3 6) — MS3 — Microzonazione FASA 0.1-0.5s</a> (<a href="mappa.html?layers=c046">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c052_ms3_fasa_04_08/index.html">C052 (MS3 7) — MS3 — Microzonazione FASA 0.4-0.8s</a> (<a href="mappa.html?layers=c052">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c058_ms3_fasa_07_11/index.html">C058 (MS3 8) — MS3 — Microzonazione FASA 0.7-1.1s</a> (<a href="mappa.html?layers=c058">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c064_ms3_fasa_05_15/index.html">C064 (MS3 9) — MS3 — Microzonazione FASA 0.5-1.5s</a> (<a href="mappa.html?layers=c064">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c070_ms3_fhsi_01_05/index.html">C070 (MS3 10) — MS3 — Microzonazione FHSI 0.1-0.5s</a> (<a href="mappa.html?layers=c070">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c076_ms3_fhsi_05_10/index.html">C076 (MS3 11) — MS3 — Microzonazione FHSI 0.5-1.0s</a> (<a href="mappa.html?layers=c076">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c082_ms3_fhsi_05_15/index.html">C082 (MS3 12) — MS3 — Microzonazione FHSI 0.5-1.5s</a> (<a href="mappa.html?layers=c082">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c088_ms3_hsm/index.html">C088 (MS3 13) — MS3 — Microzonazione HSM</a> (<a href="mappa.html?layers=c088">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c094_ms3_h_04_08/index.html">C094 (MS3 14) — MS3 — Microzonazione H 0.4-0.8s</a> (<a href="mappa.html?layers=c094">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c100_ms3_h_07_11/index.html">C100 (MS3 15) — MS3 — Microzonazione H 0.7-1.1s</a> (<a href="mappa.html?layers=c100">WebGIS</a>)</li>
+            <li><a href="temi/microzonazione/c106_ms3_h_05_15/index.html">C106 (MS3 16) — MS3 — Microzonazione H 0.5-1.5s</a> (<a href="mappa.html?layers=c106">WebGIS</a>)</li>
           </ul>
         </li>
         <li>
-          <a href="scenari/"><strong>Scenari e Strategie</strong></a>
+          <a href="vision/index.html"><strong>Allegato D — Quadro Conoscitivo Diagnostico (Vision)</strong></a>
           <ul>
-            <li><a href="scenari/">Strategie e Azioni (E001)</a></li>
-            <li><a href="scenari/vector_map.html" style="font-weight: bold; color: #148;">Mappa Vettoriale di Confronto (Multistrato)</a></li>
-            <li><a href="scenari/alta_capacita/">Scenario 1: "Alta capacità" (E002)</a></li>
-            <li><a href="scenari/productive_city/">Scenario 2: "Città produttiva" (E003)</a></li>
-            <li><a href="scenari/eco_city/">Scenario 3: "Ecocittà" (E004)</a></li>
-            <li><a href="scenari/citta_parco/">Scenario 4: "Città-Parco" (E005)</a></li>
-            <li><a href="scenari/living_parma/">Scenario 5: "Living" Parma (E006)</a></li>
-            <li><a href="scenari/superparma/">Scenario 6: "Super Parma" (E007)</a></li>
-            <li><a href="scenari/natura_espansiva/">Scenario 7: "Natura espansiva" (E008)</a></li>
+            <li><a href="vision/d001_qc_obiettivi/index.html">D001 (QC.VS.2.0) — Il Quadro Conoscitivo e gli Obiettivi del Piano</a></li>
+            <li><a href="vision/d005_opere_incongrue/index.html">D005 (QC.VS.2.1.3) — Schedatura delle opere incongrue</a></li>
+            <li><a href="vision/d008_registro_edifici_dismessi/index.html">D008 (QC.VS.2.2.2) — Registro edifici e aree dismesse — Relazione e schede</a></li>
+            <li><a href="vision/d021_ina_casa/index.html">D021 (QC.VS.2.5.3) — Censimento Quartieri INA CASA (Schede)</a></li>
+            <li><a href="vision/d002_biodiversita/index.html">D002 (QC.VS.2.1) — Parma città della biodiversità</a> (<a href="mappa.html?layers=d002">WebGIS</a>)</li>
+            <li><a href="vision/d003_sistema_acque/index.html">D003 (QC.VS.2.1.1) — Sistema delle acque</a> (<a href="mappa.html?layers=d003">WebGIS</a>)</li>
+            <li><a href="vision/d004_densita_arborea/index.html">D004 (QC.VS.2.1.2) — Densità arborea in ambito urbano</a> (<a href="mappa.html?layers=d004">WebGIS</a>)</li>
+            <li><a href="vision/d006_policentrica/index.html">D006 (QC.VS.2.2) — Parma città policentrica e dei quartieri</a> (<a href="mappa.html?layers=d006">WebGIS</a>)</li>
+            <li><a href="vision/d007_edifici_dismessi/index.html">D007 (QC.VS.2.2.1) — Edifici dismessi</a> (<a href="mappa.html?layers=d007">WebGIS</a>)</li>
+            <li><a href="vision/d009_copertura_suolo/index.html">D009 (QC.VS.2.2.3) — Densità di occupazione e copertura del suolo</a> (<a href="mappa.html?layers=d009">WebGIS</a>)</li>
+            <li><a href="vision/d010_intensita_urbana/index.html">D010 (QC.VS.2.2.4) — Intensità urbana</a> (<a href="mappa.html?layers=d010">WebGIS</a>)</li>
+            <li><a href="vision/d011_altezza_edifici/index.html">D011 (QC.VS.2.2.5) — Altezza media degli edifici</a> (<a href="mappa.html?layers=d011">WebGIS</a>)</li>
+            <li><a href="vision/d012_tessuti_25k/index.html">D012 (QC.VS.2.2.6) — Tessuti urbani e forme aperte (1:25.000)</a> (<a href="mappa.html?layers=d012">WebGIS</a>)</li>
+            <li><a href="vision/d013_tessuti_10k/index.html">D013 (QC.VS.2.2.7) — Tessuti urbani e forme aperte (1:10.000)</a> (<a href="mappa.html?layers=d013">WebGIS</a>)</li>
+            <li><a href="vision/d014_mobilita/index.html">D014 (QC.VS.2.3) — Parma città della mobilità condivisa e sostenibile</a> (<a href="mappa.html?layers=d014">WebGIS</a>)</li>
+            <li><a href="vision/d015_accessibilita_tpl/index.html">D015 (QC.VS.2.3.1) — Accessibilità alle fermate TPL</a> (<a href="mappa.html?layers=d015">WebGIS</a>)</li>
+            <li><a href="vision/d016_densita_tpl/index.html">D016 (QC.VS.2.3.2) — Densità delle fermate TPL</a> (<a href="mappa.html?layers=d016">WebGIS</a>)</li>
+            <li><a href="vision/d017_cultura/index.html">D017 (QC.VS.2.4) — Parma città della cultura e conoscenza diffusa</a> (<a href="mappa.html?layers=d017">WebGIS</a>)</li>
+            <li><a href="vision/d018_qualita_abitare/index.html">D018 (QC.VS.2.5) — Parma città della qualità dell&#x27;abitare</a> (<a href="mappa.html?layers=d018">WebGIS</a>)</li>
+            <li><a href="vision/d019_densita_residenziale/index.html">D019 (QC.VS.2.5.1) — Densità tessuti residenziali (1:10.000)</a> (<a href="mappa.html?layers=d019">WebGIS</a>)</li>
+            <li><a href="vision/d020_edilizia_popolare/index.html">D020 (QC.VS.2.5.2) — Censimento edilizia popolare 1855-1973</a> (<a href="mappa.html?layers=d020">WebGIS</a>)</li>
+            <li><a href="vision/d022_sviluppo/index.html">D022 (QC.VS.2.6) — Parma città dello sviluppo e delle opportunità</a> (<a href="mappa.html?layers=d022">WebGIS</a>)</li>
+            <li><a href="vision/d023_agricoltura/index.html">D023 (QC.VS.2.7) — Parma città dell&#x27;agricoltura sostenibile</a> (<a href="mappa.html?layers=d023">WebGIS</a>)</li>
+            <li><a href="vision/d024_cibo/index.html">D024 (QC.VS.2.8) — Parma città del cibo e alimentazione sostenibile</a> (<a href="mappa.html?layers=d024">WebGIS</a>)</li>
+            <li><a href="vision/d025_energia/index.html">D025 (QC.VS.2.9) — Parma città dell&#x27;energia rinnovabile</a> (<a href="mappa.html?layers=d025">WebGIS</a>)</li>
+            <li><a href="vision/d026_inclusiva/index.html">D026 (QC.VS.2.10) — Parma città inclusiva e del benessere</a> (<a href="mappa.html?layers=d026">WebGIS</a>)</li>
+            <li><a href="vision/d027_popolazione_verde/index.html">D027 (QC.VS.2.10.1) — Densità di popolazione e aree verdi</a> (<a href="mappa.html?layers=d027">WebGIS</a>)</li>
+            <li><a href="vision/d028_delimitazione_tu/index.html">D028 (QC.VS.2.11) — Delimitazione del perimetro del Territorio Urbanizzato (53 tavole)</a></li>
           </ul>
         </li>
         <li>
-          <a href="atlante/"><strong>Atlante del Piano</strong></a>
+          <a href="scenari/index.html"><strong>Allegato E — SQUEA: Scenari e Strategie</strong></a>
           <ul>
-            <li><a href="atlante/">Atlante - Strategia Operativa (Prima parte - G001)</a></li>
-            <li><a href="atlante/">Atlante - Strategie Locali (Seconda parte - G002)</a></li>
-            <li><a href="atlante/">Atlante - Geografie della Trasformazione (Terza parte - G003)</a></li>
-            <li><a href="atlante/">Atlante - Progetti Strategici (Quarta parte - G004)</a></li>
+            <li><a href="scenari/vector_map.html"><strong>Confronto Vettoriale Rapido dei 7 Scenari</strong></a></li>
+            <li><a href="scenari/macro_strategie/index.html">E001 (ST.SC.3) — Macro Strategie e Azioni</a></li>
+            <li><a href="scenari/alta_capacita/index.html">E002 (ST.SC.3.1) — Scenario 1: Parma Alta Capacità</a> (<a href="mappa.html?layers=e002">WebGIS</a>)</li>
+            <li><a href="scenari/productive_city/index.html">E003 (ST.SC.3.2) — Scenario 2: Parma Productive City</a> (<a href="mappa.html?layers=e003">WebGIS</a>)</li>
+            <li><a href="scenari/eco_city/index.html">E004 (ST.SC.3.3) — Scenario 3: Parma Eco-City</a> (<a href="mappa.html?layers=e004">WebGIS</a>)</li>
+            <li><a href="scenari/citta_parco/index.html">E005 (ST.SC.3.4) — Scenario 4: Parma Città-Parco</a> (<a href="mappa.html?layers=e005">WebGIS</a>)</li>
+            <li><a href="scenari/living_parma/index.html">E006 (ST.SC.3.5) — Scenario 5: Living Parma</a> (<a href="mappa.html?layers=e006">WebGIS</a>)</li>
+            <li><a href="scenari/superparma/index.html">E007 (ST.SC.3.6) — Scenario 6: SuperParma</a> (<a href="mappa.html?layers=e007">WebGIS</a>)</li>
+            <li><a href="scenari/natura_espansiva/index.html">E008 (ST.SC.3.7) — Scenario 7: Natura Espansiva</a> (<a href="mappa.html?layers=e008">WebGIS</a>)</li>
           </ul>
         </li>
         <li>
-          <a href="temi/"><strong>QC - Elaborazioni cartografiche (Mappe)</strong></a>
+          <a href="schemi/index.html"><strong>Allegato F — SQUEA: Schemi di Assetto Strategico</strong></a>
           <ul>
-            <li><a href="temi/territorio/">La città e il territorio (QC.TM.1.1)</a></li>
-            <li><a href="temi/tessuti/">Analisi storica dei tessuti (QC.TM.1.1.1)</a></li>
-            <li><a href="temi/censimento_edifici/">Censimento storico degli edifici (QC.TM.1.1.2)</a></li>
-            <li><a href="temi/mobilita/">La città e la mobilità (QC.TM.1.2)</a></li>
-            <li><a href="temi/agricoltura/">La città e l'agricoltura (QC.TM.1.3)</a></li>
-            <li><a href="temi/lavoro/">La città e il lavoro (QC.TM.1.4)</a></li>
-            <li><a href="temi/cultura/">La città e la cultura (QC.TM.1.5)</a></li>
-            <li><a href="temi/scuola/">La città e la scuola (QC.TM.1.6)</a></li>
-            <li>
-              Analisi fabbisogno scolastico:
-              <ul>
-                <li><a href="temi/scuola_pop/">Popolazione residente (QC.TM.1.6.1)</a></li>
-                <li><a href="temi/scuola_nido/">Concentrazione 0-3 anni (QC.TM.1.6.2)</a></li>
-                <li><a href="temi/scuola_materna/">Concentrazione 3-6 anni (QC.TM.1.6.3)</a></li>
-                <li><a href="temi/scuola_elementare/">Concentrazione 6-11 anni (QC.TM.1.6.4)</a></li>
-                <li><a href="temi/scuola_media/">Concentrazione 11-15 anni (QC.TM.1.6.5)</a></li>
-              </ul>
-            </li>
-            <li><a href="temi/sport/">La città e lo sport (QC.TM.1.7)</a></li>
-            <li><a href="temi/salute/">La città la salute e la cura (QC.TM.1.8)</a></li>
-            <li><a href="temi/verde/">La città e il verde (QC.TM.1.9)</a></li>
-            <li><a href="temi/comunita/">La città e la comunità (QC.TM.1.10)</a></li>
-            <li><a href="temi/casa/">La città e la casa (QC.TM.1.11)</a></li>
-            <li><a href="temi/sostenibilita/">La città e la sostenibilità (QC.TM.1.12)</a></li>
-            <li><a href="temi/QC/">Segnalazioni e contributi del percorso partecipativo</a></li>
+            <li><a href="schemi/f001_assetto_strutturale/index.html">F001 (ST.SAS.4.2.1) — Schema di assetto strategico strutturale</a> (<a href="mappa.html?layers=f001">WebGIS</a>)</li>
+            <li><a href="schemi/f002_trasformazioni/index.html">F002 (ST.SAS.4.2.2) — Schema di assetto strategico delle trasformazioni</a> (<a href="mappa.html?layers=f002">WebGIS</a>)</li>
+            <li><a href="schemi/f003_correlazioni_servizi/index.html">F003 (ST.SAS.4.2.3) — Schema di assetto strategico delle correlazioni e dei servizi</a> (<a href="mappa.html?layers=f003">WebGIS</a>)</li>
           </ul>
         </li>
         <li>
-          <a href="disciplina/"><strong>Disciplina del Piano</strong></a>
+          <a href="atlante/index.html"><strong>Allegato G — SQUEA: Atlante del Piano (Parti 1-4)</strong></a>
           <ul>
-            <li><a href="disciplina/metodologia.html">Elementi metodologici della Disciplina (DE)</a></li>
-            <li>Disciplina del piano Legenda (D0)</li>
-            <li>Disciplina elaborati cartografici (D1)</li>
-            <li>Disciplina del centro storico (D2)</li>
-            <li>
-              Disciplina e Strategia: Incentivi e/o limitazioni transitorie (D3)
-            </li>
-            <li>Disciplina Normativa (DN)</li>
-            <li>Disciplina Normativa Schede PCC (DNa)</li>
+            <li><a href="atlante/g001/index.html">G001 — Atlante Parte 1 — Strategia Operativa</a></li>
+            <li><a href="atlante/g002/index.html">G002 — Atlante Parte 2 — Strategie Locali</a></li>
+            <li><a href="atlante/g003/index.html">G003 — Atlante Parte 3 — Geografie della Trasformazione</a></li>
+            <li><a href="atlante/g004/index.html">G004 — Atlante Parte 4 — Progetti Strategici</a></li>
           </ul>
         </li>
         <li>
-          <a href="valsat/"><strong>VALSAT (Valutazione Ambientale)</strong></a>
+          <a href="disciplina/index.html"><strong>Allegato H — Carta e Disciplina del Piano</strong></a>
           <ul>
-            <li>Documento di VALSAT (Prima parte - L001)</li>
-            <li>Documento di VALSAT (Seconda parte - L002)</li>
-            <li><a href="valsat/sintesi.html">Sintesi non tecnica (L005)</a></li>
-            <li>Studio di incidenza (L006)</li>
-            <li>Schede unità territoriali (L004)</li>
-            <li>Requisiti prestazionali (L003)</li>
-            <li>Elaborazioni cartografiche (L007-L033)</li>
+            <li><a href="disciplina/metodologia.html">H001 (DE) — Elementi metodologici della Disciplina</a></li>
+            <li><a href="disciplina/h002_normativa/index.html">H002 (DN) — Indirizzi e Disposizioni Normative (Emendato)</a></li>
+            <li><a href="disciplina/h003_schede_normative/index.html">H003 (DN_A) — Allegato A — Schede normative</a></li>
+            <li><a href="disciplina/h004_legenda/index.html">H004 (D0) — Disciplina — Legenda</a></li>
+            <li><a href="disciplina/d1_fogli/index.html">H005-H055 (D1) — Disciplina da Foglio 1 a Foglio 51 (51 tavole 1:5.000)</a></li>
+            <li><a href="disciplina/d2_centro_storico/index.html">H056 (D2) — Centro storico del capoluogo e centri storici minori</a> (<a href="mappa.html?layers=h056">WebGIS</a>)</li>
+            <li><a href="disciplina/d3_incentivi/index.html">H057 (D3) — Disciplina e Strategia: Incentivi e/o limitazioni transitorie</a> (<a href="mappa.html?layers=h057">WebGIS</a>)</li>
+            <li><a href="disciplina/d4_coefficienti/index.html">H058 (D4) — Coefficienti di sviluppo insediativo nei lotti liberi</a> (<a href="mappa.html?layers=h058">WebGIS</a>)</li>
           </ul>
         </li>
-        <li><a href="colophon.html">Colophon</a></li>
+        <li>
+          <a href="vincoli/index.html"><strong>Allegato I — Tavola dei Vincoli e Schede</strong></a>
+          <ul>
+            <li><a href="vincoli/i001_tv1a_legenda/index.html">I001 (TV_1A Legenda) — Tutele e Vincoli Ambientali — Legenda</a></li>
+            <li><a href="vincoli/i015_tv1b_legenda/index.html">I015 (TV_1B Legenda) — Tutele e Vincoli Idraulici — Legenda</a></li>
+            <li><a href="vincoli/i029_tv2_legenda/index.html">I029 (TV_2 Legenda) — Tutele e Vincoli Edificato Storico — Legenda</a></li>
+            <li><a href="vincoli/i043_tv3_legenda/index.html">I043 (TV_3 Legenda) — Rispetti e Limiti all&#x27;Edificabilità — Legenda</a></li>
+            <li><a href="vincoli/i057_tv4_legenda/index.html">I057 (TV_4 Legenda) — Persistenze del Paesaggio Storico — Legenda</a></li>
+            <li><a href="vincoli/i071_scheda_vincoli/index.html">I071 (TV_5) — Tavola dei Vincoli — Scheda dei Vincoli</a></li>
+            <li><a href="vincoli/i072_all1_art142c/index.html">I072 (TV_5_1) — Scheda Vincoli All. 1 — Aree escluse art. 142 c.1 lett. c</a></li>
+            <li><a href="vincoli/i073_all2_art142g/index.html">I073 (TV_5_2) — Scheda Vincoli All. 2 — Aree escluse art. 142 c.1 lett. g</a></li>
+            <li><a href="vincoli/i002_tv1a_ambientali/index.html">I002 (TV_1A) — Tutele e Vincoli Ambientali</a> (<a href="mappa.html?layers=i002">WebGIS</a>)</li>
+            <li><a href="vincoli/i016_tv1b_idraulici/index.html">I016 (TV_1B) — Tutele e Vincoli Idraulici</a> (<a href="mappa.html?layers=i016">WebGIS</a>)</li>
+            <li><a href="vincoli/i030_tv2_edificato_storico/index.html">I030 (TV_2) — Tutele e Vincoli dell&#x27;Edificato Storico</a> (<a href="mappa.html?layers=i030">WebGIS</a>)</li>
+            <li><a href="vincoli/i044_tv3_rispetti/index.html">I044 (TV_3) — Rispetti e Limiti all&#x27;Edificabilità dei Suoli</a> (<a href="mappa.html?layers=i044">WebGIS</a>)</li>
+            <li><a href="vincoli/i058_tv4_paesaggio/index.html">I058 (TV_4) — Persistenze del Paesaggio Storico</a> (<a href="mappa.html?layers=i058">WebGIS</a>)</li>
+            <li><a href="vincoli/i074_tve_espropriativo/index.html">I074 (TV_E) — Aree soggette a vincolo espropriativo</a> (<a href="mappa.html?layers=i074">WebGIS</a>)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="valsat/index.html"><strong>Allegato L — VALSAT (Valutazione Ambientale Strategica)</strong></a>
+          <ul>
+            <li><a href="valsat/l001_documento_parte1/index.html">L001 (VST.6.0 p.1) — Documento di VALSAT — Parte 1</a></li>
+            <li><a href="valsat/l002_documento_parte2/index.html">L002 (VST.6.0 p.2) — Documento di VALSAT — Parte 2</a></li>
+            <li><a href="valsat/l003_requisiti_prestazionali/index.html">L003 (VST.6.0.1) — Allegato 1 — Requisiti prestazionali</a></li>
+            <li><a href="valsat/l004_schede_unita_territoriali/index.html">L004 (VST.6.0.2) — Allegato 2 — Schede Unità Territoriali</a></li>
+            <li><a href="valsat/l006_studio_incidenza/index.html">L006 (VST.6.0.4) — Studio di incidenza (VIncA)</a></li>
+            <li><a href="valsat/sintesi.html">L005 (VST.6.0.3) — Sintesi non tecnica del Documento di VALSAT</a></li>
+            <li><a href="valsat/l007_struttura_ecosistemica/index.html">L007 (VST.6.1) — Sintesi struttura ecosistemica</a> (<a href="mappa.html?layers=l007">WebGIS</a>)</li>
+            <li><a href="valsat/l008_valore_naturalistico/index.html">L008 (VST.6.2) — Valore naturalistico e rete ecologica</a> (<a href="mappa.html?layers=l008">WebGIS</a>)</li>
+            <li><a href="valsat/l009_ecosistemica_urbana/index.html">L009 (VST.6.3) — Struttura ecosistemica urbana</a> (<a href="mappa.html?layers=l009">WebGIS</a>)</li>
+            <li><a href="valsat/l010_servizi_ecosistemici/index.html">L010 (VST.6.4) — Servizi ecosistemici (4 tavole 1:50.000)</a> (<a href="mappa.html?layers=l010">WebGIS</a>)</li>
+            <li><a href="valsat/l011_servizi_suoli/index.html">L011 (VST.6.5) — Servizi ecosistemici dei suoli (1:50.000)</a> (<a href="mappa.html?layers=l011">WebGIS</a>)</li>
+            <li><a href="valsat/l012_sistema_acque/index.html">L012 (VST.6.6) — Sistema delle acque</a> (<a href="mappa.html?layers=l012">WebGIS</a>)</li>
+            <li><a href="valsat/l013_uso_suolo/index.html">L013 (VST.6.7) — Uso del suolo</a> (<a href="mappa.html?layers=l013">WebGIS</a>)</li>
+            <li><a href="valsat/l014_consumo_suolo/index.html">L014 (VST.6.8) — Consumo di suolo</a> (<a href="mappa.html?layers=l014">WebGIS</a>)</li>
+            <li><a href="valsat/l015_territorio_rurale/index.html">L015 (VST.6.9) — Territorio rurale</a> (<a href="mappa.html?layers=l015">WebGIS</a>)</li>
+            <li><a href="valsat/l016_benessere_sicurezza/index.html">L016 (VST.6.10) — Benessere e sicurezza territoriale</a> (<a href="mappa.html?layers=l016">WebGIS</a>)</li>
+            <li><a href="valsat/l017_microclima/index.html">L017 (VST.6.11) — Microclima: albedo e permeabilità (1:50.000)</a> (<a href="mappa.html?layers=l017">WebGIS</a>)</li>
+            <li><a href="valsat/l018_acqua_reflui/index.html">L018 (VST.6.12) — Ciclo dell&#x27;acqua: reflui</a> (<a href="mappa.html?layers=l018">WebGIS</a>)</li>
+            <li><a href="valsat/l019_acqua_potabile/index.html">L019 (VST.6.13) — Ciclo dell&#x27;acqua: risorsa potabile</a> (<a href="mappa.html?layers=l019">WebGIS</a>)</li>
+            <li><a href="valsat/l020_elettromagnetico/index.html">L020 (VST.6.14) — Inquinamento elettromagnetico</a> (<a href="mappa.html?layers=l020">WebGIS</a>)</li>
+            <li><a href="valsat/l021_acustico/index.html">L021 (VST.6.15) — Inquinamento acustico</a> (<a href="mappa.html?layers=l021">WebGIS</a>)</li>
+            <li><a href="valsat/l022_interferenze_produttivo/index.html">L022 (VST.6.16) — Interferenze con il sistema produttivo</a> (<a href="mappa.html?layers=l022">WebGIS</a>)</li>
+            <li><a href="valsat/l023_paesaggio_storico/index.html">L023 (VST.6.17) — Paesaggio storico-culturale</a> (<a href="mappa.html?layers=l023">WebGIS</a>)</li>
+            <li><a href="valsat/l024_green_infrastructure/index.html">L024 (VST.6.18) — Elementi per la Green Infrastructure</a> (<a href="mappa.html?layers=l024">WebGIS</a>)</li>
+            <li><a href="valsat/l025_sintesi_struttura/index.html">L025 (VST.6.19) — Sintesi interpretativa: struttura</a> (<a href="mappa.html?layers=l025">WebGIS</a>)</li>
+            <li><a href="valsat/l026_sintesi_valore/index.html">L026 (VST.6.20) — Sintesi interpretativa: valore</a> (<a href="mappa.html?layers=l026">WebGIS</a>)</li>
+            <li><a href="valsat/l027_sintesi_criticita/index.html">L027 (VST.6.21) — Sintesi interpretativa: criticità</a> (<a href="mappa.html?layers=l027">WebGIS</a>)</li>
+            <li><a href="valsat/l028_condizionamenti_ecosistema/index.html">L028 (VST.6.22a) — Quadro condizionamenti: struttura ecosistemica</a> (<a href="mappa.html?layers=l028">WebGIS</a>)</li>
+            <li><a href="valsat/l029_condizionamenti_ecosistema_dettaglio/index.html">L029 (VST.6.22b) — Quadro condizionamenti: struttura ecosistemica dettaglio</a> (<a href="mappa.html?layers=l029">WebGIS</a>)</li>
+            <li><a href="valsat/l030_condizionamenti_benessere/index.html">L030 (VST.6.23) — Quadro condizionamenti: benessere e sicurezza</a> (<a href="mappa.html?layers=l030">WebGIS</a>)</li>
+            <li><a href="valsat/l031_condizionamenti_qualita/index.html">L031 (VST.6.24a) — Quadro condizionamenti: qualità urbana</a> (<a href="mappa.html?layers=l031">WebGIS</a>)</li>
+            <li><a href="valsat/l032_condizionamenti_qualita_rit/index.html">L032 (VST.6.24b) — Quadro condizionamenti: qualità urbana RIT</a> (<a href="mappa.html?layers=l032">WebGIS</a>)</li>
+            <li><a href="valsat/l033_requisiti_prestazionali/index.html">L033 (VST.6.25a) — Tavola dei requisiti prestazionali</a> (<a href="mappa.html?layers=l033">WebGIS</a>)</li>
+            <li><a href="valsat/l034_requisiti_dettaglio/index.html">L034 (VST.6.25b) — Tavola dei requisiti prestazionali dettaglio</a> (<a href="mappa.html?layers=l034">WebGIS</a>)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="controdeduzioni/index.html"><strong>Allegati EC — Elaborati Controdeduttivi</strong></a>
+          <ul>
+            <li><a href="controdeduzioni/ec00_dichiarazione_sintesi/index.html">EC00 (0.00) — Dichiarazione di sintesi (Art. 46 L.R. 24/2017)</a></li>
+            <li><a href="controdeduzioni/ec01_relazione_controdeduttiva/index.html">EC01 (0.01) — Relazione controdeduttiva ed elenco osservazioni</a></li>
+            <li><a href="controdeduzioni/ec03_osservazioni_privati/index.html">EC03 (0.03) — Osservazioni privati: proposta controdeduttiva</a></li>
+            <li><a href="controdeduzioni/ec04_modifiche_normative/index.html">EC04 (0.04) — Modifiche normative Indirizzi e Disposizioni Normative</a></li>
+            <li><a href="controdeduzioni/ec05_osservazioni_complesse/index.html">EC05 (0.05) — Osservazioni complesse di Enti, Ordini e Associazioni</a></li>
+            <li><a href="controdeduzioni/ec02_1_osservazioni_nord/index.html">EC02.1 (0.02.1) — Localizzazione cartografica osservazioni — Nord</a> (<a href="mappa.html?layers=ec02_1">WebGIS</a>)</li>
+            <li><a href="controdeduzioni/ec02_2_osservazioni_sud/index.html">EC02.2 (0.02.2) — Localizzazione cartografica osservazioni — Sud</a> (<a href="mappa.html?layers=ec02_2">WebGIS</a>)</li>
+          </ul>
+        </li>
       </ol>
     </main>
   </body>

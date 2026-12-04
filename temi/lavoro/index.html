@@ -81,6 +81,8 @@
 
         <div id="map" role="img" aria-label="Mappa interattiva per La città e il lavoro (QC.TM.1.4). I dettagli testuali ed i comuni limitrofi sono elencati nella legenda sottostante."></div>
         
+        <a class="accessibility-btn" style="text-decoration:none; margin-right:8px; background-color:#1c6b48;" href="../../mappa.html?layers=b009">Confronta nella Mappa WebGIS</a>
+        <a class="accessibility-btn" style="text-decoration:none; margin-right:8px;" href="../../georef_tool.html?map=b009">Georeferenzia</a>
         <button class="accessibility-btn" onclick="toggleContrast()">Attiva/Disattiva Alto Contrasto Mappa</button>
       </section>
 
@@ -119,11 +121,18 @@
       var bounds = [[0, 0], [imgH, imgW]];
       
       // Load the image overlay
-      var imageOverlay = L.imageOverlay('lavoro.png', bounds).addTo(map);
+      var imageOverlay = L.imageOverlay('lavoro.webp', bounds).addTo(map);
 
       // Center and fit the image within the window bounds
       map.fitBounds(bounds);
       map.setMaxBounds(bounds);
+      fetch('vectors.geojson').then(function(r){ return r.json(); }).then(function(data){
+        var vLayer = L.geoJSON(data, { style: function(f){
+          var p = f.properties || {};
+          return { fillColor: p.fill || p.stroke || '#8855aa', fillOpacity: p.fill ? 0.55 : 0, color: p.stroke || p.fill || '#8855aa', weight: Math.max(1, p.w || 1.5), opacity: 0.85 };
+        }}).addTo(map);
+        L.control.layers(null, { 'Tavola Raster': imageOverlay, 'Dati Vettoriali (GeoJSON)': vLayer }, { collapsed: false }).addTo(map);
+      }).catch(function(){});
 
       // Function to toggle high contrast mode for visually impaired users
       var contrastActive = false;

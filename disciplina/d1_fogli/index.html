@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disciplina da Foglio 1 a Foglio 51 (51 tavole 1:5.000) — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    .sheet-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; padding: 10px; background: #f4f6fa; border-left: 4px solid #346; }
+    #map { width: 100%; height: 76vh; min-height: 500px; border: 2px solid #346; background: #f8f9fa; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 7px 12px; font-size: 14px; cursor: pointer; border-radius: 4px; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    @media (prefers-color-scheme: dark) {
+      .sheet-bar { background: #161b26; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato H — Disciplina</a> &rsaquo;
+      <strong>H005-H055 (D1)</strong>
+    </p>
+    <h1>Disciplina da Foglio 1 a Foglio 51 (51 tavole 1:5.000)</h1>
+    <p><strong>H005-H055 (D1)</strong> &mdash; Scala 1:5.000 &mdash; 51 tavole</p>
+  </header>
+  <main>
+    <div class="sheet-bar">
+      <button class="accessibility-btn" onclick="stepSheet(-1)">&laquo; Precedente</button>
+      <label for="sheet-select"><strong>Tavola:</strong></label>
+      <select id="sheet-select" onchange="loadSheet(parseInt(this.value, 10))"></select>
+      <button class="accessibility-btn" onclick="stepSheet(1)">Successiva &raquo;</button>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+    <div id="map" role="img" aria-label="Visualizzatore tavole Disciplina da Foglio 1 a Foglio 51 (51 tavole 1:5.000)"></div>
+  </main>
+  <script>
+    var sheets = [{"label":"Tavola 1 / 51","file":"sheets/sheet_001.webp","w":2384.2,"h":1683.8},{"label":"Tavola 2 / 51","file":"sheets/sheet_002.webp","w":2384.2,"h":1683.8},{"label":"Tavola 3 / 51","file":"sheets/sheet_003.webp","w":2384.2,"h":1683.8},{"label":"Tavola 4 / 51","file":"sheets/sheet_004.webp","w":2384.2,"h":1683.8},{"label":"Tavola 5 / 51","file":"sheets/sheet_005.webp","w":2384.2,"h":1683.8},{"label":"Tavola 6 / 51","file":"sheets/sheet_006.webp","w":2384.2,"h":1683.8},{"label":"Tavola 7 / 51","file":"sheets/sheet_007.webp","w":2384.2,"h":1683.8},{"label":"Tavola 8 / 51","file":"sheets/sheet_008.webp","w":2384.2,"h":1683.8},{"label":"Tavola 9 / 51","file":"sheets/sheet_009.webp","w":2384.2,"h":1683.8},{"label":"Tavola 10 / 51","file":"sheets/sheet_010.webp","w":2384.2,"h":1683.8},{"label":"Tavola 11 / 51","file":"sheets/sheet_011.webp","w":2384.2,"h":1683.8},{"label":"Tavola 12 / 51","file":"sheets/sheet_012.webp","w":2384.2,"h":1683.8},{"label":"Tavola 13 / 51","file":"sheets/sheet_013.webp","w":2384.2,"h":1683.8},{"label":"Tavola 14 / 51","file":"sheets/sheet_014.webp","w":2384.2,"h":1683.8},{"label":"Tavola 15 / 51","file":"sheets/sheet_015.webp","w":2384.2,"h":1683.8},{"label":"Tavola 16 / 51","file":"sheets/sheet_016.webp","w":2384.2,"h":1683.8},{"label":"Tavola 17 / 51","file":"sheets/sheet_017.webp","w":2384.2,"h":1683.8},{"label":"Tavola 18 / 51","file":"sheets/sheet_018.webp","w":2384.2,"h":1683.8},{"label":"Tavola 19 / 51","file":"sheets/sheet_019.webp","w":2384.2,"h":1683.8},{"label":"Tavola 20 / 51","file":"sheets/sheet_020.webp","w":2384.2,"h":1683.8},{"label":"Tavola 21 / 51","file":"sheets/sheet_021.webp","w":2384.2,"h":1683.8},{"label":"Tavola 22 / 51","file":"sheets/sheet_022.webp","w":2384.2,"h":1683.8},{"label":"Tavola 23 / 51","file":"sheets/sheet_023.webp","w":2384.2,"h":1683.8},{"label":"Tavola 24 / 51","file":"sheets/sheet_024.webp","w":2384.2,"h":1683.8},{"label":"Tavola 25 / 51","file":"sheets/sheet_025.webp","w":2384.2,"h":1683.8},{"label":"Tavola 26 / 51","file":"sheets/sheet_026.webp","w":2384.2,"h":1683.8},{"label":"Tavola 27 / 51","file":"sheets/sheet_027.webp","w":2384.2,"h":1683.8},{"label":"Tavola 28 / 51","file":"sheets/sheet_028.webp","w":2384.2,"h":1683.8},{"label":"Tavola 29 / 51","file":"sheets/sheet_029.webp","w":2384.2,"h":1683.8},{"label":"Tavola 30 / 51","file":"sheets/sheet_030.webp","w":2384.2,"h":1683.8},{"label":"Tavola 31 / 51","file":"sheets/sheet_031.webp","w":2384.2,"h":1683.8},{"label":"Tavola 32 / 51","file":"sheets/sheet_032.webp","w":2384.2,"h":1683.8},{"label":"Tavola 33 / 51","file":"sheets/sheet_033.webp","w":2384.2,"h":1683.8},{"label":"Tavola 34 / 51","file":"sheets/sheet_034.webp","w":2384.2,"h":1683.8},{"label":"Tavola 35 / 51","file":"sheets/sheet_035.webp","w":2384.2,"h":1683.8},{"label":"Tavola 36 / 51","file":"sheets/sheet_036.webp","w":2384.2,"h":1683.8},{"label":"Tavola 37 / 51","file":"sheets/sheet_037.webp","w":2384.2,"h":1683.8},{"label":"Tavola 38 / 51","file":"sheets/sheet_038.webp","w":2384.2,"h":1683.8},{"label":"Tavola 39 / 51","file":"sheets/sheet_039.webp","w":2384.2,"h":1683.8},{"label":"Tavola 40 / 51","file":"sheets/sheet_040.webp","w":2384.2,"h":1683.8},{"label":"Tavola 41 / 51","file":"sheets/sheet_041.webp","w":2384.2,"h":1683.8},{"label":"Tavola 42 / 51","file":"sheets/sheet_042.webp","w":2384.2,"h":1683.8},{"label":"Tavola 43 / 51","file":"sheets/sheet_043.webp","w":2384.2,"h":1683.8},{"label":"Tavola 44 / 51","file":"sheets/sheet_044.webp","w":2384.2,"h":1683.8},{"label":"Tavola 45 / 51","file":"sheets/sheet_045.webp","w":2384.2,"h":1683.8},{"label":"Tavola 46 / 51","file":"sheets/sheet_046.webp","w":2384.2,"h":1683.8},{"label":"Tavola 47 / 51","file":"sheets/sheet_047.webp","w":2384.2,"h":1683.8},{"label":"Tavola 48 / 51","file":"sheets/sheet_048.webp","w":2384.2,"h":1683.8},{"label":"Tavola 49 / 51","file":"sheets/sheet_049.webp","w":2384.2,"h":1683.8},{"label":"Tavola 50 / 51","file":"sheets/sheet_050.webp","w":2384.2,"h":1683.8},{"label":"Tavola 51 / 51","file":"sheets/sheet_051.webp","w":2384.2,"h":1683.8}];
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5 });
+    var activeOverlay = null;
+    var activeIdx = 0;
+    var contrastActive = false;
+
+    var selectEl = document.getElementById('sheet-select');
+    sheets.forEach(function(s, idx) {
+      var opt = document.createElement('option');
+      opt.value = idx;
+      opt.textContent = s.label;
+      selectEl.appendChild(opt);
+    });
+
+    function loadSheet(idx) {
+      if (idx < 0 || idx >= sheets.length) return;
+      activeIdx = idx;
+      selectEl.value = idx;
+      var s = sheets[idx];
+      var bounds = [[0, 0], [s.h, s.w]];
+      if (activeOverlay) map.removeLayer(activeOverlay);
+      activeOverlay = L.imageOverlay(s.file, bounds).addTo(map);
+      map.fitBounds(bounds);
+      if (contrastActive && activeOverlay.getElement()) {
+        activeOverlay.getElement().style.filter = 'contrast(1.7) brightness(0.92)';
+      }
+    }
+
+    function stepSheet(delta) {
+      loadSheet((activeIdx + delta + sheets.length) % sheets.length);
+    }
+
+    function toggleContrast() {
+      contrastActive = !contrastActive;
+      if (activeOverlay && activeOverlay.getElement()) {
+        activeOverlay.getElement().style.filter = contrastActive ? 'contrast(1.7) brightness(0.92)' : 'none';
+      }
+    }
+
+    loadSheet(0);
+  </script>
+</body>
+</html>

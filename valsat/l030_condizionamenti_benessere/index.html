@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quadro condizionamenti: benessere e sicurezza — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato L — VALSAT</a> &rsaquo;
+      <strong>L030 (VST.6.23)</strong>
+    </p>
+    <h1>Quadro condizionamenti: benessere e sicurezza</h1>
+    <p><strong>Elaborato L030 (VST.6.23)</strong> &mdash; Scala 1:25.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=l030">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=l030">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Quadro condizionamenti: benessere e sicurezza"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>VST.6.23 Quadro dei condizionamenti: benessere urbano e sicurezza territoriale</li>
+<li>CONDIZIONAMENTI  PER IL BENESSERE URBANO E LA SICUREZZA TERRITORIALE</li>
+<li>impatti potenziali delle attività antropiche</li>
+<li>siti inquinati da attività antropiche legate alla produzione</li>
+<li>Aree oggetto di messa in sicurezza permanente (D.Lgs. n. 152/2006 e s.m.i.)</li>
+<li>Sito non perimetrato con procedura ex art. 242 del D.Lgs. n. 152/2006 e s.m.i. in corso !</li>
+<li>Siti oggetto di bonifica perimetrati</li>
+<li>interferenza sistema produttivo-sistema ambientale</li>
+<li>attività soggette ad AIA/AUA</li>
+<li>aree con insediamenti produttivi in aree di ricarica della falda tipo D,A,B</li>
+<li>presenza di siti estrattivi attivi e potenziali  con interferenze ambientali elevate</li>
+<li>infrastrutture ed inquinamenti derivanti</li>
+<li>inquinamento acustico del sistema urbano</li>
+<li>fasce di interferenza dovute a salti di classe acustica</li>
+<li>zone residenziali e recettori sensibili entro una fascia di 50 m dalle tangenziali e dalla strade radiali</li>
+<li>zone residenziali e recettori sensibili entro fascia A /B di pertinenza ferroviaria</li>
+<li>siti oggetto di critcità acustica con esigenze di risanamento</li>
+<li>infrastrutture esistenti/progetto da mitigare</li>
+<li>esposizione all&#x27;inquinamento elettromagnetico del sistema urbano</li>
+<li>tratti di elettrodotti interferenti con aree residenziali o recettori sensibili</li>
+<li>presenza di cabine di trasformazione AAT-AT e AT-MT</li>
+<li>! . presenza di impianti complessi per emittenti radio televisive</li>
+<li>interferenza con il  sistema aeroportuale</li>
+<li>area attuale e ampliamento</li>
+<li>aree del contesto di interferenza del sistema aeroportuale</li>
+<li>! ! ! ! ! ! ! ! ! !</li>
+<li>! ! ! ! interferenze aeroporto-fascia parma</li>
+<li>rischi naturali</li>
+<li>edifici con presenza di residenti ricadenti nelle fasce A/A1 e B/B* del PAI A/A1</li>
+<li>B/B*</li>
+<li>aree con insediamenti produttivi in  zona di rispetto allargata (180 gg.)</li>
+<li>aree con insediamenti produttivi in  zona di rispetto ristretta (60 gg. o 200 m)</li>
+<li>aree con insediamenti produttivi in  zona di riserva per pozzi idropotabili</li>
+<li>! ! ! ! ! ! ! !</li>
+<li>aree a rischio per eccessiva impermeabilizzazione</li>
+<li>aree a rischio per inadeguata rete scolante minore</li>
+<li>interferenze puntuali traffico veicolare/ciclopedonale con criticità idrauliche a livelli differenziati di rischio</li>
+<li>criticità  del sistema idrico</li>
+<li>zone non servite dalla rete</li>
+<li>presenza scarichi non collettati</li>
+<li>! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !</li>
+<li>zone con interventi puntuali di collettamento</li>
+<li>zone di tutela pozzi idropotabili vigente</li>
+<li>zone di riserva per pozzi idropotabili</li>
+<li>aree non servite dalla rete</li>
+<li>tratti mancanti in aree servite</li>
+<li>criticità potenziali del microclima urbano</li>
+<li>aree urbane  dense, scarsamente dotate di spazi a verde, a superfici non drenanti</li>
+<li>criticità rete viabilistica</li>
+<li>incroci e tratti pericoli da mettere in sicurezza</li>
+<li>! (</li>
+<li>! ! ! ! ! ! !</li>
+<li>CONFRONTO CON UNITA&#x27; TERRITORIALI</li>
+<li>Sotto articolazioni nome QUARTIERE 1 1a PARMA OLTRETORRENTE OLTRETORRENTE</li>
+<li>n.UT</li>
+<li>8a CITTADELLA VAL D&#x27;ENZA- PILASTRELLO CITTADELLA</li>
+<li>8b CITTADELLA VAL D&#x27;ENZA- MARANO CITTADELLA</li>
+<li>8c CITTADELLA VAL D&#x27;ENZA- BOTTEGHINO CITTADELLA</li>
+<li>8d CITTADELLA VAL D&#x27;ENZA- PORPORANO CITTADELLA</li>
+<li>19 19 GOLESE - AEROPORTO - FOGNANO GOLESE 20 20 GOLESE - RURALE GOLESE 20a GOLESE - BAGANZOLA GOLESE 20b GOLESE -VIAROLO GOLESE 20c GOLESE - EXPO GOLESE</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2978.99;
+    var height = 3369.74;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#cc7722',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#cc7722',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

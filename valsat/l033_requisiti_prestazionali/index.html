@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tavola dei requisiti prestazionali — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato L — VALSAT</a> &rsaquo;
+      <strong>L033 (VST.6.25a)</strong>
+    </p>
+    <h1>Tavola dei requisiti prestazionali</h1>
+    <p><strong>Elaborato L033 (VST.6.25a)</strong> &mdash; Scala 1:25.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=l033">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=l033">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Tavola dei requisiti prestazionali"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>VST.6.25.a Tavola dei requisiti prestazionali</li>
+<li>RIFERIMENTI TERRITORIALI  DEI REQUISITI PRESTAZIONALI PER LA VERIFICA DI COERENZA E DI EFFICACIA</li>
+<li>temi</li>
+<li>suolo</li>
+<li>aree a rischio p er inadeg u ata rete scolante minore o eccessiv a imp ermeabiliz z az ione</li>
+<li>! ! ! ! ! !</li>
+<li>z one non serv ite dalla rete, con  scarichi non collettati o con interv enti p u ntu ali</li>
+<li>! ! ! ! ! ! ! ! !</li>
+<li>! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !</li>
+<li>z one di tu tela p er p oz z i idrop otabili, ricarica diretta acq u ifero, v u lnerabilità elev ata</li>
+<li>biodiversità  ed ecosistemi rurali</li>
+<li>corridoi flu v iali p rincip ali di cu i alla GI Green i nfrastru ctu re di riferimento p er la formaz ione di aree serv iz i ecosi stemi ci/ aree di p reg io natu rali stico</li>
+<li>aree di v al ore natu rale mag g iore (al to)  ap p artenenti al sistema p ortante dell a GI, (aree boscate, aree rip ari ali, fontani li/asterisco, v erde di ffu so)  da conserv are e/o p otenz iare</li>
+<li>k j</li>
+<li>! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !</li>
+<li>continu ita ecolog ica da p otenz iare e relaz ioni da ricomp orre</li>
+<li>&gt; &gt; &gt; &gt; &gt;</li>
+<li>critici tà sp ecifiche da rimu ov ere o ridu rre a su p p orto della rete ecolog ica</li>
+<li>D v archi deboli o assenti p er la rete ecolog ica da ricreare e/o p otenz iare</li>
+<li>verde urbano</li>
+<li>aree p riori tarie del sistema sinerg ico dell a GI con p otenz iale mu lti fu nz ionalità, adatte alla formaz ione di nu ov e centralità u rbane</li>
+<li>! ( ( ( (</li>
+<li>sistema v erde p riv ato  in centro storico destinato alla conserv az ione e p otenz iamento</li>
+<li>aree del si stema sinerg ico locale della GI leg ate al sistema infastru ttu rale  adatte al p otenz i amento del v erde di mitig az i one  ed al p otenz iamento  delle dotaz ioni a su p p orto del le FER</li>
+<li>aree connesse al sistema dei v iali adatte al p otenz iamento delle  dotaz i oni del v erde leg ato a p archeg g i, v iabilità ciclabile e sp az i p er soci alità</li>
+<li>microclima</li>
+<li>aree u rbane dense, scarsamente dotate di sp az i a v erde, a su p erfici non drenanti</li>
+<li>siti relativ i alle aree og g etto di contaminaz ione</li>
+<li>rumore</li>
+<li>fasce di interferenz a p er alti di classe acu stica e aree con  esig enz e di risanamento</li>
+<li>infrastrutture, centralità</li>
+<li>p orte u rbane</li>
+<li>siti adatti alla formaz ione di nu ov e p orte u rbane</li>
+<li>siti adatti alla formaz ione di nu ov e centralità !</li>
+<li>assi radial i</li>
+<li>v iabil ità p rincip ale di tessu to</li>
+<li>rete ciclo-p edonale</li>
+<li>bordi di mitig az ione e di ridu z i one deg li imp atti sensori ali</li>
+<li>assetto v eg etaz ionale (fil ari) del tessu to ru rale da conserv are e rip ristinare</li>
+<li>tessu to ru rale non connesso all&#x27; ag ricoltu ra</li>
+<li>tessuti insediativi urbani e rurali</li>
+<li>tessu ti con caratteri tip ol og ici e dimensi onali omog enei</li>
+<li>siti caratteriz z ati da p rog etti d’insieme</li>
+<li>edifici in ev idenz a p er dimensione, architettu ra o p osiz ione</li>
+<li>paesaggio e identità</li>
+<li>p ermanenz e storiche</li>
+<li>assi della centu riaz i one - p ermanenz e storiche</li>
+<li>affacci su v erde liberi o da liberare</li>
+<li>CONFRONTO CON UNITA&#x27; TERRITORIALI</li>
+<li>Sotto articolazioni nome QUARTIERE 1 1a PARMA OLTRETORRENTE OLTRETORRENTE</li>
+<li>n.UT</li>
+<li>8a CITTADELLA VAL D&#x27;ENZA- PILASTRELLO CITTADELLA</li>
+<li>8b CITTADELLA VAL D&#x27;ENZA- MARANO CITTADELLA</li>
+<li>8c CITTADELLA VAL D&#x27;ENZA- BOTTEGHINO CITTADELLA</li>
+<li>8d CITTADELLA VAL D&#x27;ENZA- PORPORANO CITTADELLA</li>
+<li>19 19 GOLESE - AEROPORTO - FOGNANO GOLESE 20 20 GOLESE - RURALE GOLESE 20a GOLESE - BAGANZOLA GOLESE 20b GOLESE -VIAROLO GOLESE 20c GOLESE - EXPO GOLESE</li>
+<li>21 21 SAN PANCRAZIO-VIA EMILIA- FERROVIA SAN PANCRAZIO 22 22 SAN PANCRAZIO - CROCETTA SAN PANCRAZIO 23 23 SAN PANCRAZIO -RURALE SAN PANCRAZIO 23a SAN PANCRAZIO -VICOFERTILE SAN PANCRAZIO</li>
+<li>PR050</li>
+<li>PUG - Piano Urbanistico Generale</li>
+<li>Sindaco: Michele Guerra</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2978.99;
+    var height = 3369.74;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#2266aa',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#2266aa',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

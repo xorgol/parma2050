@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sintesi interpretativa: criticità — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato L — VALSAT</a> &rsaquo;
+      <strong>L027 (VST.6.21)</strong>
+    </p>
+    <h1>Sintesi interpretativa: criticità</h1>
+    <p><strong>Elaborato L027 (VST.6.21)</strong> &mdash; Scala 1:25.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=l027">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=l027">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Sintesi interpretativa: criticità"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>VST.6.21 Sintesi interpretativa: criticità</li>
+<li>situazioni critiche</li>
+<li>le disfunzionalità urbane e la perdità di qualità</li>
+<li>basso livello di accessibilità pedonale</li>
+<li>basso livello di autonomia funzionale: ridotta  dotazioni di servizi e di centralità</li>
+<li>basso livello di completezza e riconoscibilità</li>
+<li>&quot; &quot; &quot; &quot;</li>
+<li>&quot; &quot; &quot;</li>
+<li>elementi puntuali critici o detrattivi rispetto al contesto per: leggibilità  impedita incongruenza impatto visivo accessibilità impedita emergenza visiva</li>
+<li>discontinuità del tessuto, intercluso e  scarsamente qualificato</li>
+<li>bordi e assi impattanti da mitigare (per importanza)</li>
+<li>le previsioni critiche</li>
+<li>previsioni  infrastrutturali -viabilistiche e ferroviarie- interferenti  con tessuti urbani o con componenti della struttura ecosistemica</li>
+<li>agricole marginali ricadenti in ambiti trasformazione vigenti</li>
+<li>gli impatti delle attività antropiche</li>
+<li>! . presenza di emittenti multiple radiotelevisive in centro urbano</li>
+<li>aree di interferenza linee alta tensione con tessuti urbani prevalentemente residenziali</li>
+<li>presenza di cabine di trasformazione AT/MT</li>
+<li>siti inquinati e/o di bonifica</li>
+<li>&quot; ) attività ad elevato impatto ambientale</li>
+<li>prima ipotesi di nodi critici complessi</li>
+<li>interferenze tra produttivo/aree di ricarica della falda</li>
+<li>aree estrattive e aree di  lavorazione a maggiore impatto</li>
+<li>aree estrattive previste a maggior impatto</li>
+<li>aree soggette alla tutela aeroportuale</li>
+<li>! ! ! ! !</li>
+<li>i conflitti con la funzionalità idraulica</li>
+<li>aree a pericolosità idrogeologica elevata (fasce A e B)</li>
+<li>area a rischio esondazione con livelli elevati di impermebilità/albedo</li>
+<li>presenza scarichi non collettati</li>
+<li>zone non servite dalla rete</li>
+<li>aree con problematiche di deflusso reflui con livelli elevati di  impermebilità/albedo</li>
+<li>aree ad eccessiva impermeabilizzazione</li>
+<li>aree  con inadeguata rete scolante minore &quot; sottopassi con livelli di rischio elevati</li>
+<li>le aree critiche per il microclima</li>
+<li>aree produttive/impiantistiche con elevati livelli di impermeabilità tessuti residenziali densi con livelli elevati di impermebilità/albedo</li>
+<li>i conflitti ambientali</li>
+<li>relazioni  tra componenti ambientali da ricomporre</li>
+<li># # # # raccordo urbano-rurale da ricostruire</li>
+<li>aree libere da riqualificare/verdi dismesse da recuperare</li>
+<li>infastrutture esistenti -viabilistiche e ferroviarie- ad elevato impatto D punti di discontinuità</li>
+<li>PR050</li>
+<li>PUG - Piano Urbanistico Generale</li>
+<li>Sindaco: Michele Guerra</li>
+<li>Assessore alla Rigenerazione Urbana: Chiara Vernizzi</li>
+<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
+<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
+<li>Gruppo di lavoro incaricato</li>
+<li>Capogruppo: arch. Andreas Faoro</li>
+<li>SIT: arch. Federico Ghirardelli</li>
+<li>VST - VALSAT</li>
+<li>Scala 1 : 25.000</li>
+<li>Assunzione Adozione Approvazione</li>
+<li>DELIBERA G.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../.....</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2978.99;
+    var height = 3369.74;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#cc3344',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#cc3344',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disciplina e Strategia: Incentivi e/o limitazioni transitorie — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato H — Disciplina</a> &rsaquo;
+      <strong>H057 (D3)</strong>
+    </p>
+    <h1>Disciplina e Strategia: Incentivi e/o limitazioni transitorie</h1>
+    <p><strong>Elaborato H057 (D3)</strong> &mdash; Scala 1:15.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=h057">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=h057">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Disciplina e Strategia: Incentivi e/o limitazioni transitorie"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>D3 Disciplina e Strategia: Incentivi e/o limitazioni transitorie</li>
+<li>LEGENDA</li>
+<li>art. 5.2.3 c.7</li>
+<li>4.4.D.1 Productive city e 4.4.D.2 Green Tech Corridor</li>
+<li>art. 5.2.1 c.12</li>
+<li>4.4.A.1 RIMAGREEN - RIgenerazione MArgini GREEN Ring</li>
+<li>art. 5.2.1 c.11</li>
+<li>4.4.A.2 RIMATAR - RIgenerazione MArgini stadio TARdini</li>
+<li>4.4.A.4 RIMAOS - RIgenerazione MArgini OSpedale</li>
+<li>4.4.A.5 RIMAVIL - Rigenerazione MArgini VILletta</li>
+<li>4.4.A.6 RIMAPON - RIgenerazione MArgini parco lineare ex PONtremolese</li>
+<li>4.4.A.7 RIMADUC - Rigenerazione MArgini parco DUCale</li>
+<li>4.4.A.8 RIMAP - RIgenerazione MArgini Parco ex-Eridania, Falcone Borsellino, Parco della musica</li>
+<li>4.4.A.9 RIMAP - RIgenerazione MArgini Parco Martini</li>
+<li>4.4.A.10 RIMAP - RIgenerazione MArgini Parco Ferrari</li>
+<li>SORBOLO MEZZANI</li>
+<li>4.4.A.11 RIMAP - RIgenerazione MArgini Parco della Biodiversità</li>
+<li>AREE STRATEGICHE PER INTERVENTI DI SVILUPPO E RIGENERAZIONE URBANA E AMBIENTALE</li>
+<li>art. 5.2.6 c.2 lett.a)</li>
+<li>Aree dismesse e/o di elevata strategicità da rigenerare</li>
+<li>4.4.C.1 Area strategica “ex scalo ferroviario viale Fratti”</li>
+<li>4.4.C.14 Area strategica “Casello viale delle Esposizioni”</li>
+<li>4.4.C.20 Area strategica “Aree produttive in sponda dx e sn torrente Baganza”</li>
+<li>4.4.C.4 Area strategica “Ponte nord”</li>
+<li>4.4.C.5 Area strategica “ex Greci Gaione”</li>
+<li>4.4.C.6 Area strategica “ex cartiera Bonati strada Argini”</li>
+<li>4.4.C.8 Area strategica “ex Star Corcagnano”)</li>
+<li>4.4.C.9 Area strategica “ex TEP Villetta&quot;</li>
+<li>art. 5.2.6 c.2 lett.b)</li>
+<li>Aree attive di potenziale rigenerazione</li>
+<li>4.4.C.2 Area strategica “ex Bormioli”</li>
+<li>4.4.C.3 Area strategica “Stazione nord”</li>
+<li>4.4.C.7 Area strategica “ex cartiera Vigatto”</li>
+<li>4.4.C.21 Area strategica “Ospedale Maggiore”</li>
+<li>4.4.C.10 Area strategica “ex Salamini - PEG Parma East Gate”</li>
+<li>4.4.C.11 Area strategica “via Emilia est”</li>
+<li>4.4.C.12 Area strategica “ex scalo ferroviario via Reggio”</li>
+<li>4.4.C.13 Area strategica “ex Italgel cluster multifunzionale”</li>
+<li>4.4.C.13 Area strategica “ex Italgel cluster multifunzionale” AREA STRADA MERCATI FERROVIA</li>
+<li>4.4.C.13 Area strategica “ex Italgel cluster multifunzionale” ANNONARIA FOODPORT</li>
+<li>4.4.C.15 Area strategica “via Strobel”</li>
+<li>4.4.C.16 Area strategica “ex inceneritore Cornocchio”</li>
+<li>4.4.C.17 Area strategica “Molino Soncini Porporano”</li>
+<li>4.4.C.18 Area strategica “San Pancrazio Nord”</li>
+<li>4.4.C.19 Area strategica “Cuneo verde confluenza torrenti Parma e Baganza”</li>
+<li>PROGETTI STRATEGICI</li>
+<li>art. 5.2.3 c.10</li>
+<li>4.5.11_PARMA_ECODISTRICT</li>
+<li>TESSUTI URBANI (D1)</li>
+<li>R1 - Tessuti residenziali o misti da conservare</li>
+<li>R2C - Tessuti residenziali o misti da qualificare del capoluogo</li>
+<li>R2F - Tessuti residenziali o misti da qualificare delle frazioni</li>
+<li>P1 - Tessuti a destinazione prevalentemente produttiva</li>
+<li>P2 - Tessuti a destinazione prevalentemente commerciale-direzionale-ricettiva</li>
+<li>Attrezzature annonarie</li>
+<li>Attrezzature tecnologiche</li>
+<li>Verde pubblico attrezzato</li>
+<li>Parcheggi</li>
+<li>Parco Urbano e sub-urbano</li>
+<li>Attrezzature sportive, ricreative e culturali</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2979.21;
+    var height = 3370.39;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#5566bb',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#5566bb',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

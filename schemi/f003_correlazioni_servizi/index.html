@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schema di assetto strategico delle correlazioni e dei servizi — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato F — Schemi Strategici</a> &rsaquo;
+      <strong>F003 (ST.SAS.4.2.3)</strong>
+    </p>
+    <h1>Schema di assetto strategico delle correlazioni e dei servizi</h1>
+    <p><strong>Elaborato F003 (ST.SAS.4.2.3)</strong> &mdash; Scala 1:25.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=f003">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=f003">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Schema di assetto strategico delle correlazioni e dei servizi"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>ST.SAS.4.2.3 Schema di assetto strategico delle correlazioni e dei servizi</li>
+<li>LEGENDA</li>
+<li>DOTAZIONI TERRITORIALI CORRELATE</li>
+<li>DOTAZIONI AMBIENTALI PR050</li>
+<li>4.5.1 Progetto strategico BOSCO ORBITALE - Forestazione urbana e ambiti di potenziamento ecologico-ambientale</li>
+<li>Parco Verde/Blu del Centro Storico</li>
+<li>Parco del Naviglio</li>
+<li>Parco Eco-District</li>
+<li>Parco della Biodiversità</li>
+<li>Parco della Memoria</li>
+<li>Parco delle Rimembranze</li>
+<li>Parco della Comunità</li>
+<li>Parco lineare ex-pontremolese</li>
+<li>Parco di mitigazione Campus-Corcagnano</li>
+<li>Parco lineare &quot;KM verde&quot;</li>
+<li>Aree verdi periurbane da valorizzare</li>
+<li>4.5.2 Progetto strategico OASI DELLA BIODIVERSITÀ</li>
+<li>4.5.4 Progetto strategico PARCO VERDE-BLU</li>
+<li>4.5.8 Progetto strategico - VERDE TEMPORANEO - PARMA VIVAIO MOBILE</li>
+<li>4.5.13 Progetto strategico - PARCO LINEARE EX PONTREMOLESE</li>
+<li>Parchi principali esistenti da valorizzare</li>
+<li>Struttura del verde esistente</li>
+<li>Aree di forestazione urbana (Kyoto Forest) e verde di mitigazione</li>
+<li>Corsi d&#x27;acqua principali</li>
+<li>SPAZIO URBANO E MOBILITA&#x27; PR050</li>
+<li>4.5.3 Progetto strategico PR050 GREEN RING</li>
+<li>4.5.5 Progetto strategico CICLOVIA E PARCO TERRITORIALE DEL NAVIGLIO</li>
+<li>4.5.6 Progetto strategico &quot;URBAN LOOPS&quot; - SemiRing</li>
+<li>4.5.6 Progetto strategico &quot;URBAN LOOPS&quot; - Anello ciclabile</li>
+<li>Aree impermeabili da desigillare</li>
+<li>4.5.7 Progetto strategico - Aree stradali di potenziale pedonalizzazione</li>
+<li>4.5.7 Progetto strategico - Aree stradali di possibile implementazione di viabilità &quot;Zona 20&quot;</li>
+<li>4.5.7 Progetto strategico - Aree stradali di possibile implementazione di viabilità &quot;Zona 30&quot;</li>
+<li>Rete ciclabile esistente</li>
+<li>Rete ciclabile da realizzare</li>
+<li>Stazione ferroviaria esistente</li>
+<li>Stazioni ferroviarie in previsione</li>
+<li>Nuovo tratto ferroviario</li>
+<li>Linea ferroviaria TAV</li>
+<li>Rete ferroviaria</li>
+<li>Firmato digitalmente da: ANDREAS FAORO Data: 19/03/2025 15:42:17</li>
+<li>Autostrada</li>
+<li>Viabilità principale</li>
+<li>Viabilità principale in previsione</li>
+<li>Rete stradale</li>
+<li>Parcheggi d&#x27;interscambio</li>
+<li>Parcheggi in struttura</li>
+<li>Piano di sviluppo aeroportuale</li>
+<li>PROGETTI GENERALI E LOCALI</li>
+<li>Parti del territorio senza fattori preclusivi alle trasformazioni e con opportunità di sviluppo (art. 35 comma 6, LUR)</li>
+<li>Linea elettrica da risanare</li>
+<li>Incroci stradali da mettere in sicurezza</li>
+<li>Interventi di messa in sicurezza su strada trafficata</li>
+<li>Fronti urbani da potenziare</li>
+<li>Aumento integrazione spaziale e funzionale</li>
+<li>Assi viari da riqualificare</li>
+<li>SERVIZI PR050</li>
+<li>Aree urbane in cui potenziare il sistema dei servizi</li>
+<li>Aree urbane in cui collocare nuovi servizi</li>
+<li>Servizi e attrezzature di interesse comune</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2979.21;
+    var height = 3370.39;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#3366bb',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#3366bb',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

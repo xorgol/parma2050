@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schema di assetto strategico delle trasformazioni — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato F — Schemi Strategici</a> &rsaquo;
+      <strong>F002 (ST.SAS.4.2.2)</strong>
+    </p>
+    <h1>Schema di assetto strategico delle trasformazioni</h1>
+    <p><strong>Elaborato F002 (ST.SAS.4.2.2)</strong> &mdash; Scala 1:25.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=f002">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=f002">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Schema di assetto strategico delle trasformazioni"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>ST.SAS.4.2.2 Schema di assetto strategico delle trasformazioni</li>
+<li>LEGENDA</li>
+<li>ELEMENTI INSEDIATIVI</li>
+<li>TU - Territorio Urbanizzato (art. 32 LUR)</li>
+<li>Insediamenti sparsi</li>
+<li>GEOGRAFIE DELLA TRASFORMAZIONE STRATEGICA</li>
+<li>RIGENERAZIONE STRATEGICA CON INTERVENTI COMPLESSI</li>
+<li>Interventi di rigenerazione urbana</li>
+<li>-4.4.A1 RIMAGREEN - RIgenerazione MArgini GREEN Ring</li>
+<li>-4.4.A2 RIMATAR - RIgenerazione MArgini stadio TARdini</li>
+<li>-4.4.A3 RIMACI - RIgenerazione MArgini CIttadella</li>
+<li>-4.4.A4 RIMAOS - RIgenerazione MArgini OSpedale</li>
+<li>-4.4.A5 RIMAVIL - RIgenerazione MArgini VILletta</li>
+<li>-4.4.A6 RIMAPON - RIgenerazione MArgini parco lineare ex PONtremolese</li>
+<li>-4.4.A7 RIMADUC - RIgenerazione MArgini parco DUCale</li>
+<li>RIMAP - RIgenerazione MArgini dei Parchi</li>
+<li>Aree strategiche di nuova urbanizzazione, rigenerazione e sviluppo infrastrutturale</li>
+<li>Parti del territorio senza fattori preclusivi alle trasformazioni e con opportunità di sviluppo (art. 35 comma 6, LUR)</li>
+<li>Aree strategiche per interventi di sviluppo e rigenerazione urbana e ambientale</li>
+<li>Interventi di sviluppo strategico</li>
+<li>-4.4.D1 Areali della &quot;Productive city&quot; -4.4.D2 Interventi di sviluppo &quot;Green Tech Corridor&quot;</li>
+<li>-4.4.D3 Areali di addensamento lungo le direttrici strutturali del TPL</li>
+<li>Edifici dismessi (art. 22, comma 6 LUR)</li>
+<li>Aree dismesse (art. 22, comma 6 LUR)</li>
+<li>PROGETTI STRATEGICI</li>
+<li>4.5.9 Progetto strategico LA &quot;SUPERQUADRA&quot;: IL &quot;BIOPARCO DI PARMA&quot;</li>
+<li>4.5.10 Progetto strategico &quot;SMART MOBILITY HUB&quot; - &quot;STAZIONE ALTA VELOCITÀ&quot;</li>
+<li>4.5.11 PARMA ECODISTRICT PED E IL PARCO CENTRALE</li>
+<li>4.5.12 PARMA FOOD PORT - NUOVO MERCATO AGROALIMENTARE</li>
+<li>TESSUTI URBANI</li>
+<li>Tessuto storico del capoluogo</li>
+<li>Tessuti residenziali o misti da conservare</li>
+<li>Tessuti residenziali o misti da qualificare del capoluogo</li>
+<li>Tessuti residenziali o misti da qualificare delle frazioni</li>
+<li>Tessuti specializzati a destinazione prevalentemente produttiva da qualificare</li>
+<li>Tessuti specializzati a destinazione prevalentemente commerciale-direzionale-ricettiva da qualificare</li>
+<li>Tessuto dei servizi urbani</li>
+<li>ELEMENTI CARTOGRAFICI</li>
+<li>Nuove aree verdi PUG PR050 e aree verdi periurbane da valorizzare (SCHEMA DI ASSETTO STRATEGICO DELLE CORRELAZIONI E DEI SERVIZI)</li>
+<li>Aree verdi esistenti e zone sportive, ricreative e culturali</li>
+<li>Corsi d&#x27;acqua principali</li>
+<li>Stazioni ferroviarie esistenti</li>
+<li>Stazioni ferroviarie in previsione</li>
+<li>Linea ferroviaria TAV</li>
+<li>Rete ferroviaria</li>
+<li>Nuova linea ferroviaria pontremolese</li>
+<li>Autostrada</li>
+<li>Viabilità principale</li>
+<li>Viabilità principale in previsione</li>
+<li>Rete stradale</li>
+<li>Piano di sviluppo aeroportuale</li>
+<li>Sistema edificato</li>
+<li>Comune di Parma (confine comunale)</li>
+<li>Assetto strategico delle trasformazioni</li>
+<li>PR050</li>
+<li>PUG - Piano Urbanistico Generale</li>
+<li>Sindaco: Michele Guerra</li>
+<li>Assessora alla Rigenerazione Urbana: Chiara Vernizzi</li>
+<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
+<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2979.21;
+    var height = 3370.39;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#cc4422',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#cc4422',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sintesi struttura ecosistemica — Parma 2050</title>
+  <link rel="stylesheet" type="text/css" href="../../shome.css" media="all">
+  <link rel="stylesheet" href="../../leaflet/leaflet.css">
+  <script src="../../leaflet/leaflet.js"></script>
+  <script src="../../nav.js"></script>
+  <style>
+    body { max-width: 98% !important; margin: 0 auto !important; padding: 15px !important; }
+    #map-container { display: flex; flex-direction: row; width: 100%; height: 74vh; min-height: 520px; margin: 15px 0; border: 2px solid #346; }
+    #map { flex: 3; height: 100%; background: #f8f9fa; }
+    #info-panel { flex: 1; height: 100%; background: #f8f9fa; color: #111; border-left: 2px solid #346; padding: 15px; box-sizing: border-box; overflow-y: auto; }
+    .action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+    .accessibility-btn { background-color: #346; color: #fff; border: none; padding: 8px 14px; font-size: 14px; cursor: pointer; border-radius: 4px; text-decoration: none; display: inline-block; font-weight: 600; }
+    .accessibility-btn:hover { background-color: #234; }
+    .btn-primary { background-color: #1c6b48; }
+    .btn-primary:hover { background-color: #145036; }
+    .color-box { display: inline-block; width: 18px; height: 18px; border: 1px solid #333; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+    .doc-breadcrumb { font-size: 0.9rem; margin-bottom: 10px; }
+    @media (max-width: 800px) {
+      #map-container { flex-direction: column; height: 85vh; }
+      #info-panel { border-left: none; border-top: 2px solid #346; flex: 1; }
+      #map { flex: 2; }
+    }
+    @media (prefers-color-scheme: dark) {
+      #info-panel { background: #141820; color: #eee; }
+      #info-panel * { background-color: transparent; color: #eee; }
+      #map { background: #1a1d24; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="doc-breadcrumb">
+      <a href="../../index.html">Home</a> &rsaquo;
+      <a href="../index.html">Allegato L — VALSAT</a> &rsaquo;
+      <strong>L007 (VST.6.1)</strong>
+    </p>
+    <h1>Sintesi struttura ecosistemica</h1>
+    <p><strong>Elaborato L007 (VST.6.1)</strong> &mdash; Scala 1:25.000</p>
+    <div class="action-bar">
+      <a class="accessibility-btn btn-primary" href="../../mappa.html?layers=l007">Confronta nella Mappa WebGIS</a>
+      <a class="accessibility-btn" href="../../georef_tool.html?map=l007">Georeferenzia / Calibra</a>
+      <button class="accessibility-btn" onclick="toggleContrast()">Alto Contrasto</button>
+    </div>
+  </header>
+  <main>
+    <div id="map-container">
+      <div id="map" role="img" aria-label="Mappa interattiva Sintesi struttura ecosistemica"></div>
+      <div id="info-panel">
+        <h3>Dettagli Elemento</h3>
+        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <div id="info-content" style="display:none;">
+          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+        </div>
+        <hr>
+        <h4>Legenda Testuale Estratta</h4>
+        <ul><li>VST.6.1 Sintesi degli elementi della struttura ecosistemica</li>
+<li>STRUTTURA ECOSISTEMICA</li>
+<li>struttura ecosistemica territoriale</li>
+<li>struttura-resilienza</li>
+<li>sistema delle acque</li>
+<li>ambito fluviale</li>
+<li>ambito ecotonale dei sistemi fluviali</li>
+<li>rete delle acque (principali, minori, canali, zone umide e bacini)</li>
+<li>sistema delle fasce ripariali dei canali</li>
+<li>sistema boscato</li>
+<li>sistema delle fasce  ripariali e delle macchie boscate</li>
+<li>sistema rurale</li>
+<li>rete dei filari e prati</li>
+<li>! ! ! ! ! !</li>
+<li>rete delle aree a verde privato  extraurbano</li>
+<li>ambiti dell&#x27;alta pianura</li>
+<li>ambiti della bassa pianura</li>
+<li>ambiti della media pianura</li>
+<li>struttura ecosistemica urbana</li>
+<li>sistema portante del verde urbano (pubblico e privato )</li>
+<li>sistema dei viali urbani</li>
+<li>ecotono urbano/rurale</li>
+<li>aree libere intercluse incolte</li>
+<li>rete diffusa del verde pubblico e e privato</li>
+<li>valore - qualità</li>
+<li>k nodi di valore naturalistico, fontanili</li>
+<li>aree di maggior valore soggette a tutela area del paleoalveo del Baganza</li>
+<li>canali e corsi d&#x27;acqua minori di valore ambientale e paesistico</li>
+<li>verde urbano pubblico e privato di significato storico-culturale</li>
+<li>parchi urbani di valore storico-culturale</li>
+<li>sistema del verde pubblico e privato del centro storico</li>
+<li>funzionalità del sistema di relazioni</li>
+<li>connessioni funzionali  ciclopedonali adeguate</li>
+<li>criticità</li>
+<li>criticità  del sistema di relazioni</li>
+<li>connessioni funzionali  mancanti, incomplete o inadeguate</li>
+<li>barriere infrastrutturali</li>
+<li>bordi e assi impattanti da mitigare</li>
+<li>relazioni funzionali ed ecologiche da ricomporre</li>
+<li>criticità  delle rapporto urbano-rurale</li>
+<li>raccordo urbano-rurale da ricostruire</li>
+<li># # #</li>
+<li>agricole marginali critiche per presenza di previsioni trasformative PSC2030, interferenze con siti estrattivi</li>
+<li>! ! ! ! !</li>
+<li>agricole marginali critiche per interferenza tutele aeroportuali</li>
+<li>interrelazioni con il sistema estrattivo in fascia fluviale</li>
+<li>criticità  puntuali</li>
+<li>nodi sensibili della rete funzionale dei percorsi ciclopedonali</li>
+<li>punti di discontinuità del sistema del verde e delle fasce ripariali</li>
+<li>aree e siti oggetto di bonifica e/o di attività ad elevato impatto ambientale e/o dismesse da recuperare</li>
+<li>&quot; )</li>
+<li>PR050</li>
+<li>PUG - Piano Urbanistico Generale</li>
+<li>Sindaco: Michele Guerra</li>
+<li>Assessore alla Rigenerazione Urbana: Chiara Vernizzi</li>
+<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
+<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
+<li>Gruppo di lavoro incaricato</li>
+<li>Capogruppo: arch. Andreas Faoro</li>
+<li>SIT: arch. Federico Ghirardelli</li></ul>
+      </div>
+    </div>
+  </main>
+  <script>
+    var width = 2978.99;
+    var height = 3370.51;
+    var hasVectors = true;
+    var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
+    var bounds = [[0, 0], [height, width]];
+    map.fitBounds(bounds);
+
+    var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
+    var overlays = { "Tavola Completa (Raster)": rasterLayer };
+    var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    if (hasVectors) {
+      fetch('vectors.geojson')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          var vecLayer = L.geoJSON(data, {
+            style: function(f) {
+              var p = f.properties || {};
+              return {
+                fillColor: p.fill || p.stroke || '#229955',
+                fillOpacity: p.fill ? 0.6 : 0,
+                color: p.stroke || p.fill || '#229955',
+                weight: Math.max(1, p.w || 1.5),
+                opacity: 0.9
+              };
+            },
+            onEachFeature: function(f, layer) {
+              layer.on({
+                mouseover: function(e) {
+                  var l = e.target;
+                  l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
+                  showProps(f.properties || {});
+                },
+                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+              });
+            }
+          }).addTo(map);
+          ctrl.addOverlay(vecLayer, "Dati Vettoriali (GeoJSON)");
+        })
+        .catch(function(err) { console.error('Vector load error:', err); });
+    }
+
+    function showProps(p) {
+      document.getElementById('info-help').style.display = 'none';
+      document.getElementById('info-content').style.display = 'block';
+      document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
+      document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
+      document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
+      document.getElementById('prop-stroke-box').style.backgroundColor = p.stroke || 'transparent';
+      document.getElementById('prop-weight').textContent = p.w || '-';
+    }
+
+    var contrastActive = false;
+    function toggleContrast() {
+      var el = rasterLayer.getElement();
+      if (el) {
+        el.style.filter = contrastActive ? 'none' : 'contrast(1.7) brightness(0.92) saturate(1.2)';
+      }
+      contrastActive = !contrastActive;
+    }
+  </script>
+</body>
+</html>

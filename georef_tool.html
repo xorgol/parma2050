@@ -3,447 +3,619 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Affine Georeferencer Tool - Parma 2050</title>
-  <link rel="stylesheet" href="leaflet/leaflet.css" />
+  <title>Strumento di Georeferenziazione — Parma 2050</title>
+  <link rel="stylesheet" href="leaflet/leaflet.css">
   <script src="leaflet/leaflet.js"></script>
   <style>
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       display: flex;
       flex-direction: column;
       height: 100vh;
-      background-color: #1e1e24;
-      color: #e0e0e8;
+      background-color: #141820;
+      color: #e2e8f0;
     }
     header {
-      background-color: #111115;
-      padding: 10px 20px;
+      background-color: #0f131a;
+      padding: 10px 18px;
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
+      gap: 10px;
       border-bottom: 2px solid #334466;
     }
-    header h1 {
-      margin: 0;
-      font-size: 1.3rem;
-      color: #7795d1;
+    header h1 { margin: 0; font-size: 1.15rem; color: #93c5fd; }
+    .nav-links { display: flex; gap: 10px; align-items: center; }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      background: #334466;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      font-weight: 600;
     }
-    #app-container {
-      display: flex;
-      flex: 1;
-      overflow: hidden;
-    }
-    .map-pane {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      border: 1px solid #334;
-      position: relative;
-    }
+    .nav-links a.primary { background: #1c6b48; }
+    #app-container { display: flex; flex: 1; min-height: 0; overflow: hidden; }
+    .map-pane { flex: 1; display: flex; flex-direction: column; border-right: 1px solid #2d3748; min-width: 0; }
     .map-title {
-      background-color: #1a1a20;
-      padding: 8px 15px;
-      font-weight: bold;
-      font-size: 0.9rem;
-      border-bottom: 1px solid #334;
+      background: #1a202c;
+      padding: 8px 12px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      border-bottom: 1px solid #2d3748;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
     }
-    .map-canvas {
-      flex: 1;
-      background-color: #151518;
-    }
+    .map-canvas { flex: 1; background: #10141c; }
     #control-panel {
-      width: 320px;
-      background-color: #111115;
-      border-left: 2px solid #334466;
-      border-right: 2px solid #334466;
+      width: 350px;
+      background: #0f131a;
+      border-right: 1px solid #2d3748;
       display: flex;
       flex-direction: column;
-      padding: 15px;
-      box-sizing: border-box;
+      padding: 12px 14px;
       overflow-y: auto;
+      flex-shrink: 0;
+    }
+    label { font-size: 0.78rem; font-weight: 700; color: #94a3b8; margin-top: 8px; margin-bottom: 4px; display: block; }
+    select, input[type="file"] {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 4px;
+      border: 1px solid #475569;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 0.84rem;
     }
     .btn {
-      background-color: #334466;
-      color: white;
+      background: #334466;
+      color: #fff;
       border: none;
-      padding: 10px 15px;
-      font-size: 0.9rem;
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: 4px;
       cursor: pointer;
-      border-radius: 4px;
-      margin-bottom: 10px;
       width: 100%;
-      text-transform: uppercase;
-      font-weight: bold;
-      transition: background-color 0.2s;
+      margin-top: 6px;
     }
-    .btn:hover {
-      background-color: #445588;
-    }
-    .btn-success {
-      background-color: #227744;
-    }
-    .btn-success:hover {
-      background-color: #2a8855;
-    }
-    .point-indicator {
-      display: flex;
-      align-items: center;
-      margin-bottom: 10px;
-      font-size: 0.85rem;
-      background: #1e1e24;
-      padding: 8px;
+    .btn:hover { background: #445588; }
+    .btn-success { background: #1c6b48; }
+    .btn-success:hover { background: #155539; }
+    .btn-warn { background: #b45309; }
+    .btn-warn:hover { background: #92400e; }
+    .btn-row { display: flex; gap: 6px; }
+    .btn-row .btn { flex: 1; }
+    #pick-banner {
+      display: none;
+      margin-top: 8px;
+      padding: 8px 10px;
       border-radius: 4px;
-      border-left: 4px solid #555;
+      background: #7c2d12;
+      color: #ffedd5;
+      font-size: 0.82rem;
+      font-weight: 700;
     }
-    .point-indicator.pt-a { border-left-color: #ff3333; }
-    .point-indicator.pt-b { border-left-color: #33ff33; }
-    .point-indicator.pt-c { border-left-color: #3333ff; }
-    .indicator-coords {
-      margin-left: auto;
-      font-family: monospace;
-      color: #aab;
-    }
-    textarea {
-      background-color: #1a1a20;
-      color: #aab;
-      border: 1px solid #334;
+    .gcp-list { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .gcp-row {
+      background: #1a202c;
+      border-left: 4px solid #3b82f6;
       border-radius: 4px;
-      padding: 8px;
-      font-family: monospace;
+      padding: 6px 8px;
       font-size: 0.75rem;
-      resize: vertical;
-      min-height: 80px;
-      margin-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
     }
-    label {
-      font-size: 0.8rem;
-      font-weight: bold;
-      margin-bottom: 5px;
-      color: #aab;
+    .gcp-coords { font-family: monospace; color: #cbd5e1; }
+    .del-btn {
+      background: #7f1d1d;
+      color: #fff;
+      border: none;
+      border-radius: 3px;
+      padding: 3px 6px;
+      cursor: pointer;
+      font-size: 0.72rem;
     }
     .matrix-display {
-      background-color: #0c0c10;
-      padding: 10px;
+      background: #090d14;
+      padding: 8px;
       border-radius: 4px;
       font-family: monospace;
-      font-size: 0.75rem;
-      color: #33ff33;
-      margin-bottom: 15px;
+      font-size: 0.72rem;
+      color: #4ade80;
+      margin-top: 6px;
       white-space: pre-wrap;
+      border: 1px solid #1e293b;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: #cbd5e1;
+    }
+    .checkbox-row input { width: auto; }
+    #rms-box { font-size: 0.8rem; margin-top: 6px; color: #fbbf24; font-weight: 700; }
+    @media (max-width: 960px) {
+      #app-container { flex-direction: column; overflow-y: auto; }
+      #control-panel { width: 100%; border-right: none; border-bottom: 1px solid #2d3748; }
+      .map-pane { min-height: 360px; }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>Three-Point Affine Georeferencer</h1>
-    <div>Precision Geospatial Alignment</div>
+    <h1>Strumento di Georeferenziazione Interattiva (Punti di Controllo)</h1>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a id="open-webgis-link" class="primary" href="mappa.html">Apri WebGIS</a>
+    </div>
   </header>
 
   <div id="app-container">
-    <!-- Left Pane: PDF Space Map -->
     <div class="map-pane">
       <div class="map-title">
-        <span>PDF Map (Relative Coordinates Simple CRS)</span>
-        <span style="color: #ff3333; font-size: 0.8rem;">Drag the markers to position control points A, B, C</span>
+        <span>1. Tavola PDF Originale</span>
+        <span style="color:#fca5a5; font-size:0.78rem;">Trascina i marker o aggiungi nuovi punti</span>
       </div>
       <div id="map-pdf" class="map-canvas"></div>
     </div>
 
-    <!-- Center Control Panel -->
     <div id="control-panel">
-      <h3>Ground Control Points (GCP)</h3>
-      
-      <div class="point-indicator pt-a">
-        <strong>Point A (Red)</strong>
-        <div class="indicator-coords" id="coords-a">PDF: [0, 0]<br>OSM: [0, 0]</div>
-      </div>
-      
-      <div class="point-indicator pt-b">
-        <strong>Point B (Green)</strong>
-        <div class="indicator-coords" id="coords-b">PDF: [0, 0]<br>OSM: [0, 0]</div>
-      </div>
-      
-      <div class="point-indicator pt-c">
-        <strong>Point C (Blue)</strong>
-        <div class="indicator-coords" id="coords-c">PDF: [0, 0]<br>OSM: [0, 0]</div>
+      <label for="map-selector">Scegli mappa dal catalogo PUG:</label>
+      <select id="map-selector"></select>
+
+      <label for="geojson-upload">Oppure carica GeoJSON locale:</label>
+      <input type="file" id="geojson-upload" accept=".geojson,application/json">
+
+      <button id="btn-add-gcp" class="btn btn-warn" onclick="startAddPair()">+ Aggiungi Punto (Clicca PDF &rarr; Mappa)</button>
+      <div id="pick-banner"></div>
+
+      <div class="btn-row">
+        <button class="btn" onclick="resetDefaultGCPs()">Ripristina Predefiniti</button>
+        <button class="btn" onclick="clearSavedCalibration()">Cancella Salvati</button>
       </div>
 
-      <label for="geojson-upload">1. Upload original PDF GeoJSON:</label>
-      <input type="file" id="geojson-upload" accept=".geojson,application/json" style="margin-bottom: 15px; color: #aab;" />
+      <div id="rms-box">Errore RMS: -</div>
+      <div class="gcp-list" id="gcp-list"></div>
 
-      <label>Transformation Matrix:</label>
-      <div class="matrix-display" id="matrix-output">No points calculated</div>
+      <label>Anteprima sulla mappa reale:</label>
+      <div class="checkbox-row">
+        <input type="checkbox" id="toggle-raster-preview" onchange="refreshPreview()">
+        <label for="toggle-raster-preview" style="margin:0;">Mostra anche raster (opacità 45%)</label>
+      </div>
 
-      <button class="btn btn-success" id="btn-process" disabled>2. Georeference and Download</button>
-      
-      <label>Debug Logs:</label>
-      <textarea id="log-console" readonly></textarea>
+      <label>Matrice Affine Calcolata:</label>
+      <div class="matrix-display" id="matrix-output">-</div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="apply-family">
+        <label for="apply-family" style="margin:0;">Applica a tutte le mappe della stessa famiglia</label>
+      </div>
+
+      <button class="btn btn-success" onclick="saveAndOpenWebGIS()">Salva su browser e Apri in WebGIS</button>
+      <div class="btn-row">
+        <button class="btn" onclick="copyMatrixJson()">Copia Matrice JSON</button>
+        <button class="btn" id="btn-download" onclick="downloadTransformed()">Scarica GeoJSON</button>
+      </div>
+      <div id="status-msg" style="font-size:0.78rem; color:#93c5fd; margin-top:8px;"></div>
     </div>
 
-    <!-- Right Pane: OSM Map -->
     <div class="map-pane">
       <div class="map-title">
-        <span>Real Map (OpenStreetMap / Satellite EPSG:3857)</span>
-        <span style="color: #33ff33; font-size: 0.8rem;">Position markers corresponding to real points A, B, C</span>
+        <span>2. Mappa Reale (OSM / Satellite)</span>
+        <span style="color:#86efac; font-size:0.78rem;">Allinea i marker numerati sul territorio</span>
       </div>
       <div id="map-osm" class="map-canvas"></div>
     </div>
   </div>
 
   <script>
+    var GEOREF_PREFIX = 'parma2050_georef_';
+    var FAMILY_PREFIX = 'parma2050_georef_family_';
+    var PALETTE = ['#ef4444', '#22c55e', '#3b82f6', '#f59e0b', '#a855f7', '#06b6d4', '#ec4899'];
+
     var mapPdf, mapOsm;
-    var markersPdf = {}, markersOsm = {};
-    var originalGeoJSON = null;
-    var transformedLayer = null;
+    var pdfOverlay = null;
+    var previewVectorLayer = null;
+    var previewRasterLayer = null;
+    var catalogMaps = [];
+    var currentMeta = null;
+    var currentGeoJSON = null;
 
-    // Define standard starting control points (Ground Control Points)
-    // Points correspond roughly to:
-    // A: Cathedral/Duomo (Center), B: Airport runway north (NW), C: Railway interchange (E)
-    var initialGCPs = {
-      pdf: {
-        A: [520.89, 269.0],
-        B: [717.0, 185.0],
-        C: [500.0, 480.0]
-      },
-      osm: {
-        A: [44.8030, 10.3303], // Duomo di Parma
-        B: [44.8290, 10.2950], // Aeroporto
-        C: [44.7980, 10.4200]  // East railway area
-      }
-    };
+    var gcpPairs = []; // { id, pdfMarker, osmMarker, color }
+    var nextPairId = 1;
+    var pickState = 'idle'; // 'idle' | 'wait_pdf' | 'wait_osm'
+    var pendingPdfLatLng = null;
 
-    document.addEventListener("DOMContentLoaded", function() {
+    document.addEventListener('DOMContentLoaded', function() {
       initMaps();
-      setupMarkers();
-      setupEventHandlers();
-      calculateAffine();
+      setupFileUpload();
+      loadCatalog();
     });
 
     function initMaps() {
-      // 1. Initialize PDF space map (CRS Simple)
-      mapPdf = L.map('map-pdf', {
-        crs: L.CRS.Simple,
-        minZoom: -1,
-        maxZoom: 3,
-        zoomSnap: 0.5
+      mapPdf = L.map('map-pdf', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5 });
+      mapPdf.on('click', function(e) {
+        if (pickState !== 'wait_pdf') return;
+        pendingPdfLatLng = e.latlng;
+        pickState = 'wait_osm';
+        showBanner('Passo 2/2: Ora clicca il punto corrispondente sulla Mappa Reale a destra.');
       });
-      mapPdf.setView([420.94, 297.6], 0.5);
 
-      // Load background layout overlay
-      var pdfBounds = [[0, 0], [841.89, 595.276]];
-      L.imageOverlay('introduzione/limiti_territorio.webp', pdfBounds).addTo(mapPdf);
-
-      // 2. Initialize real world OSM map
-      mapOsm = L.map('map-osm').setView([44.8015, 10.328], 12);
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap'
+      mapOsm = L.map('map-osm').setView([44.8015, 10.3280], 12);
+      var light = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+        attribution: '&copy; OpenStreetMap &copy; CARTO', subdomains: 'abcd', maxZoom: 20
+      });
+      var osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap', maxZoom: 19
+      });
+      var sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{x}/{y}', {
+        attribution: 'Tiles &copy; Esri', maxZoom: 19
       }).addTo(mapOsm);
+
+      L.control.layers({ 'Satellite (Esri)': sat, 'OpenStreetMap': osm, 'CartoDB Light': light }, null).addTo(mapOsm);
+
+      mapOsm.on('click', function(e) {
+        if (pickState !== 'wait_osm' || !pendingPdfLatLng) return;
+        addGcpPair([pendingPdfLatLng.lat, pendingPdfLatLng.lng], [e.latlng.lat, e.latlng.lng]);
+        pendingPdfLatLng = null;
+        pickState = 'idle';
+        hideBanner();
+        recompute();
+      });
     }
 
-    function setupMarkers() {
-      var colors = { A: '#ff3333', B: '#33ff33', C: '#3333ff' };
+    function loadCatalog() {
+      fetch('maps_catalog.json')
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          catalogMaps = (data.maps || []).filter(function(m) { return m.crs !== 'wgs84'; });
+          var sel = document.getElementById('map-selector');
+          catalogMaps.forEach(function(m) {
+            var opt = document.createElement('option');
+            opt.value = m.id;
+            opt.textContent = m.code + ' — ' + m.title + (m.isVector ? ' [Vettoriale]' : ' [Raster]');
+            sel.appendChild(opt);
+          });
+          sel.addEventListener('change', function() { selectMapById(this.value); });
 
-      // Helper to generate custom colored dot icons
-      function getDotIcon(color) {
-        return L.divIcon({
-          className: 'custom-div-icon',
-          html: `<div style="background-color:${color}; width: 16px; height: 16px; border: 2px solid white; border-radius: 50%; box-shadow: 0 0 4px rgba(0,0,0,0.5);"></div>`,
-          iconSize: [20, 20],
-          iconAnchor: [10, 10]
+          var params = new URLSearchParams(window.location.search);
+          var startId = params.get('map');
+          var chosen = catalogMaps.find(function(m) { return m.id === startId; }) || catalogMaps[0];
+          if (chosen) {
+            sel.value = chosen.id;
+            selectMapById(chosen.id);
+          }
         });
+    }
+
+    function selectMapById(id) {
+      currentMeta = catalogMaps.find(function(m) { return m.id === id; });
+      if (!currentMeta) return;
+      document.getElementById('open-webgis-link').href = 'mappa.html?layers=' + encodeURIComponent(currentMeta.id);
+
+      if (pdfOverlay) mapPdf.removeLayer(pdfOverlay);
+      var bounds = [[0, 0], [currentMeta.height, currentMeta.width]];
+      pdfOverlay = L.imageOverlay(currentMeta.rasterUrl, bounds).addTo(mapPdf);
+      mapPdf.fitBounds(bounds);
+
+      currentGeoJSON = null;
+      if (currentMeta.vectorUrl) {
+        setStatus('Caricamento vettori ' + currentMeta.code + '...');
+        fetch(currentMeta.vectorUrl)
+          .then(function(r) { return r.json(); })
+          .then(function(gj) {
+            currentGeoJSON = gj;
+            setStatus('Caricati ' + (gj.features ? gj.features.length : 0) + ' elementi vettoriali.');
+            refreshPreview();
+          });
+      } else {
+        setStatus('Mappa raster pronta. Usa i punti di controllo per allineare la tavola.');
       }
 
-      ['A', 'B', 'C'].forEach(function(pt) {
-        // PDF marker
-        markersPdf[pt] = L.marker(initialGCPs.pdf[pt], {
-          draggable: true,
-          icon: getDotIcon(colors[pt])
-        }).addTo(mapPdf);
+      seedInitialGCPs(resolveSavedOrDefaultMatrix(currentMeta));
+    }
 
-        markersPdf[pt].on('drag', calculateAffine);
+    function resolveSavedOrDefaultMatrix(meta) {
+      try {
+        var s = localStorage.getItem(GEOREF_PREFIX + meta.id) || localStorage.getItem(FAMILY_PREFIX + meta.family);
+        if (s) return JSON.parse(s);
+      } catch (e) {}
+      return meta.defaultMatrix;
+    }
 
-        // OSM marker
-        markersOsm[pt] = L.marker(initialGCPs.osm[pt], {
-          draggable: true,
-          icon: getDotIcon(colors[pt])
-        }).addTo(mapOsm);
+    function seedInitialGCPs(matrix) {
+      clearAllPairs();
+      var f = currentMeta.mapFrame || [0, 0, currentMeta.width, currentMeta.height];
+      var fx0 = f[0], fy0 = f[1], fx1 = f[2], fy1 = f[3];
+      var dx = fx1 - fx0, dy = fy1 - fy0;
+      var anchors = [
+        [fx0 + dx * 0.45, fy0 + dy * 0.55],
+        [fx0 + dx * 0.30, fy0 + dy * 0.78],
+        [fx0 + dx * 0.70, fy0 + dy * 0.65],
+        [fx0 + dx * 0.45, fy0 + dy * 0.25]
+      ];
+      anchors.forEach(function(pt) {
+        var lon = matrix.A * pt[0] + matrix.B * pt[1] + matrix.E;
+        var lat = matrix.C * pt[0] + matrix.D * pt[1] + matrix.F;
+        addGcpPair([pt[1], pt[0]], [lat, lon]);
+      });
+      recompute();
+    }
 
-        markersOsm[pt].on('drag', calculateAffine);
+    function makeMarkerIcon(num, color) {
+      return L.divIcon({
+        className: 'gcp-icon',
+        html: '<div style="background:' + color + '; color:#fff; width:22px; height:22px; border-radius:50%; border:2px solid #fff; font-size:11px; font-weight:800; display:flex; align-items:center; justify-content:center; box-shadow:0 1px 4px rgba(0,0,0,0.6);">' + num + '</div>',
+        iconSize: [22, 22],
+        iconAnchor: [11, 11]
       });
     }
 
-    function calculateAffine() {
-      // Get current coordinates of the markers
-      var pA = markersPdf.A.getLatLng();
-      var pB = markersPdf.B.getLatLng();
-      var pC = markersPdf.C.getLatLng();
+    function addGcpPair(pdfLatLng, osmLatLng) {
+      var id = nextPairId++;
+      var color = PALETTE[(id - 1) % PALETTE.length];
+      var pdfMarker = L.marker(pdfLatLng, { draggable: true, icon: makeMarkerIcon(id, color) }).addTo(mapPdf);
+      var osmMarker = L.marker(osmLatLng, { draggable: true, icon: makeMarkerIcon(id, color) }).addTo(mapOsm);
+      pdfMarker.on('drag', recompute);
+      osmMarker.on('drag', recompute);
+      gcpPairs.push({ id: id, pdfMarker: pdfMarker, osmMarker: osmMarker, color: color });
+    }
 
-      var gA = markersOsm.A.getLatLng();
-      var gB = markersOsm.B.getLatLng();
-      var gC = markersOsm.C.getLatLng();
+    function removePair(id) {
+      if (gcpPairs.length <= 3) {
+        setStatus('Servono almeno 3 punti di controllo per il calcolo affine.');
+        return;
+      }
+      gcpPairs = gcpPairs.filter(function(p) {
+        if (p.id === id) {
+          mapPdf.removeLayer(p.pdfMarker);
+          mapOsm.removeLayer(p.osmMarker);
+          return false;
+        }
+        return true;
+      });
+      recompute();
+    }
 
-      // System of linear equations to solve:
-      // X coordinates matching:
-      // A*x + B*y + E = lon
-      // Y coordinates matching:
-      // C*x + D*y + F = lat
+    function clearAllPairs() {
+      gcpPairs.forEach(function(p) {
+        mapPdf.removeLayer(p.pdfMarker);
+        mapOsm.removeLayer(p.osmMarker);
+      });
+      gcpPairs = [];
+      nextPairId = 1;
+    }
 
-      // Cramer's rule determinant:
-      var det = pA.lng * (pB.lat - pC.lat) - pA.lat * (pB.lng - pC.lng) + (pB.lng * pC.lat - pC.lng * pB.lat);
-      if (Math.abs(det) < 1e-7) {
-        document.getElementById("matrix-output").textContent = "Error: Collinear points!";
+    function resetDefaultGCPs() {
+      if (!currentMeta) return;
+      seedInitialGCPs(currentMeta.defaultMatrix);
+      setStatus('Ripristinati i punti predefiniti.');
+    }
+
+    function clearSavedCalibration() {
+      if (!currentMeta) return;
+      localStorage.removeItem(GEOREF_PREFIX + currentMeta.id);
+      localStorage.removeItem(FAMILY_PREFIX + currentMeta.family);
+      seedInitialGCPs(currentMeta.defaultMatrix);
+      setStatus('Calibrazione locale rimossa.');
+    }
+
+    function startAddPair() {
+      pickState = 'wait_pdf';
+      pendingPdfLatLng = null;
+      showBanner('Passo 1/2: Clicca un punto riconoscibile sulla Tavola PDF a sinistra.');
+    }
+
+    function showBanner(msg) {
+      var b = document.getElementById('pick-banner');
+      b.textContent = msg;
+      b.style.display = 'block';
+    }
+    function hideBanner() { document.getElementById('pick-banner').style.display = 'none'; }
+
+    function solve3(M, b) {
+      var a = M.map(function(row, idx) { return row.concat([b[idx]]); });
+      for (var i = 0; i < 3; i++) {
+        var piv = i;
+        for (var r = i + 1; r < 3; r++) {
+          if (Math.abs(a[r][i]) > Math.abs(a[piv][i])) piv = r;
+        }
+        var tmp = a[i]; a[i] = a[piv]; a[piv] = tmp;
+        if (Math.abs(a[i][i]) < 1e-12) return null;
+        for (var r2 = i + 1; r2 < 3; r2++) {
+          var f = a[r2][i] / a[i][i];
+          for (var c = i; c < 4; c++) a[r2][c] -= f * a[i][c];
+        }
+      }
+      var x = [0, 0, 0];
+      for (var k = 2; k >= 0; k--) {
+        var s = a[k][3];
+        for (var c2 = k + 1; c2 < 3; c2++) s -= a[k][c2] * x[c2];
+        x[k] = s / a[k][k];
+      }
+      return x;
+    }
+
+    function computeLeastSquaresMatrix() {
+      if (gcpPairs.length < 3) return null;
+      var sx = 0, sy = 0, sxx = 0, sxy = 0, syy = 0, n = gcpPairs.length;
+      var blon = [0, 0, 0], blat = [0, 0, 0];
+
+      gcpPairs.forEach(function(p) {
+        var pdf = p.pdfMarker.getLatLng();
+        var osm = p.osmMarker.getLatLng();
+        var x = pdf.lng, y = pdf.lat, lon = osm.lng, lat = osm.lat;
+        sx += x; sy += y; sxx += x * x; sxy += x * y; syy += y * y;
+        blon[0] += x * lon; blon[1] += y * lon; blon[2] += lon;
+        blat[0] += x * lat; blat[1] += y * lat; blat[2] += lat;
+      });
+
+      var M = [[sxx, sxy, sx], [sxy, syy, sy], [sx, sy, n]];
+      var resLon = solve3(M, blon);
+      var resLat = solve3(M, blat);
+      if (!resLon || !resLat) return null;
+      return { A: resLon[0], B: resLon[1], E: resLon[2], C: resLat[0], D: resLat[1], F: resLat[2] };
+    }
+
+    function recompute() {
+      var m = computeLeastSquaresMatrix();
+      var listEl = document.getElementById('gcp-list');
+      listEl.innerHTML = '';
+
+      if (!m) {
+        document.getElementById('matrix-output').textContent = 'Errore: punti collineari o insufficienti';
         return null;
       }
 
-      // Solve for Lon coefficients (A, B, E)
-      var A = (gA.lng * (pB.lat - pC.lat) - pA.lat * (gB.lng - gC.lng) + (gB.lng * pC.lat - gC.lng * pB.lat)) / det;
-      var B = (pA.lng * (gB.lng - gC.lng) - gA.lng * (pB.lng - pC.lng) + (pB.lng * gC.lng - pC.lng * gB.lng)) / det;
-      var E = (pA.lng * (pB.lat * gC.lng - pC.lat * gB.lng) - pA.lat * (pB.lng * gC.lng - pC.lng * gB.lng) + gA.lng * (pB.lng * pC.lat - pC.lng * pB.lat)) / det;
+      var sumSq = 0;
+      gcpPairs.forEach(function(p) {
+        var pdf = p.pdfMarker.getLatLng();
+        var osm = p.osmMarker.getLatLng();
+        var plon = m.A * pdf.lng + m.B * pdf.lat + m.E;
+        var plat = m.C * pdf.lng + m.D * pdf.lat + m.F;
+        var dx = (plon - osm.lng) * 111320 * Math.cos(osm.lat * Math.PI / 180);
+        var dy = (plat - osm.lat) * 111320;
+        var errM = Math.hypot(dx, dy);
+        sumSq += errM * errM;
 
-      // Solve for Lat coefficients (C, D, F)
-      var C = (gA.lat * (pB.lat - pC.lat) - pA.lat * (gB.lat - gC.lat) + (gB.lat * pC.lat - gC.lat * pB.lat)) / det;
-      var D = (pA.lng * (gB.lat - gC.lat) - gA.lat * (pB.lng - pC.lng) + (pB.lng * gC.lat - pC.lng * gB.lat)) / det;
-      var F = (pA.lng * (pB.lat * gC.lat - pC.lat * gB.lat) - pA.lat * (pB.lng * gC.lat - pC.lng * gB.lat) + gA.lat * (pB.lng * pC.lat - pC.lng * pB.lat)) / det;
+        var row = document.createElement('div');
+        row.className = 'gcp-row';
+        row.style.borderLeftColor = p.color;
+        row.innerHTML = '<div><strong>#' + p.id + '</strong> (err: ' + errM.toFixed(1) + ' m)<div class="gcp-coords">' +
+          'PDF [' + pdf.lng.toFixed(1) + ', ' + pdf.lat.toFixed(1) + '] &rarr; [' + osm.lat.toFixed(5) + ', ' + osm.lng.toFixed(5) + ']</div></div>' +
+          '<button class="del-btn" onclick="removePair(' + p.id + ')">Elimina</button>';
+        listEl.appendChild(row);
+      });
 
-      // Update indicators
-      document.getElementById("coords-a").innerHTML = `PDF: [${pA.lng.toFixed(2)}, ${pA.lat.toFixed(2)}]<br>OSM: [${gA.lng.toFixed(5)}, ${gA.lat.toFixed(5)}]`;
-      document.getElementById("coords-b").innerHTML = `PDF: [${pB.lng.toFixed(2)}, ${pB.lat.toFixed(2)}]<br>OSM: [${gB.lng.toFixed(5)}, ${gB.lat.toFixed(5)}]`;
-      document.getElementById("coords-c").innerHTML = `PDF: [${pC.lng.toFixed(2)}, ${pC.lat.toFixed(2)}]<br>OSM: [${gC.lng.toFixed(5)}, ${gC.lat.toFixed(5)}]`;
+      var rms = Math.sqrt(sumSq / gcpPairs.length);
+      document.getElementById('rms-box').textContent = 'Errore RMS (' + gcpPairs.length + ' punti): ' + rms.toFixed(1) + ' m';
+      document.getElementById('matrix-output').textContent =
+        'A=' + m.A.toExponential(5) + ' B=' + m.B.toExponential(5) + ' E=' + m.E.toFixed(6) + '\n' +
+        'C=' + m.C.toExponential(5) + ' D=' + m.D.toExponential(5) + ' F=' + m.F.toFixed(6);
 
-      var matrixStr = `lon = (${A.toExponential(4)})*x + (${B.toExponential(4)})*y + (${E.toFixed(5)})\nlat = (${C.toExponential(4)})*x + (${D.toExponential(4)})*y + (${F.toFixed(5)})`;
-      document.getElementById("matrix-output").textContent = matrixStr;
-
-      // Trigger re-projection preview if geojson loaded
-      if (originalGeoJSON) {
-        previewTransformedGeoJSON(A, B, E, C, D, F);
-      }
-
-      return { A: A, B: B, E: E, C: C, D: D, F: F };
+      refreshPreview(m);
+      return m;
     }
 
-    function setupEventHandlers() {
-      var fileInput = document.getElementById("geojson-upload");
-      fileInput.addEventListener("change", function(e) {
+    function projectGeoJSON(gj, m) {
+      function proj(pt) { return [m.A * pt[0] + m.B * pt[1] + m.E, m.C * pt[0] + m.D * pt[1] + m.F]; }
+      function walkC(c) { return typeof c[0] === 'number' ? proj(c) : c.map(walkC); }
+      function walkG(g) {
+        if (!g) return null;
+        if (g.type === 'GeometryCollection') return { type: 'GeometryCollection', geometries: g.geometries.map(walkG) };
+        return { type: g.type, coordinates: walkC(g.coordinates) };
+      }
+      return {
+        type: 'FeatureCollection',
+        features: (gj.features || []).map(function(f) {
+          return { type: 'Feature', geometry: walkG(f.geometry), properties: f.properties };
+        })
+      };
+    }
+
+    function refreshPreview(m) {
+      if (!m) m = computeLeastSquaresMatrix();
+      if (!m) return;
+
+      if (previewRasterLayer) { mapOsm.removeLayer(previewRasterLayer); previewRasterLayer = null; }
+      if (previewVectorLayer) { mapOsm.removeLayer(previewVectorLayer); previewVectorLayer = null; }
+
+      var showRaster = document.getElementById('toggle-raster-preview').checked || !currentGeoJSON;
+      if (showRaster && currentMeta) {
+        var corners = [[0, 0], [currentMeta.width, 0], [currentMeta.width, currentMeta.height], [0, currentMeta.height]].map(function(pt) {
+          var lon = m.A * pt[0] + m.B * pt[1] + m.E;
+          var lat = m.C * pt[0] + m.D * pt[1] + m.F;
+          return [lat, lon];
+        });
+        previewRasterLayer = L.imageOverlay(currentMeta.rasterUrl, L.latLngBounds(corners), { opacity: 0.45 }).addTo(mapOsm);
+      }
+
+      if (currentGeoJSON) {
+        var projected = projectGeoJSON(currentGeoJSON, m);
+        previewVectorLayer = L.geoJSON(projected, {
+          renderer: L.canvas({ padding: 0.5 }),
+          style: function(f) {
+            var p = f.properties || {};
+            return {
+              color: p.stroke || p.fill || '#ef4444',
+              fillColor: p.fill || '#ef4444',
+              fillOpacity: p.fill ? 0.5 : 0,
+              weight: Math.max(1.2, p.w || 1.5),
+              opacity: 0.9
+            };
+          }
+        }).addTo(mapOsm);
+      }
+    }
+
+    function saveAndOpenWebGIS() {
+      var m = computeLeastSquaresMatrix();
+      if (!m || !currentMeta) return;
+      localStorage.setItem(GEOREF_PREFIX + currentMeta.id, JSON.stringify(m));
+      if (document.getElementById('apply-family').checked) {
+        localStorage.setItem(FAMILY_PREFIX + currentMeta.family, JSON.stringify(m));
+      }
+      window.location.href = 'mappa.html?layers=' + encodeURIComponent(currentMeta.id);
+    }
+
+    function copyMatrixJson() {
+      var m = computeLeastSquaresMatrix();
+      if (!m) return;
+      var txt = JSON.stringify(m, null, 2);
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() { setStatus('Matrice JSON copiata negli appunti.'); });
+      } else {
+        setStatus(txt);
+      }
+    }
+
+    function downloadTransformed() {
+      var m = computeLeastSquaresMatrix();
+      if (!m || !currentGeoJSON) {
+        setStatus('Nessun GeoJSON vettoriale disponibile per il download su questa mappa.');
+        return;
+      }
+      var out = projectGeoJSON(currentGeoJSON, m);
+      var blob = new Blob([JSON.stringify(out)], { type: 'application/json' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = (currentMeta ? currentMeta.id : 'georeferenced') + '_georef.geojson';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setStatus('GeoJSON georeferenziato scaricato.');
+    }
+
+    function setupFileUpload() {
+      document.getElementById('geojson-upload').addEventListener('change', function(e) {
         var file = e.target.files[0];
         if (!file) return;
-
         var reader = new FileReader();
-        reader.onload = function(event) {
+        reader.onload = function(ev) {
           try {
-            originalGeoJSON = JSON.parse(event.target.result);
-            logConsole("GeoJSON loaded successfully. " + originalGeoJSON.features.length + " elements.");
-            document.getElementById("btn-process").disabled = false;
-            // Force recalculation and preview
-            calculateAffine();
-          } catch(err) {
-            logConsole("JSON read error: " + err.message);
+            currentGeoJSON = JSON.parse(ev.target.result);
+            setStatus('GeoJSON locale caricato: ' + currentGeoJSON.features.length + ' geometrie.');
+            recompute();
+          } catch (err) {
+            setStatus('Errore JSON: ' + err.message);
           }
         };
         reader.readAsText(file);
       });
-
-      document.getElementById("btn-process").addEventListener("click", function() {
-        var matrix = calculateAffine();
-        if (!matrix) return;
-
-        var output = transformGeoJSON(originalGeoJSON, matrix);
-        
-        // Export file download link
-        var dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(output, null, 2));
-        var downloadAnchor = document.createElement('a');
-        downloadAnchor.setAttribute("href", dataStr);
-        downloadAnchor.setAttribute("download", "georeferenced.geojson");
-        document.body.appendChild(downloadAnchor);
-        downloadAnchor.click();
-        downloadAnchor.remove();
-        logConsole("Georeferenced GeoJSON generated and downloaded.");
-      });
     }
 
-    function transformGeoJSON(geojson, matrix) {
-      function project(x, y) {
-        var lon = matrix.A * x + matrix.B * y + matrix.E;
-        var lat = matrix.C * x + matrix.D * y + matrix.F;
-        return [lon, lat];
-      }
-
-      function transformGeometry(geom) {
-        if (!geom) return null;
-        if (geom.type === "GeometryCollection") {
-          return {
-            type: "GeometryCollection",
-            geometries: geom.geometries.map(transformGeometry)
-          };
-        }
-        var newCoords;
-        if (geom.type === "Polygon") {
-          newCoords = geom.coordinates.map(function(ring) {
-            return ring.map(function(pt) { return project(pt[0], pt[1]); });
-          });
-        } else if (geom.type === "LineString") {
-          newCoords = geom.coordinates.map(function(pt) {
-            return project(pt[0], pt[1]);
-          });
-        } else if (geom.type === "MultiLineString") {
-          newCoords = geom.coordinates.map(function(line) {
-            return line.map(function(pt) { return project(pt[0], pt[1]); });
-          });
-        } else if (geom.type === "MultiPolygon") {
-          newCoords = geom.coordinates.map(function(poly) {
-            return poly.map(function(ring) {
-              return ring.map(function(pt) { return project(pt[0], pt[1]); });
-            });
-          });
-        } else if (geom.type === "Point") {
-          newCoords = project(geom.coordinates[0], geom.coordinates[1]);
-        }
-        return {
-          type: geom.type,
-          coordinates: newCoords
-        };
-      }
-
-      var outFeatures = geojson.features.map(function(feat) {
-        return {
-          type: "Feature",
-          geometry: transformGeometry(feat.geometry),
-          properties: feat.properties
-        };
-      });
-
-      return {
-        type: "FeatureCollection",
-        features: outFeatures
-      };
-    }
-
-    function previewTransformedGeoJSON(A, B, E, C, D, F) {
-      if (transformedLayer) {
-        mapOsm.removeLayer(transformedLayer);
-      }
-
-      var matrix = { A: A, B: B, E: E, C: C, D: D, F: F };
-      var projectedData = transformGeoJSON(originalGeoJSON, matrix);
-
-      transformedLayer = L.geoJSON(projectedData, {
-        style: {
-          color: '#ff3333',
-          weight: 2,
-          fillColor: '#ff3333',
-          fillOpacity: 0.2
-        }
-      }).addTo(mapOsm);
-    }
-
-    function logConsole(msg) {
-      var consoleEl = document.getElementById("log-console");
-      consoleEl.value += msg + "\n";
-      consoleEl.scrollTop = consoleEl.scrollHeight;
-    }
+    function setStatus(msg) { document.getElementById('status-msg').textContent = msg; }
   </script>
 </body>
 </html>
