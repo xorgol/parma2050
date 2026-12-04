@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
         pageLinks.forEach(function(link) {
             var option = document.createElement("option");
-            option.text = link.text.length > 34 ? link.text.substring(0, 31) + "..." : link.text;
+            option.text = link.text.length > 52 ? link.text.substring(0, 49) + "..." : link.text;
             option.value = "#" + link.id;
             select.add(option);
         });
