@@ -605,6 +605,7 @@
       var order = [];
 
       catalogMaps.forEach(function(m) {
+        if (m.overlayDefault === false) return;
         if (currentFilter === 'vector' && !m.isVector) return;
         if (currentFilter === '25k' && m.scale.indexOf('25.000') === -1) return;
         if (query) {

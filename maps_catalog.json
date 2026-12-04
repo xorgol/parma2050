@@ -13,7 +13,7 @@
       "rasterUrl": "introduzione/limiti_territorio.webp",
       "vectorUrl": "introduzione/limiti_tu_georef.geojson",
       "isVector": true,
-      "featureCount": 42,
+      "featureCount": 41,
       "width": 595.28,
       "height": 841.89,
       "mapFrame": [
@@ -23,12 +23,12 @@
         841.89
       ],
       "defaultMatrix": {
-        "A": 1.0,
-        "B": 0.0,
-        "E": 0.0,
-        "C": 0.0,
-        "D": 1.0,
-        "F": 0.0
+        "A": 0.0005079657920952918,
+        "B": 1.346788827962002e-07,
+        "E": 10.165844278487109,
+        "C": 2.3039932732313373e-06,
+        "D": 0.0003457252966851541,
+        "F": 44.619777301627295
       },
       "defaultColor": "#cc3322",
       "needsCalibration": false,
@@ -53,7 +53,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -87,7 +87,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -121,7 +121,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -155,7 +155,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -189,7 +189,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -223,7 +223,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -257,7 +257,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -291,7 +291,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -317,15 +317,15 @@
       "crs": "pdf",
       "pageUrl": "temi/scuola_pop/index.html",
       "rasterUrl": "temi/scuola_pop/scuola_pop.webp",
-      "vectorUrl": "temi/scuola_pop/vectors.geojson",
-      "isVector": true,
-      "featureCount": 37,
+      "vectorUrl": null,
+      "isVector": false,
+      "featureCount": 0,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -359,7 +359,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -393,7 +393,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -427,7 +427,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -461,7 +461,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -495,7 +495,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -529,7 +529,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -563,7 +563,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -597,7 +597,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -631,7 +631,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -665,7 +665,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -693,7 +693,7 @@
       "rasterUrl": "temi/microzonazione/c012_cle_generale/map.webp",
       "vectorUrl": "temi/microzonazione/c012_cle_generale/vectors.geojson",
       "isVector": true,
-      "featureCount": 6821,
+      "featureCount": 6720,
       "width": 2384.0,
       "height": 3370.0,
       "mapFrame": [
@@ -703,15 +703,15 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011156916907933643,
+        "B": -6.437421466976645e-06,
+        "E": 10.212796175647211,
+        "C": 4.5794558942475744e-06,
+        "D": 7.93681276855451e-05,
+        "F": 44.63848686374219
       },
       "defaultColor": "#dd5522",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -737,15 +737,15 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011156916907933643,
+        "B": -6.437421466976645e-06,
+        "E": 10.212796175647211,
+        "C": 4.5794558942475744e-06,
+        "D": 7.93681276855451e-05,
+        "F": 44.63848686374219
       },
       "defaultColor": "#aa33aa",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -761,22 +761,22 @@
       "rasterUrl": "temi/microzonazione/c016_ms3_indagini/map.webp",
       "vectorUrl": "temi/microzonazione/c016_ms3_indagini/vectors.geojson",
       "isVector": true,
-      "featureCount": 947,
+      "featureCount": 934,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -795,22 +795,22 @@
       "rasterUrl": "temi/microzonazione/c022_ms3_frequenze/map.webp",
       "vectorUrl": "temi/microzonazione/c022_ms3_frequenze/vectors.geojson",
       "isVector": true,
-      "featureCount": 373,
+      "featureCount": 361,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -829,22 +829,22 @@
       "rasterUrl": "temi/microzonazione/c028_ms3_effetti/map.webp",
       "vectorUrl": "temi/microzonazione/c028_ms3_effetti/vectors.geojson",
       "isVector": true,
-      "featureCount": 486,
+      "featureCount": 463,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -863,22 +863,22 @@
       "rasterUrl": "temi/microzonazione/c034_ms3_vs/map.webp",
       "vectorUrl": "temi/microzonazione/c034_ms3_vs/vectors.geojson",
       "isVector": true,
-      "featureCount": 1568,
+      "featureCount": 1541,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -897,22 +897,22 @@
       "rasterUrl": "temi/microzonazione/c040_ms3_fapga/map.webp",
       "vectorUrl": "temi/microzonazione/c040_ms3_fapga/vectors.geojson",
       "isVector": true,
-      "featureCount": 1545,
+      "featureCount": 1494,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -931,22 +931,22 @@
       "rasterUrl": "temi/microzonazione/c046_ms3_fasa_01_05/map.webp",
       "vectorUrl": "temi/microzonazione/c046_ms3_fasa_01_05/vectors.geojson",
       "isVector": true,
-      "featureCount": 1548,
+      "featureCount": 1497,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -965,22 +965,22 @@
       "rasterUrl": "temi/microzonazione/c052_ms3_fasa_04_08/map.webp",
       "vectorUrl": "temi/microzonazione/c052_ms3_fasa_04_08/vectors.geojson",
       "isVector": true,
-      "featureCount": 1641,
+      "featureCount": 1587,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -999,22 +999,22 @@
       "rasterUrl": "temi/microzonazione/c058_ms3_fasa_07_11/map.webp",
       "vectorUrl": "temi/microzonazione/c058_ms3_fasa_07_11/vectors.geojson",
       "isVector": true,
-      "featureCount": 1603,
+      "featureCount": 1549,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1033,22 +1033,22 @@
       "rasterUrl": "temi/microzonazione/c064_ms3_fasa_05_15/map.webp",
       "vectorUrl": "temi/microzonazione/c064_ms3_fasa_05_15/vectors.geojson",
       "isVector": true,
-      "featureCount": 1547,
+      "featureCount": 1518,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1067,22 +1067,22 @@
       "rasterUrl": "temi/microzonazione/c070_ms3_fhsi_01_05/map.webp",
       "vectorUrl": "temi/microzonazione/c070_ms3_fhsi_01_05/vectors.geojson",
       "isVector": true,
-      "featureCount": 1563,
+      "featureCount": 1512,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1101,22 +1101,22 @@
       "rasterUrl": "temi/microzonazione/c076_ms3_fhsi_05_10/map.webp",
       "vectorUrl": "temi/microzonazione/c076_ms3_fhsi_05_10/vectors.geojson",
       "isVector": true,
-      "featureCount": 1605,
+      "featureCount": 1552,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1135,22 +1135,22 @@
       "rasterUrl": "temi/microzonazione/c082_ms3_fhsi_05_15/map.webp",
       "vectorUrl": "temi/microzonazione/c082_ms3_fhsi_05_15/vectors.geojson",
       "isVector": true,
-      "featureCount": 1537,
+      "featureCount": 1507,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1169,22 +1169,22 @@
       "rasterUrl": "temi/microzonazione/c088_ms3_hsm/map.webp",
       "vectorUrl": "temi/microzonazione/c088_ms3_hsm/vectors.geojson",
       "isVector": true,
-      "featureCount": 1903,
+      "featureCount": 1844,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1203,22 +1203,22 @@
       "rasterUrl": "temi/microzonazione/c094_ms3_h_04_08/map.webp",
       "vectorUrl": "temi/microzonazione/c094_ms3_h_04_08/vectors.geojson",
       "isVector": true,
-      "featureCount": 1927,
+      "featureCount": 1862,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1237,22 +1237,22 @@
       "rasterUrl": "temi/microzonazione/c100_ms3_h_07_11/map.webp",
       "vectorUrl": "temi/microzonazione/c100_ms3_h_07_11/vectors.geojson",
       "isVector": true,
-      "featureCount": 1925,
+      "featureCount": 1860,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1271,22 +1271,22 @@
       "rasterUrl": "temi/microzonazione/c106_ms3_h_05_15/map.webp",
       "vectorUrl": "temi/microzonazione/c106_ms3_h_05_15/vectors.geojson",
       "isVector": true,
-      "featureCount": 1817,
+      "featureCount": 1781,
       "width": 3370.0,
       "height": 2384.0,
       "mapFrame": [
-        14.0,
-        14.0,
-        2240.0,
-        2370.0
+        15.0,
+        15.0,
+        2155.0,
+        2368.0
       ],
       "defaultMatrix": {
-        "A": 0.00011176337971470463,
-        "B": -4.029398692444504e-06,
-        "E": 10.20668685114656,
-        "C": 4.1187518869716345e-06,
-        "D": 8.332777547470556e-05,
-        "F": 44.687547489201805
+        "A": 0.00011114384052923767,
+        "B": -6.3830920147622915e-06,
+        "E": 10.211677241387394,
+        "C": 4.52195882320433e-06,
+        "D": 7.91425605802822e-05,
+        "F": 44.695414377546264
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
@@ -1311,7 +1311,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1345,7 +1345,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1367,31 +1367,31 @@
       "section": "vision",
       "sectionTitle": "Allegato D — Vision",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_vision_d004",
       "crs": "pdf",
       "pageUrl": "vision/d004_densita_arborea/index.html",
       "rasterUrl": "vision/d004_densita_arborea/map.webp",
       "vectorUrl": "vision/d004_densita_arborea/vectors.geojson",
       "isVector": true,
-      "featureCount": 29,
+      "featureCount": 22,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.385600726044815e-05,
+        "B": -3.7473568536257187e-07,
+        "E": 10.27973468118131,
+        "C": 2.6657964713385454e-07,
+        "D": 3.119830695835226e-05,
+        "F": 44.7442685885561
       },
       "defaultColor": "#339944",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -1413,7 +1413,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1447,7 +1447,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1481,7 +1481,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1515,7 +1515,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1549,7 +1549,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1583,7 +1583,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1605,31 +1605,31 @@
       "section": "vision",
       "sectionTitle": "Allegato D — Vision",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_vision_2979",
       "crs": "pdf",
       "pageUrl": "vision/d013_tessuti_10k/index.html",
       "rasterUrl": "vision/d013_tessuti_10k/map.webp",
       "vectorUrl": "vision/d013_tessuti_10k/vectors.geojson",
       "isVector": true,
-      "featureCount": 3918,
+      "featureCount": 3897,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.5096764635302344e-05,
+        "B": -1.1938402434311852e-06,
+        "E": 10.280443152633447,
+        "C": 8.492746307845149e-07,
+        "D": 3.208095752003371e-05,
+        "F": 44.75036841362067
       },
       "defaultColor": "#996633",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -1651,7 +1651,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1677,15 +1677,15 @@
       "crs": "pdf",
       "pageUrl": "vision/d015_accessibilita_tpl/index.html",
       "rasterUrl": "vision/d015_accessibilita_tpl/map.webp",
-      "vectorUrl": "vision/d015_accessibilita_tpl/vectors.geojson",
-      "isVector": true,
-      "featureCount": 6,
+      "vectorUrl": null,
+      "isVector": false,
+      "featureCount": 0,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1719,7 +1719,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1753,7 +1753,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1787,7 +1787,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1809,31 +1809,31 @@
       "section": "vision",
       "sectionTitle": "Allegato D — Vision",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_vision_2979",
       "crs": "pdf",
       "pageUrl": "vision/d019_densita_residenziale/index.html",
       "rasterUrl": "vision/d019_densita_residenziale/map.webp",
       "vectorUrl": "vision/d019_densita_residenziale/vectors.geojson",
       "isVector": true,
-      "featureCount": 2825,
+      "featureCount": 2774,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.5096764635302344e-05,
+        "B": -1.1938402434311852e-06,
+        "E": 10.280443152633447,
+        "C": 8.492746307845149e-07,
+        "D": 3.208095752003371e-05,
+        "F": 44.75036841362067
       },
       "defaultColor": "#cc5533",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -1843,31 +1843,31 @@
       "section": "vision",
       "sectionTitle": "Allegato D — Vision",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_vision_2979",
       "crs": "pdf",
       "pageUrl": "vision/d020_edilizia_popolare/index.html",
       "rasterUrl": "vision/d020_edilizia_popolare/map.webp",
       "vectorUrl": "vision/d020_edilizia_popolare/vectors.geojson",
       "isVector": true,
-      "featureCount": 1483,
+      "featureCount": 1473,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.5096764635302344e-05,
+        "B": -1.1938402434311852e-06,
+        "E": 10.280443152633447,
+        "C": 8.492746307845149e-07,
+        "D": 3.208095752003371e-05,
+        "F": 44.75036841362067
       },
       "defaultColor": "#aa4433",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -1889,7 +1889,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1923,7 +1923,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1957,7 +1957,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -1991,7 +1991,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2025,7 +2025,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2059,7 +2059,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2093,7 +2093,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2127,7 +2127,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2161,7 +2161,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2195,7 +2195,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2229,7 +2229,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2263,7 +2263,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2297,7 +2297,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2323,15 +2323,15 @@
       "crs": "pdf",
       "pageUrl": "schemi/f001_assetto_strutturale/index.html",
       "rasterUrl": "schemi/f001_assetto_strutturale/map.webp",
-      "vectorUrl": "schemi/f001_assetto_strutturale/vectors.geojson",
-      "isVector": true,
-      "featureCount": 79,
+      "vectorUrl": null,
+      "isVector": false,
+      "featureCount": 0,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2365,7 +2365,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2391,15 +2391,15 @@
       "crs": "pdf",
       "pageUrl": "schemi/f003_correlazioni_servizi/index.html",
       "rasterUrl": "schemi/f003_correlazioni_servizi/map.webp",
-      "vectorUrl": "schemi/f003_correlazioni_servizi/vectors.geojson",
-      "isVector": true,
-      "featureCount": 98,
+      "vectorUrl": null,
+      "isVector": false,
+      "featureCount": 0,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2424,28 +2424,28 @@
       "family": "cs_2k_4119",
       "crs": "pdf",
       "pageUrl": "disciplina/d2_centro_storico/index.html",
-      "rasterUrl": "disciplina/d2_centro_storico/map.webp",
+      "rasterUrl": "disciplina/d2_centro_storico/map_overlay.webp",
       "vectorUrl": null,
       "isVector": false,
       "featureCount": 0,
-      "width": 4119.0,
+      "width": 3040.0,
       "height": 2384.25,
       "mapFrame": [
-        14.0,
-        14.0,
-        3300.0,
-        2370.0
+        0.0,
+        0.0,
+        3040.0,
+        2384.25
       ],
       "defaultMatrix": {
-        "A": 8.919765866867384e-06,
-        "B": 1.3254878271446724e-07,
-        "E": 10.313124388170673,
-        "C": -9.989550071849958e-08,
-        "D": 6.341173830839623e-06,
-        "F": 44.79410614836982
+        "A": 8.813948860434118e-06,
+        "B": 1.893547493659669e-08,
+        "E": 10.31410638435925,
+        "C": -1.353086734631698e-08,
+        "D": 6.2982509404747304e-06,
+        "F": 44.79522550059906
       },
       "defaultColor": "#aa5522",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -2461,25 +2461,25 @@
       "rasterUrl": "disciplina/d3_incentivi/map.webp",
       "vectorUrl": "disciplina/d3_incentivi/vectors.geojson",
       "isVector": true,
-      "featureCount": 378,
+      "featureCount": 370,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 6.689824400150537e-05,
-        "B": 9.941158703585043e-07,
-        "E": 10.24658220790865,
-        "C": -7.492162553887468e-07,
-        "D": 4.755880373129717e-05,
-        "F": 44.72225648148918
+        "A": 6.766374042033943e-05,
+        "B": 9.876299142918329e-07,
+        "E": 10.252038842020255,
+        "C": -7.025806303875753e-07,
+        "D": 4.813466330957656e-05,
+        "F": 44.72099321490191
       },
       "defaultColor": "#5566bb",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -2501,7 +2501,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2523,7 +2523,7 @@
       "section": "vincoli",
       "sectionTitle": "Allegato I — Tavola dei Vincoli",
       "scale": "1:25.000",
-      "family": "vincoli_25k_2384",
+      "family": "vincoli_tv_25k_2384",
       "crs": "pdf",
       "pageUrl": "vincoli/i002_tv1a_ambientali/index.html",
       "rasterUrl": "vincoli/i002_tv1a_ambientali/map.webp",
@@ -2539,12 +2539,12 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011489412597494593,
+        "B": -1.6433697517481392e-06,
+        "E": 10.191765456606399,
+        "C": 1.1690611426760714e-06,
+        "D": 8.173343707717473e-05,
+        "F": 44.64156314883496
       },
       "defaultColor": "#338844",
       "needsCalibration": false,
@@ -2557,7 +2557,7 @@
       "section": "vincoli",
       "sectionTitle": "Allegato I — Tavola dei Vincoli",
       "scale": "1:25.000",
-      "family": "vincoli_25k_2384",
+      "family": "vincoli_tv_25k_2384",
       "crs": "pdf",
       "pageUrl": "vincoli/i016_tv1b_idraulici/index.html",
       "rasterUrl": "vincoli/i016_tv1b_idraulici/map.webp",
@@ -2573,12 +2573,12 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011489412597494593,
+        "B": -1.6433697517481392e-06,
+        "E": 10.191765456606399,
+        "C": 1.1690611426760714e-06,
+        "D": 8.173343707717473e-05,
+        "F": 44.64156314883496
       },
       "defaultColor": "#2277cc",
       "needsCalibration": false,
@@ -2591,7 +2591,7 @@
       "section": "vincoli",
       "sectionTitle": "Allegato I — Tavola dei Vincoli",
       "scale": "1:25.000",
-      "family": "vincoli_25k_2384",
+      "family": "vincoli_tv_25k_2384",
       "crs": "pdf",
       "pageUrl": "vincoli/i030_tv2_edificato_storico/index.html",
       "rasterUrl": "vincoli/i030_tv2_edificato_storico/map.webp",
@@ -2607,12 +2607,12 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011489412597494593,
+        "B": -1.6433697517481392e-06,
+        "E": 10.191765456606399,
+        "C": 1.1690611426760714e-06,
+        "D": 8.173343707717473e-05,
+        "F": 44.64156314883496
       },
       "defaultColor": "#aa5522",
       "needsCalibration": false,
@@ -2625,7 +2625,7 @@
       "section": "vincoli",
       "sectionTitle": "Allegato I — Tavola dei Vincoli",
       "scale": "1:25.000",
-      "family": "vincoli_25k_2384",
+      "family": "vincoli_tv_25k_2384",
       "crs": "pdf",
       "pageUrl": "vincoli/i044_tv3_rispetti/index.html",
       "rasterUrl": "vincoli/i044_tv3_rispetti/map.webp",
@@ -2641,12 +2641,12 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011489412597494593,
+        "B": -1.6433697517481392e-06,
+        "E": 10.191765456606399,
+        "C": 1.1690611426760714e-06,
+        "D": 8.173343707717473e-05,
+        "F": 44.64156314883496
       },
       "defaultColor": "#cc4488",
       "needsCalibration": false,
@@ -2659,7 +2659,7 @@
       "section": "vincoli",
       "sectionTitle": "Allegato I — Tavola dei Vincoli",
       "scale": "1:25.000",
-      "family": "vincoli_25k_2384",
+      "family": "vincoli_tv_25k_2384",
       "crs": "pdf",
       "pageUrl": "vincoli/i058_tv4_paesaggio/index.html",
       "rasterUrl": "vincoli/i058_tv4_paesaggio/map.webp",
@@ -2675,12 +2675,12 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011489412597494593,
+        "B": -1.6433697517481392e-06,
+        "E": 10.191765456606399,
+        "C": 1.1690611426760714e-06,
+        "D": 8.173343707717473e-05,
+        "F": 44.64156314883496
       },
       "defaultColor": "#997733",
       "needsCalibration": false,
@@ -2699,7 +2699,7 @@
       "rasterUrl": "vincoli/i074_tve_espropriativo/map.webp",
       "vectorUrl": "vincoli/i074_tve_espropriativo/vectors.geojson",
       "isVector": true,
-      "featureCount": 1997,
+      "featureCount": 1955,
       "width": 2383.94,
       "height": 3370.39,
       "mapFrame": [
@@ -2709,12 +2709,12 @@
         3356.0
       ],
       "defaultMatrix": {
-        "A": 0.0001139793330476176,
-        "B": 2.4053575152011233e-06,
-        "E": 10.187038045639852,
-        "C": -3.7444704192836885e-06,
-        "D": 7.997630314450914e-05,
-        "F": 44.65997425541304
+        "A": 0.00011439632264151636,
+        "B": -2.2347374579684803e-06,
+        "E": 10.19218093773701,
+        "C": 1.589748578136204e-06,
+        "D": 8.137930950899474e-05,
+        "F": 44.64565472801505
       },
       "defaultColor": "#dd2222",
       "needsCalibration": false,
@@ -2733,13 +2733,13 @@
       "rasterUrl": "valsat/l007_struttura_ecosistemica/map.webp",
       "vectorUrl": "valsat/l007_struttura_ecosistemica/vectors.geojson",
       "isVector": true,
-      "featureCount": 11951,
+      "featureCount": 363,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2767,13 +2767,13 @@
       "rasterUrl": "valsat/l008_valore_naturalistico/map.webp",
       "vectorUrl": "valsat/l008_valore_naturalistico/vectors.geojson",
       "isVector": true,
-      "featureCount": 3020,
+      "featureCount": 2990,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2795,31 +2795,31 @@
       "section": "valsat",
       "sectionTitle": "Allegato L — VALSAT",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_valsat_2979",
       "crs": "pdf",
       "pageUrl": "valsat/l009_ecosistemica_urbana/index.html",
       "rasterUrl": "valsat/l009_ecosistemica_urbana/map.webp",
       "vectorUrl": "valsat/l009_ecosistemica_urbana/vectors.geojson",
       "isVector": true,
-      "featureCount": 6287,
+      "featureCount": 1951,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.368461058021486e-05,
+        "B": -1.6516292287617515e-06,
+        "E": 10.289658973389793,
+        "C": 1.1749367732973414e-06,
+        "D": 3.1076378707798016e-05,
+        "F": 44.749506998876214
       },
       "defaultColor": "#33aa66",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -2841,7 +2841,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2875,7 +2875,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2903,13 +2903,13 @@
       "rasterUrl": "valsat/l012_sistema_acque/map.webp",
       "vectorUrl": "valsat/l012_sistema_acque/vectors.geojson",
       "isVector": true,
-      "featureCount": 206,
+      "featureCount": 55,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2943,7 +2943,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -2977,7 +2977,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3005,13 +3005,13 @@
       "rasterUrl": "valsat/l015_territorio_rurale/map.webp",
       "vectorUrl": "valsat/l015_territorio_rurale/vectors.geojson",
       "isVector": true,
-      "featureCount": 1402,
+      "featureCount": 1383,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3039,13 +3039,13 @@
       "rasterUrl": "valsat/l016_benessere_sicurezza/map.webp",
       "vectorUrl": "valsat/l016_benessere_sicurezza/vectors.geojson",
       "isVector": true,
-      "featureCount": 3047,
+      "featureCount": 3009,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3079,7 +3079,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3107,13 +3107,13 @@
       "rasterUrl": "valsat/l018_acqua_reflui/map.webp",
       "vectorUrl": "valsat/l018_acqua_reflui/vectors.geojson",
       "isVector": true,
-      "featureCount": 3643,
+      "featureCount": 3619,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3141,13 +3141,13 @@
       "rasterUrl": "valsat/l019_acqua_potabile/map.webp",
       "vectorUrl": "valsat/l019_acqua_potabile/vectors.geojson",
       "isVector": true,
-      "featureCount": 5,
+      "featureCount": 5018,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3181,7 +3181,7 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3209,13 +3209,13 @@
       "rasterUrl": "valsat/l021_acustico/map.webp",
       "vectorUrl": "valsat/l021_acustico/vectors.geojson",
       "isVector": true,
-      "featureCount": 3839,
+      "featureCount": 3808,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3243,13 +3243,13 @@
       "rasterUrl": "valsat/l022_interferenze_produttivo/map.webp",
       "vectorUrl": "valsat/l022_interferenze_produttivo/vectors.geojson",
       "isVector": true,
-      "featureCount": 3424,
+      "featureCount": 3382,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3277,13 +3277,13 @@
       "rasterUrl": "valsat/l023_paesaggio_storico/map.webp",
       "vectorUrl": "valsat/l023_paesaggio_storico/vectors.geojson",
       "isVector": true,
-      "featureCount": 1837,
+      "featureCount": 1770,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3309,15 +3309,15 @@
       "crs": "pdf",
       "pageUrl": "valsat/l024_green_infrastructure/index.html",
       "rasterUrl": "valsat/l024_green_infrastructure/map.webp",
-      "vectorUrl": "valsat/l024_green_infrastructure/vectors.geojson",
-      "isVector": true,
-      "featureCount": 25,
+      "vectorUrl": null,
+      "isVector": false,
+      "featureCount": 0,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3345,13 +3345,13 @@
       "rasterUrl": "valsat/l025_sintesi_struttura/map.webp",
       "vectorUrl": "valsat/l025_sintesi_struttura/vectors.geojson",
       "isVector": true,
-      "featureCount": 497,
+      "featureCount": 476,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3379,13 +3379,13 @@
       "rasterUrl": "valsat/l026_sintesi_valore/map.webp",
       "vectorUrl": "valsat/l026_sintesi_valore/vectors.geojson",
       "isVector": true,
-      "featureCount": 12000,
+      "featureCount": 1630,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3413,13 +3413,13 @@
       "rasterUrl": "valsat/l027_sintesi_criticita/map.webp",
       "vectorUrl": "valsat/l027_sintesi_criticita/vectors.geojson",
       "isVector": true,
-      "featureCount": 244,
+      "featureCount": 156,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3447,13 +3447,13 @@
       "rasterUrl": "valsat/l028_condizionamenti_ecosistema/map.webp",
       "vectorUrl": "valsat/l028_condizionamenti_ecosistema/vectors.geojson",
       "isVector": true,
-      "featureCount": 2546,
+      "featureCount": 1954,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3475,31 +3475,31 @@
       "section": "valsat",
       "sectionTitle": "Allegato L — VALSAT",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_valsat_2979",
       "crs": "pdf",
       "pageUrl": "valsat/l029_condizionamenti_ecosistema_dettaglio/index.html",
       "rasterUrl": "valsat/l029_condizionamenti_ecosistema_dettaglio/map.webp",
       "vectorUrl": "valsat/l029_condizionamenti_ecosistema_dettaglio/vectors.geojson",
       "isVector": true,
-      "featureCount": 1678,
+      "featureCount": 1664,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.368461058021486e-05,
+        "B": -1.6516292287617515e-06,
+        "E": 10.289658973389793,
+        "C": 1.1749367732973414e-06,
+        "D": 3.1076378707798016e-05,
+        "F": 44.749506998876214
       },
       "defaultColor": "#338855",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -3515,13 +3515,13 @@
       "rasterUrl": "valsat/l030_condizionamenti_benessere/map.webp",
       "vectorUrl": "valsat/l030_condizionamenti_benessere/vectors.geojson",
       "isVector": true,
-      "featureCount": 3098,
+      "featureCount": 2543,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3549,13 +3549,13 @@
       "rasterUrl": "valsat/l031_condizionamenti_qualita/map.webp",
       "vectorUrl": "valsat/l031_condizionamenti_qualita/vectors.geojson",
       "isVector": true,
-      "featureCount": 1326,
+      "featureCount": 1178,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3577,31 +3577,31 @@
       "section": "valsat",
       "sectionTitle": "Allegato L — VALSAT",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_valsat_l032",
       "crs": "pdf",
       "pageUrl": "valsat/l032_condizionamenti_qualita_rit/index.html",
       "rasterUrl": "valsat/l032_condizionamenti_qualita_rit/map.webp",
       "vectorUrl": "valsat/l032_condizionamenti_qualita_rit/vectors.geojson",
       "isVector": true,
-      "featureCount": 1620,
+      "featureCount": 2709,
       "width": 2978.99,
       "height": 3370.51,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.171376600432112e-05,
+        "B": -2.9156728208425483e-06,
+        "E": 10.2923628303696,
+        "C": 2.074152695081461e-06,
+        "D": 2.967435837154664e-05,
+        "F": 44.75274138703794
       },
       "defaultColor": "#774499",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -3617,13 +3617,13 @@
       "rasterUrl": "valsat/l033_requisiti_prestazionali/map.webp",
       "vectorUrl": "valsat/l033_requisiti_prestazionali/vectors.geojson",
       "isVector": true,
-      "featureCount": 110,
+      "featureCount": 90,
       "width": 2978.99,
       "height": 3369.74,
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
@@ -3645,7 +3645,7 @@
       "section": "valsat",
       "sectionTitle": "Allegato L — VALSAT",
       "scale": "1:10.000",
-      "family": "pug_10k_urban_2979",
+      "family": "pug_10k_valsat_l034",
       "crs": "pdf",
       "pageUrl": "valsat/l034_requisiti_dettaglio/index.html",
       "rasterUrl": "valsat/l034_requisiti_dettaglio/map.webp",
@@ -3657,19 +3657,19 @@
       "mapFrame": [
         0.0,
         0.0,
-        2384.0,
+        2378.0,
         3370.0
       ],
       "defaultMatrix": {
-        "A": 4.459882933433692e-05,
-        "B": 6.627439135723363e-07,
-        "E": 10.273721471939101,
-        "C": -4.994775035924979e-07,
-        "D": 3.170586915419811e-05,
-        "F": 44.74867098765946
+        "A": 4.413498788854853e-05,
+        "B": -2.854564778731103e-06,
+        "E": 10.286336195394492,
+        "C": 2.039808216155646e-06,
+        "D": 3.1537876311571924e-05,
+        "F": 44.74539400406268
       },
       "defaultColor": "#2266aa",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -3685,7 +3685,7 @@
       "rasterUrl": "controdeduzioni/ec02_1_osservazioni_nord/map.webp",
       "vectorUrl": "controdeduzioni/ec02_1_osservazioni_nord/vectors.geojson",
       "isVector": true,
-      "featureCount": 1283,
+      "featureCount": 1284,
       "width": 3962.83,
       "height": 2383.94,
       "mapFrame": [
@@ -3695,15 +3695,15 @@
         2370.0
       ],
       "defaultMatrix": {
-        "A": 6.689824400150537e-05,
-        "B": 9.941158703585043e-07,
-        "E": 10.213115788360154,
-        "C": -7.492162553887468e-07,
-        "D": 4.755880373129717e-05,
-        "F": 44.77949366763581
+        "A": 6.674454553398765e-05,
+        "B": 1.0408852550444165e-06,
+        "E": 10.217791305332813,
+        "C": -5.692768142907905e-07,
+        "D": 4.7590298014479776e-05,
+        "F": 44.77652507700354
       },
       "defaultColor": "#cc3366",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     },
     {
@@ -3719,7 +3719,7 @@
       "rasterUrl": "controdeduzioni/ec02_2_osservazioni_sud/map.webp",
       "vectorUrl": "controdeduzioni/ec02_2_osservazioni_sud/vectors.geojson",
       "isVector": true,
-      "featureCount": 595,
+      "featureCount": 592,
       "width": 3962.83,
       "height": 2383.94,
       "mapFrame": [
@@ -3729,15 +3729,15 @@
         2370.0
       ],
       "defaultMatrix": {
-        "A": 6.689824400150537e-05,
-        "B": 9.941158703585043e-07,
-        "E": 10.218115788360153,
-        "C": -7.492162553887468e-07,
-        "D": 4.755880373129717e-05,
-        "F": 44.699493667635814
+        "A": 6.697210012154667e-05,
+        "B": 3.5426191710090176e-07,
+        "E": 10.212868679842574,
+        "C": 1.0310535573583273e-06,
+        "D": 4.764551106949388e-05,
+        "F": 44.666370167914046
       },
       "defaultColor": "#cc3366",
-      "needsCalibration": true,
+      "needsCalibration": false,
       "overlayDefault": true
     }
   ]
