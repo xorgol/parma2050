@@ -614,12 +614,16 @@
         groups[secTitle].forEach(function(m) {
           var checked = activeOrder.indexOf(m.id) !== -1 ? ' checked' : '';
           var typeTag = m.isVector ? '<span class="tag tag-vec">VETTORIALE</span>' : '<span class="tag">RASTER</span>';
+          var pdfBtn = m.officialPdfUrl
+            ? '<a class="mini-btn" href="' + m.officialPdfUrl + '" target="_blank" rel="noopener">' + (m.officialPdfKind === 'zip' ? 'ZIP' : 'PDF') + '</a>'
+            : '';
           html += '<div class="layer-row">' +
             '<label><input type="checkbox" data-id="' + m.id + '"' + checked + ' onchange="toggleLayer(\'' + m.id + '\')">' +
             '<span>' + m.code + ' — ' + m.title + '</span></label>' +
             '<div class="layer-meta">' + typeTag +
             (m.scale ? '<span>' + m.scale + '</span>' : '') +
             '<a class="mini-btn" href="' + m.pageUrl + '">Scheda</a>' +
+            pdfBtn +
             '</div></div>';
         });
         html += '</details>';

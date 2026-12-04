@@ -916,6 +916,30 @@ details.catalog-group .doc-row:first-child {
   text-decoration: none;
 }
 
+.doc-pdf-link {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brand);
+  text-decoration: none;
+  padding: 2px 9px;
+  border: 1px solid var(--brand);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.doc-pdf-link:hover {
+  background: var(--brand);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.doc-meta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
 /* ==========================================================================
    Site Footer
    ========================================================================== */

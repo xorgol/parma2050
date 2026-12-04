@@ -12,6 +12,8 @@
       "pageUrl": "introduzione/index.html#territorio",
       "rasterUrl": "introduzione/limiti_territorio.webp",
       "vectorUrl": "introduzione/limiti_tu_georef.geojson",
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=cd1a1bdc-b7a8-442c-bd48-a5dace6676d6&tipo=ord",
+      "officialPdfKind": "pdf",
       "isVector": true,
       "featureCount": 41,
       "width": 595.28,
@@ -66,7 +68,9 @@
       },
       "defaultColor": "#445566",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=13f7847a-4494-46ad-b5d5-86e0e50d7436&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b005",
@@ -100,7 +104,9 @@
       },
       "defaultColor": "#996633",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3a1d79fb-f387-426e-9748-03016c33a283&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b006",
@@ -134,7 +140,9 @@
       },
       "defaultColor": "#aa4422",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=ad278944-89af-4488-bacf-8ca9f8e0870f&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b007",
@@ -168,7 +176,9 @@
       },
       "defaultColor": "#3366cc",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c40323f7-648b-4ae5-b715-c576ea4676e8&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b008",
@@ -202,7 +212,9 @@
       },
       "defaultColor": "#88aa33",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=baa8012c-f42c-4b66-a714-a4900dc5bb88&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b009",
@@ -236,7 +248,9 @@
       },
       "defaultColor": "#8855aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c303e81d-9a93-4fee-a623-1c5769f2549d&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b010",
@@ -270,7 +284,9 @@
       },
       "defaultColor": "#cc4477",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=0fe55686-f545-4565-9fb6-11a11d26b1ff&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b011",
@@ -304,7 +320,9 @@
       },
       "defaultColor": "#dd7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=1eabb941-0755-4c67-a97f-75d5016ac0b2&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b012",
@@ -338,7 +356,9 @@
       },
       "defaultColor": "#dd7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=152e2b08-a240-4d2f-b876-388e9adebf8a&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b013",
@@ -372,7 +392,9 @@
       },
       "defaultColor": "#dd7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=968572ae-fa20-4788-9925-ad8ae677fca8&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b014",
@@ -406,7 +428,9 @@
       },
       "defaultColor": "#dd7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=7e9cdf7d-d6b8-45ab-8d04-03cf8d6884ff&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b015",
@@ -440,7 +464,9 @@
       },
       "defaultColor": "#dd7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=9585a6c2-2b55-4bad-b482-dadb255294f8&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b016",
@@ -474,7 +500,9 @@
       },
       "defaultColor": "#dd7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=8d97c147-a1c3-4c9e-954a-f70a0950f337&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b017",
@@ -508,7 +536,9 @@
       },
       "defaultColor": "#2299aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=fea5baf4-d2cb-4edf-b66c-a170f989614c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b018",
@@ -542,7 +572,9 @@
       },
       "defaultColor": "#cc3344",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3d5bd60e-d7fd-46df-9678-3669da226a94&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b019",
@@ -576,7 +608,9 @@
       },
       "defaultColor": "#229944",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3acec842-ec5d-4103-8d8a-d058e9146f0c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b020",
@@ -610,7 +644,9 @@
       },
       "defaultColor": "#9944aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=27c454d2-34e2-43a8-a2ed-eac203819f78&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b021",
@@ -644,7 +680,9 @@
       },
       "defaultColor": "#bb5533",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=59028342-ce48-448c-95cc-98cf8dfa2f2a&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "b022",
@@ -678,7 +716,9 @@
       },
       "defaultColor": "#228866",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3f2ca50f-a084-4d79-bc0d-aff3d7c59e8d&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c012",
@@ -712,7 +752,9 @@
       },
       "defaultColor": "#dd5522",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=96039678-26cf-4fe0-87bc-d609cb1e8a0e&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c013",
@@ -746,7 +788,9 @@
       },
       "defaultColor": "#aa33aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=d097a478-7e2c-4d03-9449-957857c80204&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c016",
@@ -780,7 +824,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=b5f80e7a-e6c7-4872-951d-8127945bdf26&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c022",
@@ -814,7 +860,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=f3ffddc6-e084-4033-9953-7ec108ddc88a&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c028",
@@ -848,7 +896,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c2469ce7-30c8-4e60-91b5-f19dbdc805fa&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c034",
@@ -882,7 +932,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=42e6de27-e82e-47a6-9f26-f28e60075ca1&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c040",
@@ -916,7 +968,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=a7730325-c8d3-4434-bed1-ef4a683aeaf7&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c046",
@@ -950,7 +1004,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=32bbf698-dff3-4c8c-ae9f-73a942f73400&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c052",
@@ -984,7 +1040,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=683be69c-355d-47ad-a573-cdb502b57170&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c058",
@@ -1018,7 +1076,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c46b134e-8fdd-44e2-8005-fc46d190c965&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c064",
@@ -1052,7 +1112,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=97be3ad8-f88b-4cf8-bf18-d8b8a1383d7b&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c070",
@@ -1086,7 +1148,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=8275672e-7d20-4ddf-be18-1185747aeb04&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c076",
@@ -1120,7 +1184,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=4eaa5663-6a1d-46e9-b1c0-5622215d88f9&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c082",
@@ -1154,7 +1220,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=34c7ace0-6b88-45b9-a612-2445cb5cc14e&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c088",
@@ -1188,7 +1256,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c0b014f8-abeb-42cf-9045-efd5f95b571c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c094",
@@ -1222,7 +1292,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=f2a70ef1-a031-41e0-9766-3226ece61bdc&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c100",
@@ -1256,7 +1328,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=8e86aaaf-b023-4214-aa8a-27bdf8d7a6c0&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "c106",
@@ -1290,7 +1364,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=7b6cd05f-16b3-40c1-9099-f8347b38ad1f&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d002",
@@ -1324,7 +1400,9 @@
       },
       "defaultColor": "#228844",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=09b6e87c-2f10-470b-8a2a-e9fd46848034&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d003",
@@ -1358,7 +1436,9 @@
       },
       "defaultColor": "#2277cc",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=0adc6c0a-2f63-452f-bbb1-ff43d7504f7c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d004",
@@ -1392,7 +1472,9 @@
       },
       "defaultColor": "#339944",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=a31e0a02-4744-47ed-8d48-f5f6bbbe6d1f&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d006",
@@ -1426,7 +1508,9 @@
       },
       "defaultColor": "#dd6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=953e434e-1ec3-4abb-85d2-0f416573ab8c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d007",
@@ -1460,7 +1544,9 @@
       },
       "defaultColor": "#cc3333",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=22d58dfc-3792-46be-8ed6-21f1e517d403&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d009",
@@ -1494,7 +1580,9 @@
       },
       "defaultColor": "#885533",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=99accf3e-4159-4e9a-af58-0cb27d7e3abc&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d010",
@@ -1528,7 +1616,9 @@
       },
       "defaultColor": "#aa4444",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=46dc630f-86c7-4ea9-9f34-1ced2c9445f5&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d011",
@@ -1562,7 +1652,9 @@
       },
       "defaultColor": "#774499",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=dc37e37f-1338-4bd3-90e6-9e1db8ec225e&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d012",
@@ -1596,7 +1688,9 @@
       },
       "defaultColor": "#996633",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=681fe9cb-76ef-442f-a23c-31e60d75fff6&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d013",
@@ -1630,7 +1724,9 @@
       },
       "defaultColor": "#996633",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=dbd0b4a8-f226-4031-bd6b-1d02c3fff66f&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d014",
@@ -1664,7 +1760,9 @@
       },
       "defaultColor": "#3366cc",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c9c0728d-8238-430c-9213-fa7505f8fcdf&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d015",
@@ -1698,7 +1796,9 @@
       },
       "defaultColor": "#8833aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=004502c9-c304-4bc9-88b3-af177a2e4609&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d016",
@@ -1732,7 +1832,9 @@
       },
       "defaultColor": "#8833aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=6df6b8dd-d0f2-4180-a490-40d3e4459b1b&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d017",
@@ -1766,7 +1868,9 @@
       },
       "defaultColor": "#cc4477",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=4db03168-84f8-4111-933d-5eefe9080a06&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d018",
@@ -1800,7 +1904,9 @@
       },
       "defaultColor": "#dd5533",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=d53b47b0-8dab-4f17-bde1-c1a6a479c153&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d019",
@@ -1834,7 +1940,9 @@
       },
       "defaultColor": "#cc5533",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=d8896679-6d99-4541-9264-08bc8a365fc9&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d020",
@@ -1868,7 +1976,9 @@
       },
       "defaultColor": "#aa4433",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=2195f75e-e2eb-4c77-9407-c0a650d682fc&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d022",
@@ -1902,7 +2012,9 @@
       },
       "defaultColor": "#7755aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=846b5135-6594-449d-9c84-07c2a696dfb7&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d023",
@@ -1936,7 +2048,9 @@
       },
       "defaultColor": "#779922",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=e17663f4-fda5-46e5-b8f2-2be17cc1fd91&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d024",
@@ -1970,7 +2084,9 @@
       },
       "defaultColor": "#cc8822",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=1c310d55-9c54-44d9-a19c-6a274ffb73b8&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d025",
@@ -2004,7 +2120,9 @@
       },
       "defaultColor": "#eeaa11",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=eff0d66d-7e67-412c-bf32-a4e9c0e911c2&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d026",
@@ -2038,7 +2156,9 @@
       },
       "defaultColor": "#229999",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3a89c946-17fc-4261-84de-d0605a053a62&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "d027",
@@ -2072,7 +2192,9 @@
       },
       "defaultColor": "#33aa55",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=e2f8539d-88a2-4171-8dec-56e2f1a7dfe1&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e002",
@@ -2106,7 +2228,9 @@
       },
       "defaultColor": "#334466",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=f2686ad7-5db4-404a-b67b-42dccd680723&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e003",
@@ -2140,7 +2264,9 @@
       },
       "defaultColor": "#dd9955",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=97265e29-9960-4b6c-a518-31a59e392af9&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e004",
@@ -2174,7 +2300,9 @@
       },
       "defaultColor": "#229966",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=2d3e909e-bea2-401b-8485-e0b08a1f4f56&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e005",
@@ -2208,7 +2336,9 @@
       },
       "defaultColor": "#22bb44",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=8b95b84c-b6e1-4561-ac9b-39506c9ec12a&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e006",
@@ -2242,7 +2372,9 @@
       },
       "defaultColor": "#ee4433",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=230bfc50-0edc-4718-a14b-955c9dad52eb&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e007",
@@ -2276,7 +2408,9 @@
       },
       "defaultColor": "#9933bb",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=20b465d2-64cc-47ca-b623-04cafcc7ce54&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "e008",
@@ -2310,7 +2444,9 @@
       },
       "defaultColor": "#88aa44",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=1500bc72-ecc9-437d-b18a-d6240a3219df&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "f001",
@@ -2344,7 +2480,9 @@
       },
       "defaultColor": "#227744",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=9b5599d1-d150-4756-bd1a-d7fe58bb56a5&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "f002",
@@ -2378,7 +2516,9 @@
       },
       "defaultColor": "#cc4422",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=48890b38-47cf-470c-a5eb-a328cc81ca46&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "f003",
@@ -2412,7 +2552,9 @@
       },
       "defaultColor": "#3366bb",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=cf3993de-53b2-41ea-a6f0-18ec7e2de9c1&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "h056",
@@ -2446,7 +2588,9 @@
       },
       "defaultColor": "#aa5522",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=052c3baa-17d0-4098-a725-44297faad797&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "h057",
@@ -2480,7 +2624,9 @@
       },
       "defaultColor": "#5566bb",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=b6bdac29-a67a-4a42-884d-13af478c5687&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "h058",
@@ -2514,7 +2660,9 @@
       },
       "defaultColor": "#7744aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=d7e0942e-96f6-486a-b08e-291886fb7cd3&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "i002",
@@ -2548,7 +2696,9 @@
       },
       "defaultColor": "#338844",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=5e34fd4f-8120-4641-94d9-965600fc4f39&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "i016",
@@ -2582,7 +2732,9 @@
       },
       "defaultColor": "#2277cc",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=ec3819d4-f63c-44b3-a5df-b41b737ba168&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "i030",
@@ -2616,7 +2768,9 @@
       },
       "defaultColor": "#aa5522",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=12a15c24-d0d6-4c7d-9487-b17c4507e312&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "i044",
@@ -2650,7 +2804,9 @@
       },
       "defaultColor": "#cc4488",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=da86493c-aba1-4f49-b069-d78b96015ca7&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "i058",
@@ -2684,7 +2840,9 @@
       },
       "defaultColor": "#997733",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=aab4a055-303d-4eea-a37f-b77e3d60f1cc&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "i074",
@@ -2718,7 +2876,9 @@
       },
       "defaultColor": "#dd2222",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=929112d3-c0b6-4be4-9aef-ddbc1cda7df9&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l007",
@@ -2752,7 +2912,9 @@
       },
       "defaultColor": "#229955",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c8051598-27b1-43a7-962c-42b616e2fbad&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l008",
@@ -2786,7 +2948,9 @@
       },
       "defaultColor": "#339944",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=aa4b2d8b-1eb6-476f-a8b3-04add8289e2d&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l009",
@@ -2820,7 +2984,9 @@
       },
       "defaultColor": "#33aa66",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=e54954a5-d087-442a-bc06-5bd7acfdd543&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l010",
@@ -2854,7 +3020,9 @@
       },
       "defaultColor": "#448866",
       "needsCalibration": true,
-      "overlayDefault": false
+      "overlayDefault": false,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=2c1a6568-998c-411b-993b-3ecb05c170ae&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l011",
@@ -2888,7 +3056,9 @@
       },
       "defaultColor": "#997744",
       "needsCalibration": true,
-      "overlayDefault": false
+      "overlayDefault": false,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=bba4f501-c464-4c8b-8a99-2d0a2c7f2b00&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l012",
@@ -2922,7 +3092,9 @@
       },
       "defaultColor": "#2277cc",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=a5d59374-ffbf-4ce2-87ae-386d6ea46c8c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l013",
@@ -2956,7 +3128,9 @@
       },
       "defaultColor": "#aa8833",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=06c3b4cc-e079-4aeb-9981-0a161375ada4&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l014",
@@ -2990,7 +3164,9 @@
       },
       "defaultColor": "#cc4433",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=a5403e05-9d97-403c-9213-3809157f388c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l015",
@@ -3024,7 +3200,9 @@
       },
       "defaultColor": "#779933",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c94f9198-9a29-4eff-8841-06c710c94828&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l016",
@@ -3058,7 +3236,9 @@
       },
       "defaultColor": "#cc6622",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=d531e910-53ba-45a7-ac01-2cb180ea37aa&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l017",
@@ -3092,7 +3272,9 @@
       },
       "defaultColor": "#ee7722",
       "needsCalibration": true,
-      "overlayDefault": false
+      "overlayDefault": false,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=39082f1e-21d8-4c32-aaf5-dade9fced84c&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l018",
@@ -3126,7 +3308,9 @@
       },
       "defaultColor": "#5566aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=95e21101-8330-4a75-89a6-1f7d27b6ecc7&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l019",
@@ -3160,7 +3344,9 @@
       },
       "defaultColor": "#2288dd",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=936000dc-7d48-4143-b4df-b3e7ccdb35d7&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l020",
@@ -3194,7 +3380,9 @@
       },
       "defaultColor": "#aa33aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=047ecd5b-8f0e-40c0-a375-3a8f616a53c9&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l021",
@@ -3228,7 +3416,9 @@
       },
       "defaultColor": "#dd5533",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=67ed1556-75bf-444b-ad58-07b172b0c6ee&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l022",
@@ -3262,7 +3452,9 @@
       },
       "defaultColor": "#885577",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=0473dff0-3d05-4435-aa1c-35f7f13f85dd&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l023",
@@ -3296,7 +3488,9 @@
       },
       "defaultColor": "#aa6633",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=52bb0b74-609b-4baf-9f21-63ac0077c2ad&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l024",
@@ -3330,7 +3524,9 @@
       },
       "defaultColor": "#22aa44",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=d1bf4b6c-7ea2-4cd4-8fb1-95bef6b492e2&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l025",
@@ -3364,7 +3560,9 @@
       },
       "defaultColor": "#447799",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3e028d35-1954-452a-8050-f8b0b9b8bd18&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l026",
@@ -3398,7 +3596,9 @@
       },
       "defaultColor": "#228866",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=ea216a9c-d623-4d78-bb1d-a6feb406771a&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l027",
@@ -3432,7 +3632,9 @@
       },
       "defaultColor": "#cc3344",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=ef33e731-e780-4a72-8d0f-e9ca7dca9638&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l028",
@@ -3466,7 +3668,9 @@
       },
       "defaultColor": "#338855",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=c810f6b0-73cf-4831-bb10-eb0e0b2979b6&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l029",
@@ -3500,7 +3704,9 @@
       },
       "defaultColor": "#338855",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=07e95bb6-334b-4908-9002-13b5243d3dc9&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l030",
@@ -3534,7 +3740,9 @@
       },
       "defaultColor": "#cc7722",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=5fff1238-8c0b-4f3a-9c76-4d0a2734a7c8&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l031",
@@ -3568,7 +3776,9 @@
       },
       "defaultColor": "#774499",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=88b200fc-682f-4754-95e5-99b9c7dfaa81&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l032",
@@ -3602,7 +3812,9 @@
       },
       "defaultColor": "#774499",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=bfa2dcb3-8fab-44b2-933d-d99423844866&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l033",
@@ -3636,7 +3848,9 @@
       },
       "defaultColor": "#2266aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=a273ea28-0a96-4f54-886f-03cc8de68cc3&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "l034",
@@ -3670,7 +3884,9 @@
       },
       "defaultColor": "#2266aa",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=1ee5cbf1-4dd3-4a3d-b742-c0ffd94e1b6b&tipo=ord",
+      "officialPdfKind": "pdf"
     },
     {
       "id": "ec02_1",
@@ -3704,7 +3920,9 @@
       },
       "defaultColor": "#cc3366",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=04b3cd66-2fc9-4184-b5ba-dc39a04d5a8b&tipo=ord",
+      "officialPdfKind": "zip"
     },
     {
       "id": "ec02_2",
@@ -3738,7 +3956,9 @@
       },
       "defaultColor": "#cc3366",
       "needsCalibration": false,
-      "overlayDefault": true
+      "overlayDefault": true,
+      "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=04b3cd66-2fc9-4184-b5ba-dc39a04d5a8b&tipo=ord",
+      "officialPdfKind": "zip"
     }
   ]
 }

@@ -1,17 +1,18 @@
 <!DOCTYPE html>
+
 <html lang="it">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" type="text/css" href="../../shome.css" media="all" />
-    <!-- Leaflet JS & CSS -->
-    <link rel="stylesheet" href="../../leaflet/leaflet.css" />
-    <script src="../../leaflet/leaflet.js"></script>
-    <script src="../../nav.js"></script>
-    <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../../shome.css" media="all" rel="stylesheet" type="text/css"/>
+<!-- Leaflet JS & CSS -->
+<link href="../../leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../../leaflet/leaflet.js"></script>
+<script src="../../nav.js"></script>
+<title>
       Censimento storico degli edifici (QC.TM.1.1.2) - Piano Urbanistico Generale Parma 2050
     </title>
-    <style>
+<style>
       #map {
         width: 100%;
         height: 600px;
@@ -47,62 +48,51 @@
         }
       }
     </style>
-  </head>
-  <body>
-    <header>
-      <p class="update">
+</head>
+<body>
+<header>
+<p class="update">
         Attenzione: questo non è il
         <a href="https://www.parma2050.eu">sito ufficiale</a>, è una copia
         realizzata per ovviare ai problemi di accessibilità dell'originale.
         Questa pagina riproduce interattivamente la carta cartografica del
-        <a href="https://atti.comune.parma.it/AttiVisualizzatore/visualizza/delibera/900362"
-          >PDF ufficiale "B006_QC.TM.1.1.2_Censimento storico degli edifici"</a
-        >.
+        <a href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=ad278944-89af-4488-bacf-8ca9f8e0870f&amp;tipo=ord" rel="noopener" target="_blank">PDF ufficiale "B006_QC.TM.1.1.2_Censimento storico degli edifici"</a>.
       </p>
-
-      <h1>Parma 2050 - Piano Urbanistico Generale</h1>
-      <h2>Censimento storico degli edifici (QC.TM.1.1.2)</h2>
-      <p><strong>Elaborazione Cartografica Interattiva (Scala 1 : 25.000)</strong></p>
-    </header>
-
-    <main>
-      <section id="mappa-sezione">
-        <h3>Mappa Interattiva</h3>
-        <p>Carta storica di rilievo e schedatura degli edifici di pregio storico e monumentale del comune.</p>
-        
-        <div class="map-controls-info">
-          <strong>Istruzioni per l'accessibilità da tastiera:</strong>
-          <ul>
-            <li>Usa i tasti <strong>+</strong> e <strong>-</strong> per ingrandire e rimpicciolire la mappa.</li>
-            <li>Usa le <strong>frecce direzionali</strong> per spostarti all'interno della mappa.</li>
-            <li>Puoi anche navigare e fare zoom trascinando con il mouse o effettuando il pinch-to-zoom da smartphone.</li>
-          </ul>
-        </div>
-
-        <div id="map" role="img" aria-label="Mappa interattiva per Censimento storico degli edifici (QC.TM.1.1.2). I dettagli testuali ed i comuni limitrofi sono elencati nella legenda sottostante."></div>
-        
-        <a class="accessibility-btn" style="text-decoration:none; margin-right:8px; background-color:#1c6b48;" href="../../mappa.html?layers=b006">Confronta nella Mappa WebGIS</a>
+<h1>Parma 2050 - Piano Urbanistico Generale</h1>
+<h2>Censimento storico degli edifici (QC.TM.1.1.2)</h2>
+<p><strong>Elaborazione Cartografica Interattiva (Scala 1 : 25.000)</strong></p>
+<div class="doc-meta-actions official-pdf-cta"><a class="btn btn-secondary" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=ad278944-89af-4488-bacf-8ca9f8e0870f&amp;tipo=ord" rel="noopener" target="_blank">Scarica PDF ufficiale (B006)</a></div></header>
+<main>
+<section id="mappa-sezione">
+<h3>Mappa Interattiva</h3>
+<p>Carta storica di rilievo e schedatura degli edifici di pregio storico e monumentale del comune.</p>
+<div class="map-controls-info">
+<strong>Istruzioni per l'accessibilità da tastiera:</strong>
+<ul>
+<li>Usa i tasti <strong>+</strong> e <strong>-</strong> per ingrandire e rimpicciolire la mappa.</li>
+<li>Usa le <strong>frecce direzionali</strong> per spostarti all'interno della mappa.</li>
+<li>Puoi anche navigare e fare zoom trascinando con il mouse o effettuando il pinch-to-zoom da smartphone.</li>
+</ul>
+</div>
+<div aria-label="Mappa interattiva per Censimento storico degli edifici (QC.TM.1.1.2). I dettagli testuali ed i comuni limitrofi sono elencati nella legenda sottostante." id="map" role="img"></div>
+<a class="accessibility-btn" href="../../mappa.html?layers=b006" style="text-decoration:none; margin-right:8px; background-color:#1c6b48;">Confronta nella Mappa WebGIS</a>
 <button class="accessibility-btn" onclick="toggleContrast()">Attiva/Disattiva Alto Contrasto Mappa</button>
-      </section>
-
-      <hr />
-
-      <section id="dati-accessibili">
-        <h3>Legenda e Informazioni</h3>
-        <ul>
-                    <li><strong>Edifici monumentali</strong>: beni architettonici tutelati singolarmente dal codice dei beni culturali.</li>
-          <li><strong>Edifici di pregio storico-architettonico</strong>: case tradizionali, ville storiche e complessi rurali d'interesse.</li>
-          <li><strong>Tessuto d'impianto storico</strong>: le cortine edilizie dei centri storici minori e del capoluogo.</li>
-        </ul>
-
-        <h4>Comuni limitrofi visualizzati sulla carta:</h4>
-        <p class="municipalities-list" style="background-color: #f9f9f9; padding: 10px; border-radius: 5px;">
+</section>
+<hr/>
+<section id="dati-accessibili">
+<h3>Legenda e Informazioni</h3>
+<ul>
+<li><strong>Edifici monumentali</strong>: beni architettonici tutelati singolarmente dal codice dei beni culturali.</li>
+<li><strong>Edifici di pregio storico-architettonico</strong>: case tradizionali, ville storiche e complessi rurali d'interesse.</li>
+<li><strong>Tessuto d'impianto storico</strong>: le cortine edilizie dei centri storici minori e del capoluogo.</li>
+</ul>
+<h4>Comuni limitrofi visualizzati sulla carta:</h4>
+<p class="municipalities-list" style="background-color: #f9f9f9; padding: 10px; border-radius: 5px;">
           Colorno, Torrile, Sissa Trecasali, Sorbolo Mezzani, Montechiarugolo, Felino, Collecchio, Noceto.
         </p>
-      </section>
-    </main>
-
-    <script>
+</section>
+</main>
+<script>
       // Real dimensions of the map image
       var imgW = 6207;
       var imgH = 7022;
@@ -146,5 +136,5 @@
         }
       }
     </script>
-  </body>
+</body>
 </html>

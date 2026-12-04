@@ -1,17 +1,18 @@
 <!DOCTYPE html>
+
 <html lang="it">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" type="text/css" href="../shome.css" media="all" />
-    <!-- Leaflet JS & CSS -->
-    <link rel="stylesheet" href="../leaflet/leaflet.css" />
-    <script src="../leaflet/leaflet.js"></script>
-    <script src="../nav.js"></script>
-    <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../shome.css" media="all" rel="stylesheet" type="text/css"/>
+<!-- Leaflet JS & CSS -->
+<link href="../leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../leaflet/leaflet.js"></script>
+<script src="../nav.js"></script>
+<title>
       Mappa Vettoriale Multistrato degli Scenari - Parma 2050
     </title>
-    <style>
+<style>
       body {
         max-width: 98% !important;
         margin: 0 auto !important;
@@ -96,76 +97,68 @@
         }
       }
     </style>
-  </head>
-  <body>
-    <header>
-      <p class="update">
+</head>
+<body>
+<header>
+<p class="update">
         Attenzione: questo non è il
         <a href="https://www.parma2050.eu">sito ufficiale</a>, è una copia
         realizzata per ovviare ai problemi di accessibilità dell'originale.
         Questa pagina riproduce le geometrie reali del PUG su una mappa interattiva.
       </p>
-
-      <h1>Parma 2050 - Piano Urbanistico Generale</h1>
-      <h2>Mappa Vettoriale Multistrato degli Scenari PUG</h2>
-      <p>
+<h1>Parma 2050 - Piano Urbanistico Generale</h1>
+<h2>Mappa Vettoriale Multistrato degli Scenari PUG</h2>
+<p>
         Questa mappa consente di sovrapporre e confrontare vettorialmente le 7 macro-strategie della trasformazione. Lo sfondo cartografico è basato esclusivamente su un <strong>disegno tecnico bare (neutro)</strong> del territorio, ripulito da scritte e cartigli informativi.
       </p>
-    </header>
-
-    <main>
-      <section>
-        <div id="map-container">
-          <div id="map" role="img" aria-label="Mappa vettoriale interattiva degli scenari di trasformazione di Parma. Le informazioni sugli elementi selezionati compaiono nel pannello laterale."></div>
-          
-          <div id="info-panel">
-            <h3>Dettagli Elemento</h3>
-            <p id="info-help">Passa il mouse sopra un elemento vettoriale colorato per leggerne il significato e la descrizione della corrispondente voce di legenda.</p>
-            
-            <div id="info-content" style="display:none;">
-              <div class="property-item">
-                <strong>Scenario attivo:</strong>
-                <br /><span id="prop-scenario" style="font-weight: bold; color: #346;">-</span>
+</header>
+<main>
+<section>
+<div class="doc-meta-actions official-pdf-cta" style="margin: 10px 0 14px; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="btn btn-secondary" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=5ce5b68d-6a7e-4ee0-bf41-004fb0edaf41&amp;tipo=ord" rel="noopener" target="_blank">PDF ufficiali: Archivio PDF ufficiali Allegato E (Scenari)</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=f2686ad7-5db4-404a-b67b-42dccd680723&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.1</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=97265e29-9960-4b6c-a518-31a59e392af9&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.2</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=2d3e909e-bea2-401b-8485-e0b08a1f4f56&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.3</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=8b95b84c-b6e1-4561-ac9b-39506c9ec12a&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.4</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=230bfc50-0edc-4718-a14b-955c9dad52eb&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.5</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=20b465d2-64cc-47ca-b623-04cafcc7ce54&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.6</a><a class="doc-pdf-link" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=1500bc72-ecc9-437d-b18a-d6240a3219df&amp;tipo=ord" rel="noopener" target="_blank">PDF Sc.7</a></div><div id="map-container">
+<div aria-label="Mappa vettoriale interattiva degli scenari di trasformazione di Parma. Le informazioni sugli elementi selezionati compaiono nel pannello laterale." id="map" role="img"></div>
+<div id="info-panel">
+<h3>Dettagli Elemento</h3>
+<p id="info-help">Passa il mouse sopra un elemento vettoriale colorato per leggerne il significato e la descrizione della corrispondente voce di legenda.</p>
+<div id="info-content" style="display:none;">
+<div class="property-item">
+<strong>Scenario attivo:</strong>
+<br/><span id="prop-scenario" style="font-weight: bold; color: #346;">-</span>
+</div>
+<div class="property-item">
+<strong>Significato Strategico:</strong>
+<br/><span id="prop-meaning" style="font-weight: bold; color: #165; font-size: 1.05em;">-</span>
+</div>
+<div class="property-item">
+<strong>Colore Riempimento:</strong>
+<br/><span class="color-box" id="prop-fill-box"></span><span id="prop-fill-text">-</span>
+</div>
+<div class="property-item">
+<strong>Colore Tratto:</strong>
+<br/><span class="color-box" id="prop-stroke-box"></span><span id="prop-stroke-text">-</span>
+</div>
+<div class="property-item">
+<strong>Spessore Linea:</strong> <span id="prop-weight">-</span> px
               </div>
-              <div class="property-item">
-                <strong>Significato Strategico:</strong>
-                <br /><span id="prop-meaning" style="font-weight: bold; color: #165; font-size: 1.05em;">-</span>
-              </div>
-              <div class="property-item">
-                <strong>Colore Riempimento:</strong>
-                <br /><span id="prop-fill-box" class="color-box"></span><span id="prop-fill-text">-</span>
-              </div>
-              <div class="property-item">
-                <strong>Colore Tratto:</strong>
-                <br /><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke-text">-</span>
-              </div>
-              <div class="property-item">
-                <strong>Spessore Linea:</strong> <span id="prop-weight">-</span> px
-              </div>
-            </div>
-
-            <hr />
-
-            <h4>Guida Colori Legenda</h4>
-            <ul class="legend-list">
-              <li><span class="color-box" style="background-color: #2b4;"></span> Verde: Infrastrutture Verdi e Parchi</li>
-              <li><span class="color-box" style="background-color: #296;"></span> Verde Scuro: Ambiti Agricoli / Transizione</li>
-              <li><span class="color-box" style="background-color: #93b;"></span> Viola: Trasporto Pubblico Veloce (TPL)</li>
-              <li><span class="color-box" style="background-color: #3388ff;"></span> Blu: Linee Ferroviarie e Idrografia</li>
-              <li><span class="color-box" style="background-color: #0c9;"></span> Celeste: Rete di Mobilità Dolce / Ciclabili</li>
-              <li><span class="color-box" style="background-color: #e43;"></span> Rosso: Aree di Trasformazione e Addensamento</li>
-              <li><span class="color-box" style="background-color: #d95;"></span> Arancione: Nodi Intermodali e Parcheggi</li>
-              <li><span class="color-box" style="background-color: #f77;"></span> Rosa: Aree Pedonali / Zone 30 in progetto</li>
-            </ul>
-          </div>
-        </div>
-
-        <button class="accessibility-btn" onclick="toggleContrast()">Attiva/Disattiva Alto Contrasto Mappa</button>
-        <a href="index.html" class="accessibility-btn" style="text-decoration:none; text-align:center;">Torna all'Indice Scenari</a>
-      </section>
-    </main>
-
-    <script>
+</div>
+<hr/>
+<h4>Guida Colori Legenda</h4>
+<ul class="legend-list">
+<li><span class="color-box" style="background-color: #2b4;"></span> Verde: Infrastrutture Verdi e Parchi</li>
+<li><span class="color-box" style="background-color: #296;"></span> Verde Scuro: Ambiti Agricoli / Transizione</li>
+<li><span class="color-box" style="background-color: #93b;"></span> Viola: Trasporto Pubblico Veloce (TPL)</li>
+<li><span class="color-box" style="background-color: #3388ff;"></span> Blu: Linee Ferroviarie e Idrografia</li>
+<li><span class="color-box" style="background-color: #0c9;"></span> Celeste: Rete di Mobilità Dolce / Ciclabili</li>
+<li><span class="color-box" style="background-color: #e43;"></span> Rosso: Aree di Trasformazione e Addensamento</li>
+<li><span class="color-box" style="background-color: #d95;"></span> Arancione: Nodi Intermodali e Parcheggi</li>
+<li><span class="color-box" style="background-color: #f77;"></span> Rosa: Aree Pedonali / Zone 30 in progetto</li>
+</ul>
+</div>
+</div>
+<button class="accessibility-btn" onclick="toggleContrast()">Attiva/Disattiva Alto Contrasto Mappa</button>
+<a class="accessibility-btn" href="index.html" style="text-decoration:none; text-align:center;">Torna all'Indice Scenari</a>
+</section>
+</main>
+<script>
       // Load dimensions and initialize map
       fetch('map_dimensions.json')
         .then(response => response.json())
@@ -347,5 +340,5 @@
         }
       }
     </script>
-  </body>
+</body>
 </html>

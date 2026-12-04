@@ -1,17 +1,18 @@
 <!DOCTYPE html>
+
 <html lang="it">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" type="text/css" href="../../shome.css" media="all" />
-    <!-- Leaflet JS & CSS -->
-    <link rel="stylesheet" href="../../leaflet/leaflet.css" />
-    <script src="../../leaflet/leaflet.js"></script>
-    <script src="../../nav.js"></script>
-    <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../../shome.css" media="all" rel="stylesheet" type="text/css"/>
+<!-- Leaflet JS & CSS -->
+<link href="../../leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../../leaflet/leaflet.js"></script>
+<script src="../../nav.js"></script>
+<title>
       Living Parma (Scenario 5) - Piano Urbanistico Generale Parma 2050
     </title>
-        <style>
+<style>
       #map-container {
         display: flex;
         flex-direction: row;
@@ -87,68 +88,58 @@
         }
       }
     </style>
-  </head>
-  <body>
-    <header>
-      <p class="update">
+</head>
+<body>
+<header>
+<p class="update">
         Attenzione: questo non è il
         <a href="https://www.parma2050.eu">sito ufficiale</a>, è una copia
         realizzata per ovviare ai problemi di accessibilità dell'originale.
         Questa pagina riproduce interattivamente la carta del
-        <a href="https://atti.comune.parma.it/AttiVisualizzatore/visualizza/delibera/900362"
-          >PDF ufficiale "E006_ST.SC.3.5 Scenario 5_Living Parma"</a
-        >.
+        <a href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=230bfc50-0edc-4718-a14b-955c9dad52eb&amp;tipo=ord" rel="noopener" target="_blank">PDF ufficiale "E006_ST.SC.3.5 Scenario 5_Living Parma"</a>.
       </p>
-
-      <h1>Parma 2050 - Piano Urbanistico Generale</h1>
-      <h2>Living Parma (Scenario 5)</h2>
-      <p><strong>Elaborazione Cartografica Interattiva (Scala 1 : 25.000)</strong></p>
-    </header>
-
-    <main>
-            <section id="mappa-sezione">
-        <h3>Mappa Interattiva Vettoriale</h3>
-        <p>Gli elementi del piano sono disegnati vettorialmente sopra una base cartografica neutra. Passa il mouse (o tocca) gli elementi colorati per visualizzarne il significato.</p>
-        
-        <div class="map-controls-info">
-          <strong>Istruzioni per la navigazione:</strong> Usa i pulsanti di zoom in mappa o trascina/effettua pinch-to-zoom per esplorare il territorio.
+<h1>Parma 2050 - Piano Urbanistico Generale</h1>
+<h2>Living Parma (Scenario 5)</h2>
+<p><strong>Elaborazione Cartografica Interattiva (Scala 1 : 25.000)</strong></p>
+<div class="doc-meta-actions official-pdf-cta"><a class="btn btn-secondary" href="https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=230bfc50-0edc-4718-a14b-955c9dad52eb&amp;tipo=ord" rel="noopener" target="_blank">Scarica PDF ufficiale (E006)</a></div></header>
+<main>
+<section id="mappa-sezione">
+<h3>Mappa Interattiva Vettoriale</h3>
+<p>Gli elementi del piano sono disegnati vettorialmente sopra una base cartografica neutra. Passa il mouse (o tocca) gli elementi colorati per visualizzarne il significato.</p>
+<div class="map-controls-info">
+<strong>Istruzioni per la navigazione:</strong> Usa i pulsanti di zoom in mappa o trascina/effettua pinch-to-zoom per esplorare il territorio.
         </div>
-
-        <div id="map-container">
-          <div id="map" role="img" aria-label="Mappa vettoriale dello scenario."></div>
-          <div id="info-panel">
-            <h4>Dettagli Elemento Selezionato</h4>
-            <p id="info-help">Passa il mouse o seleziona un elemento colorato per leggere il significato strategico di questo vettore.</p>
-            <div id="info-content" style="display:none;">
-              <div class="property-item">
-                <strong>Significato Strategico:</strong>
-                <br /><span id="prop-meaning" style="font-weight: bold; color: #165;">-</span>
-              </div>
-              <div class="property-item">
-                <strong>Colore:</strong>
-                <br /><span id="prop-color-box" class="color-box"></span><span id="prop-color-text">-</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <button class="accessibility-btn" onclick="toggleContrast()">Attiva/Disattiva Alto Contrasto</button>
-      </section>
-
-      <hr />
-
-      <section id="dati-accessibili">
-        <h3>Legenda e Informazioni dello Scenario</h3>
-        <ul>
-                    <li><strong>Piazze e centralità di quartiere</strong>: spazi d'incontro pubblici da riqualificare (piazze scolastiche, mercati rionali).</li>
-          <li><strong>Spazio pubblico condiviso</strong>: aree a traffico limitato (ZTL), zone 30 km/h e strade scolastiche a precedenza pedonale.</li>
-          <li><strong>Città dei 15 minuti</strong>: garanzia di accessibilità pedonale e ciclabile ai servizi di quartiere fondamentali (scuole, ambulatori, parchi).</li>
-          <li><strong>Welfare di prossimità</strong>: strutture socio-sanitarie e culturali integrate nel tessuto dei quartieri.</li>
-        </ul>
-      </section>
-    </main>
-
-        <script>
+<div id="map-container">
+<div aria-label="Mappa vettoriale dello scenario." id="map" role="img"></div>
+<div id="info-panel">
+<h4>Dettagli Elemento Selezionato</h4>
+<p id="info-help">Passa il mouse o seleziona un elemento colorato per leggere il significato strategico di questo vettore.</p>
+<div id="info-content" style="display:none;">
+<div class="property-item">
+<strong>Significato Strategico:</strong>
+<br/><span id="prop-meaning" style="font-weight: bold; color: #165;">-</span>
+</div>
+<div class="property-item">
+<strong>Colore:</strong>
+<br/><span class="color-box" id="prop-color-box"></span><span id="prop-color-text">-</span>
+</div>
+</div>
+</div>
+</div>
+<button class="accessibility-btn" onclick="toggleContrast()">Attiva/Disattiva Alto Contrasto</button>
+</section>
+<hr/>
+<section id="dati-accessibili">
+<h3>Legenda e Informazioni dello Scenario</h3>
+<ul>
+<li><strong>Piazze e centralità di quartiere</strong>: spazi d'incontro pubblici da riqualificare (piazze scolastiche, mercati rionali).</li>
+<li><strong>Spazio pubblico condiviso</strong>: aree a traffico limitato (ZTL), zone 30 km/h e strade scolastiche a precedenza pedonale.</li>
+<li><strong>Città dei 15 minuti</strong>: garanzia di accessibilità pedonale e ciclabile ai servizi di quartiere fondamentali (scuole, ambulatori, parchi).</li>
+<li><strong>Welfare di prossimità</strong>: strutture socio-sanitarie e culturali integrate nel tessuto dei quartieri.</li>
+</ul>
+</section>
+</main>
+<script>
       var width = 2979.2099609375;
       var height = 3370.389892578125;
       
@@ -250,5 +241,5 @@
         }
       }
     </script>
-  </body>
+</body>
 </html>
