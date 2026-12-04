@@ -76,68 +76,61 @@
       <div id="map" role="img" aria-label="Mappa interattiva Sintesi interpretativa: struttura"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>VST.6.19 Sintesi interpretativa: struttura</li>
-<li>struttura insediativa</li>
-<li>armatura territoriale</li>
-<li>accessibilità</li>
-<li>autostrada</li>
-<li>tangenziale</li>
-<li>assi radiali</li>
-<li>via Emilia</li>
-<li>viali di circonvallazione</li>
-<li>! ! ! ! !</li>
-<li>porte storiche porte e ingressi</li>
-<li>&quot; )</li>
-<li>centralità urbane</li>
-<li>centralità storica</li>
-<li>polarità funzionali sovralocali</li>
-<li>attrattori maggiori</li>
-<li>attrattori minori</li>
-<li>polarità funzionali locali</li>
-<li>viabilità di tessuto</li>
-<li>centralità lineari del commercio</li>
-<li>tessuti</li>
-<li>edificato di impianto storico</li>
-<li>tessuto urbano residenziale</li>
-<li>tessuto urbano produttivo</li>
-<li>insediamento diffuso rurale edificato di impianto storico</li>
-<li>struttura ecosistemica</li>
-<li>struttura ecosistemica  territoriale</li>
-<li>ecosistema delle acque</li>
-<li>ambito fluviale</li>
-<li>rete delle acque</li>
-<li>rete dei canali</li>
-<li>ecosistema naturale</li>
-<li>sistema delle fasce  ripariali e delle macchie boscate</li>
-<li>ecosistema agricolo</li>
-<li>ambiti dell&#x27;alta pianura</li>
-<li>ambiti della bassa pianura</li>
-<li>ambiti della media pianura</li>
-<li>maglia della centuriazione</li>
-<li>struttura ecosistemica urbana</li>
-<li>sistema dei viali urbani ! ! ! ! ! ! !</li>
-<li>sistema portante del verde urbano (pubblico e privato)</li>
-<li>PR050</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco: Michele Guerra</li>
-<li>Assessore alla Rigenerazione Urbana: Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo: arch. Andreas Faoro</li>
-<li>SIT: arch. Federico Ghirardelli</li>
-<li>VST - VALSAT</li>
-<li>Scala 1 : 25.000</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../.....</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>struttura insediativa armatura territoriale</li>
+<li><span class="color-box" style="background:#e60000;border-color:#e60000;"></span>autostrada</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>tangenziale</li>
+<li><span class="color-box" style="background:#e60000;border-color:#e60000;"></span>assi radiali</li>
+<li><span class="color-box" style="background:#a80000;border-color:#a80000;"></span>via Emilia</li>
+<li><span class="color-box" style="background:#e60000;border-color:#e60000;"></span>viali di circonvallazione</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>! ! ! !</li>
+<li><span class="color-box" style="background:#720000;border-color:#720000;"></span>porte storiche</li>
+<li><span class="color-box" style="background:#730000;border-color:#730000;"></span>centralità urbane</li>
+<li><span class="color-box" style="background:#828282;border-color:#828282;"></span>centralità storica</li>
+<li><span class="color-box" style="background:#cd3378;border-color:#cd3378;"></span>polarità funzionali sovralocali</li>
+<li><span class="color-box" style="background:#cd3378;border-color:#cd3378;"></span>attrattori maggiori</li>
+<li><span class="color-box" style="background:#bd6699;border-color:#bd6699;"></span>attrattori minori</li>
+<li><span class="color-box" style="background:#f57ab6;border-color:#f57ab6;"></span>polarità funzionali locali</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>viabilità di tessuto</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>centralità lineari del commercio tessuti</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>edificato di impianto storico</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>tessuto urbano residenziale</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>tessuto urbano produttivo</li>
+<li><span class="color-box" style="background:#d7d79e;border-color:#d7d79e;"></span>edificato di impianto storico</li>
+<li><span class="color-box" style="background:#d7d79e;border-color:#d7d79e;"></span>insediamento diffuso rurale</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>struttura ecosistemica</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>struttura ecosistemica territoriale</li>
+<li><span class="color-box" style="background:#99cedc;border-color:#99cedc;"></span>ambito fluviale</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>rete delle acque</li>
+<li><span class="color-box" style="background:#002673;border-color:#002673;"></span>rete dei canali ecosistema naturale</li>
+<li><span class="color-box" style="background:#0084a8;border-color:#0084a8;"></span>sistema delle fasce ripariali e delle macchie boscate ecosistema agricolo</li>
+<li><span class="color-box" style="background:#eafacc;border-color:#eafacc;"></span>ambiti dell&#x27;alta pianura</li>
+<li><span class="color-box" style="background:#e3f9ff;border-color:#e3f9ff;"></span>ambiti della bassa pianura</li>
+<li><span class="color-box" style="background:#f6ffe3;border-color:#f6ffe3;"></span>ambiti della media pianura</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>maglia della centuriazione</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>struttura ecosistemica urbana</li>
+<li><span class="color-box" style="background:#5e5e5e;border-color:#5e5e5e;"></span>sistema dei viali urbani</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>! ! ! ! ! !</li>
+<li><span class="color-box" style="background:#70ada1;border-color:#70ada1;"></span>sistema portante del verde urbano (pubblico e privato)</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>Chiara Vernizzi Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Pasquale Criscuolo Dirigente del Settore Pianificazione e Sviluppo del Territorio:</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Emanuela Montanini</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Milena Mancini, arch. Bianca Pelizza, arch. Patrizia Rota, arch. Federica Zatti,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>ing. Devis Sbarzaglia, arch. Nicole Mariotti, arch. Sabino Pellegrino</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Andreas Faoro</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.</li></ul>
       </aside>
     </div>
   </main>
@@ -145,6 +138,8 @@
     var width = 2978.99;
     var height = 3369.74;
     var hasVectors = true;
+    var legendItems = [{"label":"struttura insediativa armatura territoriale","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"autostrada","stroke":"#e60000"},{"label":"tangenziale","stroke":"#ff0000"},{"label":"assi radiali","stroke":"#e60000"},{"label":"via Emilia","stroke":"#a80000"},{"label":"viali di circonvallazione","stroke":"#e60000"},{"label":"! ! ! !","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"porte storiche","fill":"#720000","stroke":"#720000"},{"label":"centralità urbane","fill":"#730000"},{"label":"centralità storica","fill":"#828282"},{"label":"polarità funzionali sovralocali","fill":"#cd3378"},{"label":"attrattori maggiori","fill":"#cd3378"},{"label":"attrattori minori","fill":"#bd6699"},{"label":"polarità funzionali locali","fill":"#f57ab6"},{"label":"viabilità di tessuto","stroke":"#ff0000"},{"label":"centralità lineari del commercio tessuti","stroke":"#000000"},{"label":"edificato di impianto storico","fill":"#e1e1e1"},{"label":"tessuto urbano residenziale","fill":"#e1e1e1"},{"label":"tessuto urbano produttivo","fill":"#cccccc"},{"label":"edificato di impianto storico","fill":"#d7d79e"},{"label":"insediamento diffuso rurale","fill":"#d7d79e"},{"label":"struttura ecosistemica","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"struttura ecosistemica territoriale","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"ambito fluviale","fill":"#99cedc"},{"label":"rete delle acque","fill":"#343434"},{"label":"rete dei canali ecosistema naturale","stroke":"#002673"},{"label":"sistema delle fasce ripariali e delle macchie boscate ecosistema agricolo","fill":"#0084a8"},{"label":"ambiti dell'alta pianura","fill":"#eafacc"},{"label":"ambiti della bassa pianura","fill":"#e3f9ff"},{"label":"ambiti della media pianura","fill":"#f6ffe3"},{"label":"maglia della centuriazione","stroke":"#000000"},{"label":"struttura ecosistemica urbana","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"sistema dei viali urbani","fill":"#5e5e5e","stroke":"#5e5e5e"},{"label":"! ! ! ! ! !","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"sistema portante del verde urbano (pubblico e privato)","fill":"#70ada1"},{"label":"Michele Guerra","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Chiara Vernizzi Direttore Generale e Segretario Generale:","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"Pasquale Criscuolo Dirigente del Settore Pianificazione e Sviluppo del Territorio:","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Emanuela Montanini","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"arch. Milena Mancini, arch. Bianca Pelizza, arch. Patrizia Rota, arch. Federica Zatti,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"ing. Devis Sbarzaglia, arch. Nicole Mariotti, arch. Sabino Pellegrino","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Andreas Faoro","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.","fill":"#e1e1e1","stroke":"#e1e1e1"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -152,6 +147,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -170,12 +217,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -187,6 +242,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

@@ -76,74 +76,102 @@
       <div id="map" role="img" aria-label="Mappa interattiva Struttura ecosistemica urbana"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>VST.6.3 Struttura ecosistemica urbana</li>
-<li>! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !</li>
-<li>struttura ecosistemica territoriale</li>
-<li>struttura- resilienza</li>
-<li>sistema delle acque</li>
-<li>ambito fluviale</li>
-<li>ambito ecotonale dei sistemi fluviali</li>
-<li>rete delle acque (principali, minori, canali, zone umide e bacini)</li>
-<li>sistema delle fasce ripariali dei canali</li>
-<li>sistema boscato</li>
-<li>sistema delle fasce ripariali e delle aree boscate</li>
-<li>sistema rurale</li>
-<li>rete  dei filari e prati</li>
-<li>! ! ! ! ! !</li>
-<li>rete delle aree a verde privato  extraurbano</li>
-<li>con  buona dotazione vegetazionale</li>
-<li>! ! ! ! ! ! ! !</li>
-<li>struttura ecosistemica urbana</li>
-<li>sistema portante del verde urbano (pubblico e privato )</li>
-<li>sistema portante del verde pubblico</li>
-<li>con  buona dotazione vegetazionale ! ! ! ! ! ! ! !</li>
-<li>sistema del verde pubblico della fascia fluviale</li>
-<li>! ! ! ! ! ! ! ! !</li>
-<li>sistema portante del verde privato</li>
-<li>! ! ! ! ! ! rete dei viali e del verde di arredo nel territorio urbanizzato</li>
-<li>ecotono urbano/rurale</li>
-<li>caratterizzazione della struttura ecosistemica urbana</li>
-<li>sistema diffuso del verde pubblico</li>
-<li>sistema diffuso del verde privato</li>
-<li>libere intercluse</li>
-<li>orti e orti urbani</li>
-<li>criticità</li>
-<li>valore - qualità</li>
-<li>criticità  del sistema di relazioni</li>
-<li>nodi di valore naturalistico</li>
-<li>barriere infrastrutturali</li>
-<li>nodi  di valore naturalistico</li>
-<li>bordi e assi impattanti da mitigare</li>
-<li>! ! ! ! ! ! nodi  di maggior valore soggetti a tutela, fontanili e paleoalveo del Baganza</li>
-<li>relazioni funzionali ed ecologiche da ricomporre</li>
-<li>connessioni a ridotta funzionalità e modesta qualità urbana/ecologica connessioni incomplete</li>
-<li>&quot; &quot; &quot; &quot; &quot;</li>
-<li>qualità del verde pubblico e privato</li>
-<li>relazioni con il sistema dei valori storico-culturali</li>
-<li>connessioni mancanti</li>
-<li>sistema  del verde pubblico e privato in centro storico</li>
-<li>parchi urbani di valore storico-culturale</li>
-<li>criticità  delle rapporto urbano-rurale</li>
-<li>agricole marginali a prioritaria funzione agricola da riconnettere</li>
-<li>raccordo urbano-rurale da ricostruire</li>
-<li># # #</li>
-<li>! ! ! !</li>
-<li>agricole marginali critiche per presenza di previsioni trasformative PSC2030 agricole marginali critiche per presenza di tutele aeroportuali</li>
-<li>aree libere da riqualificare e/o verdi dismesse da recuperare</li>
-<li>! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !</li>
-<li>interrelazioni con il sistema estrattivo in fascia fluviale</li>
-<li>funzionalità del sistema di relazioni</li>
-<li>centralità e centralità lineari legate alla polifunzionalità  del sistema del verde</li>
-<li>interferenze con il sistema produttivo in  fascia fluviale</li>
-<li>poli scolastici collegabili sistema del verde</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#d8d8d8;border-color:#d8d8d8;"></span>struttura ecosistemica territoriale</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>sistema delle acque</li>
+<li><span class="color-box" style="background:#95c5f7;border-color:#95c5f7;"></span>ambito fluviale</li>
+<li><span class="color-box" style="background:#cbdbff;border-color:#cbdbff;"></span>ambito ecotonale dei sistemi fluviali</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>rete delle acque (principali, minori, canali, zone umide e bacini)</li>
+<li><span class="color-box" style="background:#a6d4e1;border-color:#a6d4e1;"></span>sistema delle fasce ripariali dei canali</li>
+<li><span class="color-box" style="background:#004da8;border-color:#004da8;"></span>sistema boscato</li>
+<li><span class="color-box" style="background:#66b5cb;border-color:#66b5cb;"></span>sistema delle fasce ripariali e delle aree boscate</li>
+<li><span class="color-box" style="background:#d7d79e;border-color:#d7d79e;"></span>sistema rurale</li>
+<li><span class="color-box" style="background:#d7d79e;border-color:#d7d79e;"></span>rete dei filari e prati</li>
+<li><span class="color-box" style="background:#ffff73;border-color:#ffff73;"></span>rete delle aree a verde privato extraurbano</li>
+<li><span class="color-box" style="background:#eff6ff;border-color:#eff6ff;"></span>con buona dotazione vegetazionale</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>struttura ecosistemica urbana</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>sistema portante del verde urbano (pubblico e privato )</li>
+<li><span class="color-box" style="background:#8db933;border-color:#8db933;"></span>sistema portante del verde pubblico</li>
+<li><span class="color-box" style="background:#828282;border-color:#828282;"></span>con buona dotazione vegetazionale</li>
+<li><span class="color-box" style="background:#c5cce7;border-color:#c5cce7;"></span>sistema del verde pubblico della fascia fluviale</li>
+<li><span class="color-box" style="background:#b9b933;border-color:#b9b933;"></span>sistema portante del verde privato</li>
+<li><span class="color-box" style="background:#448970;border-color:#448970;"></span>rete dei viali e del verde di arredo nel territorio urbanizzato</li>
+<li><span class="color-box" style="background:#ffffcb;border-color:#ffffcb;"></span>ecotono urbano/rurale</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>caratterizzazione della struttura ecosistemica urbana</li>
+<li><span class="color-box" style="background:#d7f795;border-color:#d7f795;"></span>sistema diffuso del verde pubblico</li>
+<li><span class="color-box" style="background:#ebeb33;border-color:#ebeb33;"></span>sistema diffuso del verde privato</li>
+<li><span class="color-box" style="background:#f7d595;border-color:#f7d595;"></span>libere intercluse</li>
+<li><span class="color-box" style="background:#abab66;border-color:#abab66;"></span>orti e orti urbani</li>
+<li><span class="color-box" style="background:#b2b2b2;border-color:#b2b2b2;"></span>criticità</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>valore - qualità</li>
+<li><span class="color-box" style="background:#b4cae5;border-color:#b4cae5;"></span>criticità del sistema di relazioni</li>
+<li><span class="color-box" style="background:#f7b4b4;border-color:#f7b4b4;"></span>nodi di valore naturalistico</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>barriere infrastrutturali</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>nodi di valore naturalistico</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>bordi e assi impattanti da mitigare</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>nodi di maggior valore soggetti a tutela, fontanili</li>
+<li><span class="color-box" style="background:#004da8;border-color:#004da8;"></span>relazioni funzionali ed ecologiche da ricomporre</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>e paleoalveo del Baganza</li>
+<li><span class="color-box" style="background:#004da8;border-color:#004da8;"></span>connessioni a ridotta funzionalità e modesta</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>qualità urbana/ecologica</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>qualità del verde pubblico e privato</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>connessioni incomplete</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>relazioni con il sistema dei valori</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>connessioni mancanti</li>
+<li><span class="color-box" style="background:#686868;border-color:#686868;"></span>storico-culturali</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>sistema del verde pubblico e privato in centro</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>storico</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>parchi urbani di valore storico-culturale</li>
+<li><span class="color-box" style="background:#fdf0f0;border-color:#fdf0f0;"></span>criticità delle rapporto urbano-rurale</li>
+<li><span class="color-box" style="background:#ffffbe;border-color:#ffffbe;"></span>agricole marginali a prioritaria funzione agricola</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>raccordo urbano-rurale da ricostruire</li>
+<li><span class="color-box" style="background:#999999;border-color:#999999;"></span># #</li>
+<li><span class="color-box" style="background:#ffffbe;border-color:#ffffbe;"></span>da riconnettere</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>agricole marginali critiche per presenza di</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>aree libere da riqualificare e/o verdi dismesse</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>previsioni trasformative PSC2030</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>da recuperare</li>
+<li><span class="color-box" style="background:#6699cd;border-color:#6699cd;"></span>agricole marginali critiche per presenza di</li>
+<li><span class="color-box" style="background:#6699cd;border-color:#6699cd;"></span>tutele aeroportuali</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>interrelazioni con il sistema estrattivo in fascia</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>fluviale</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>centralità e centralità lineari legate alla</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>interferenze con il sistema produttivo in fascia</li>
+<li><span class="color-box" style="background:#a80000;border-color:#a80000;"></span>polifunzionalità del sistema del verde</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>fluviale</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>poli scolastici collegabili sistema del verde</li>
+<li><span class="color-box" style="background:#fdf0f0;border-color:#fdf0f0;"></span>criticità puntuali</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>relazioni di intgerazione funzionale tra le aree</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>pubbliche</li>
+<li><span class="color-box" style="background:#6699cd;border-color:#6699cd;"></span>aree e siti oggetto di bonifica</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>verde pubblico funzionalmente connetibile al</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>sistema scolastico</li>
+<li><span class="color-box" style="background:#b4cae5;border-color:#b4cae5;"></span>siti con attività ad elevato impatto sull&#x27;ambiente</li>
+<li><span class="color-box" style="background:#f8c3c3;border-color:#f8c3c3;"></span>accessibilità difficile al sistema del verde attrezzato</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>connessioni funzionali adeguate</li>
+<li><span class="color-box" style="background:#fdf0f0;border-color:#fdf0f0;"></span>kj</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>connessioni per la fruizione della fascia</li>
+<li><span class="color-box" style="background:#f8c3c3;border-color:#f8c3c3;"></span>complessi scolastici con ridotti di spazi liberi/verde</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>! ! ! ! ! !!</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>fluviale urbana</li>
+<li><span class="color-box" style="background:#f8c3c3;border-color:#f8c3c3;"></span>nodi sensibili della rete funzionale dei percorsi</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>connessioni attivabili con la rete sovralocale</li>
+<li><span class="color-box" style="background:#f8c3c3;border-color:#f8c3c3;"></span>ciclopedonali</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>rapporto urbano-rurale</li>
+<li><span class="color-box" style="background:#6e6e6e;border-color:#6e6e6e;"></span>punti di discontinuità del sistema del verde e</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>continuita ecologica esistenti o potenziali tra</li>
+<li><span class="color-box" style="background:#6e6e6e;border-color:#6e6e6e;"></span>delle fasce ripariali</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>urbano e rurale</li>
+<li><span class="color-box" style="background:#ffe07d;border-color:#ffe07d;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#f0f8fa;border-color:#f0f8fa;"></span>arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,</li></ul>
       </aside>
     </div>
   </main>
@@ -151,6 +179,8 @@
     var width = 2978.99;
     var height = 3369.74;
     var hasVectors = true;
+    var legendItems = [{"label":"struttura ecosistemica territoriale","fill":"#d8d8d8","stroke":"#d8d8d8"},{"label":"sistema delle acque","fill":"#d4d4d4","stroke":"#d4d4d4"},{"label":"ambito fluviale","fill":"#95c5f7"},{"label":"ambito ecotonale dei sistemi fluviali","fill":"#cbdbff"},{"label":"rete delle acque (principali, minori, canali, zone umide e bacini)","fill":"#343434"},{"label":"sistema delle fasce ripariali dei canali","stroke":"#a6d4e1"},{"label":"sistema boscato","stroke":"#004da8"},{"label":"sistema delle fasce ripariali e delle aree boscate","fill":"#66b5cb"},{"label":"sistema rurale","stroke":"#d7d79e"},{"label":"rete dei filari e prati","stroke":"#d7d79e"},{"label":"rete delle aree a verde privato extraurbano","fill":"#ffff73"},{"label":"con buona dotazione vegetazionale","fill":"#eff6ff","stroke":"#eff6ff"},{"label":"struttura ecosistemica urbana","fill":"#d4d4d4","stroke":"#d4d4d4"},{"label":"sistema portante del verde urbano (pubblico e privato )","fill":"#d4d4d4","stroke":"#d4d4d4"},{"label":"sistema portante del verde pubblico","fill":"#8db933"},{"label":"con buona dotazione vegetazionale","stroke":"#828282"},{"label":"sistema del verde pubblico della fascia fluviale","fill":"#c5cce7"},{"label":"sistema portante del verde privato","fill":"#b9b933"},{"label":"rete dei viali e del verde di arredo nel territorio urbanizzato","fill":"#448970"},{"label":"ecotono urbano/rurale","fill":"#ffffcb"},{"label":"caratterizzazione della struttura ecosistemica urbana","fill":"#d4d4d4","stroke":"#d4d4d4"},{"label":"sistema diffuso del verde pubblico","fill":"#d7f795"},{"label":"sistema diffuso del verde privato","fill":"#ebeb33"},{"label":"libere intercluse","fill":"#f7d595"},{"label":"orti e orti urbani","stroke":"#abab66"},{"label":"criticità","fill":"#b2b2b2"},{"label":"valore - qualità","stroke":"#005ce6"},{"label":"criticità del sistema di relazioni","fill":"#b4cae5","stroke":"#b4cae5"},{"label":"nodi di valore naturalistico","fill":"#f7b4b4","stroke":"#f7b4b4"},{"label":"barriere infrastrutturali","stroke":"#005ce6"},{"label":"nodi di valore naturalistico","stroke":"#ff0000"},{"label":"bordi e assi impattanti da mitigare","stroke":"#0070ff"},{"label":"nodi di maggior valore soggetti a tutela, fontanili","stroke":"#005ce6"},{"label":"relazioni funzionali ed ecologiche da ricomporre","stroke":"#004da8"},{"label":"e paleoalveo del Baganza","stroke":"#005ce6"},{"label":"connessioni a ridotta funzionalità e modesta","stroke":"#004da8"},{"label":"qualità urbana/ecologica","stroke":"#005ce6"},{"label":"qualità del verde pubblico e privato","stroke":"#005ce6"},{"label":"connessioni incomplete","stroke":"#005ce6"},{"label":"relazioni con il sistema dei valori","stroke":"#005ce6"},{"label":"connessioni mancanti","stroke":"#005ce6"},{"label":"storico-culturali","fill":"#686868"},{"label":"sistema del verde pubblico e privato in centro","stroke":"#005ce6"},{"label":"storico","stroke":"#005ce6"},{"label":"parchi urbani di valore storico-culturale","stroke":"#cccccc"},{"label":"criticità delle rapporto urbano-rurale","fill":"#fdf0f0","stroke":"#fdf0f0"},{"label":"agricole marginali a prioritaria funzione agricola","fill":"#ffffbe"},{"label":"raccordo urbano-rurale da ricostruire","stroke":"#0070ff"},{"label":"# #","fill":"#999999","stroke":"#999999"},{"label":"da riconnettere","fill":"#ffffbe"},{"label":"agricole marginali critiche per presenza di","stroke":"#0070ff"},{"label":"aree libere da riqualificare e/o verdi dismesse","stroke":"#005ce6"},{"label":"previsioni trasformative PSC2030","stroke":"#0070ff"},{"label":"da recuperare","stroke":"#005ce6"},{"label":"agricole marginali critiche per presenza di","stroke":"#6699cd"},{"label":"tutele aeroportuali","stroke":"#6699cd"},{"label":"interrelazioni con il sistema estrattivo in fascia","stroke":"#0070ff"},{"label":"fluviale","stroke":"#0070ff"},{"label":"centralità e centralità lineari legate alla","stroke":"#005ce6"},{"label":"interferenze con il sistema produttivo in fascia","stroke":"#005ce6"},{"label":"polifunzionalità del sistema del verde","stroke":"#a80000"},{"label":"fluviale","stroke":"#005ce6"},{"label":"poli scolastici collegabili sistema del verde","stroke":"#005ce6"},{"label":"criticità puntuali","fill":"#fdf0f0","stroke":"#fdf0f0"},{"label":"relazioni di intgerazione funzionale tra le aree","stroke":"#005ce6"},{"label":"pubbliche","stroke":"#005ce6"},{"label":"aree e siti oggetto di bonifica","stroke":"#6699cd"},{"label":"verde pubblico funzionalmente connetibile al","stroke":"#005ce6"},{"label":"sistema scolastico","stroke":"#005ce6"},{"label":"siti con attività ad elevato impatto sull'ambiente","fill":"#b4cae5","stroke":"#b4cae5"},{"label":"accessibilità difficile al sistema del verde attrezzato","fill":"#f8c3c3","stroke":"#f8c3c3"},{"label":"connessioni funzionali adeguate","stroke":"#ff00c5"},{"label":"kj","fill":"#fdf0f0","stroke":"#fdf0f0"},{"label":"connessioni per la fruizione della fascia","stroke":"#005ce6"},{"label":"complessi scolastici con ridotti di spazi liberi/verde","fill":"#f8c3c3","stroke":"#f8c3c3"},{"label":"! ! ! ! ! !!","stroke":"#005ce6"},{"label":"fluviale urbana","stroke":"#005ce6"},{"label":"nodi sensibili della rete funzionale dei percorsi","fill":"#f8c3c3","stroke":"#f8c3c3"},{"label":"connessioni attivabili con la rete sovralocale","stroke":"#ff00c5"},{"label":"ciclopedonali","fill":"#f8c3c3","stroke":"#f8c3c3"},{"label":"rapporto urbano-rurale","stroke":"#005ce6"},{"label":"punti di discontinuità del sistema del verde e","stroke":"#6e6e6e"},{"label":"continuita ecologica esistenti o potenziali tra","stroke":"#005ce6"},{"label":"delle fasce ripariali","stroke":"#6e6e6e"},{"label":"urbano e rurale","stroke":"#005ce6"},{"label":"Michele Guerra","fill":"#ffe07d","stroke":"#ffe07d"},{"label":"arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,","fill":"#f0f8fa","stroke":"#f0f8fa"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -158,6 +188,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -176,12 +258,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -193,6 +283,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

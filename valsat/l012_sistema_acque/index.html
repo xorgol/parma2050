@@ -76,63 +76,70 @@
       <div id="map" role="img" aria-label="Mappa interattiva Sistema delle acque"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>VST.6.6 Sistema delle acque</li>
-<li>struttura della risorsa</li>
-<li>sistema delle acque principali naturali: Parma, Bagnaza, Taro, Enza Cinghio</li>
-<li>reticolo secondario articiale e naturale (libero/intubato)</li>
-<li>reticolo minore irriguo</li>
-<li>fontanili k</li>
-<li>paleoalveo del Baganza</li>
-<li>reticolo minore di rilevanza paesistica ambientale</li>
-<li>stato qualitativo della risorsa: stato ecologico</li>
-<li>cattivo</li>
-<li>! ! !</li>
-<li>! ! ! non buono</li>
-<li>! ! ! scarso</li>
-<li>! ! ! sufficiente</li>
-<li>! ! ! buono</li>
-<li>! ! ! elevato</li>
-<li>vulnerabilità della risorsa idropotabile</li>
-<li>Pozzi ad uso idropotabile ed aree di tutela assoluta (10m)</li>
-<li>Zona di rispetto ristretta (60gg.-200 m)</li>
-<li>Zona di rispetto allargata (180gg)</li>
-<li>Zona di riserva pozzi n.1 istituita con l&#x27;ordinanza del MM.LL.PP 1937-1966</li>
-<li>! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! Zone di riserva per pozzi idropotabili</li>
-<li>vulnerabilita della risorsa sotteranea</li>
-<li>Fontanili e zone di tutela assoluta di fontanili k</li>
-<li>Aree di ricarica diretta dell&#x27;acquifero C, oltre B e A</li>
-<li>Zone a vulnerabilità a sensibilità attenuata</li>
-<li>Zone a vulnerabilità a sensibilità elevata</li>
-<li>Zone di vulnerabilità ai nitrati</li>
-<li>pericolosità idrogeologica della risorsa</li>
-<li>Fascia B* di protezione dal rischio idraulico e Area inondabile</li>
-<li>Zone di deflusso di piena - Ambito A1 - Alveo</li>
-<li>Zone di deflusso di piena - Ambito A2</li>
-<li>Zone di tutela dei caratteri ambientali di laghi, bacini e corsi d&#x27;acqua integrate con zone di tutela idraulica (Fascia fluviale B)</li>
-<li>Fascia B progetto</li>
-<li>Casse di espansione esistenti del Parma e del canale Naviglio</li>
-<li>! ! ! ! ! ! ! ! !</li>
-<li>PR050</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco: Michele Guerra</li>
-<li>Assessore alla Rigenerazione Urbana: Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo: arch. Andreas Faoro</li>
-<li>SIT: arch. Federico Ghirardelli</li>
-<li>VST - VALSAT</li>
-<li>Scala 1 : 25.000</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../.....</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#9eaad7;border-color:#9eaad7;"></span>sistema delle acque principali naturali:</li>
+<li><span class="color-box" style="background:#9eaad7;border-color:#9eaad7;"></span>Parma, Bagnaza, Taro, Enza Cinghio</li>
+<li><span class="color-box" style="background:#6677cd;border-color:#6677cd;"></span>reticolo secondario articiale e naturale</li>
+<li><span class="color-box" style="background:#6677cd;border-color:#6677cd;"></span>(libero/intubato)</li>
+<li><span class="color-box" style="background:#73b2ff;border-color:#73b2ff;"></span>reticolo minore irriguo fontanili</li>
+<li><span class="color-box" style="background:#0084a8;border-color:#0084a8;"></span>paleoalveo del Baganza</li>
+<li><span class="color-box" style="background:#e9ffbe;border-color:#e9ffbe;"></span>reticolo minore di rilevanza paesistica</li>
+<li><span class="color-box" style="background:#e9ffbe;border-color:#e9ffbe;"></span>ambientale</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>stato qualitativo della risorsa: stato ecologico</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>cattivo</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>! !</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>non buono</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>! !</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>scarso</li>
+<li><span class="color-box" style="background:#bed2ff;border-color:#bed2ff;"></span>sufficiente</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>! !</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>buono</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>! !</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>elevato</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>vulnerabilità della risorsa idropotabile</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>Pozzi ad uso idropotabile ed aree di tutela assoluta (10m)</li>
+<li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>Zona di rispetto ristretta (60gg.-200 m)</li>
+<li><span class="color-box" style="background:#a8a800;border-color:#a8a800;"></span>Zona di rispetto allargata (180gg)</li>
+<li><span class="color-box" style="background:#a8a800;border-color:#a8a800;"></span>Zona di riserva pozzi n.1 istituita con l&#x27;ordinanza</li>
+<li><span class="color-box" style="background:#a8a800;border-color:#a8a800;"></span>del MM.LL.PP 1937-1966</li>
+<li><span class="color-box" style="background:#66b5cb;border-color:#66b5cb;"></span>Zone di riserva per pozzi idropotabili</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>! ! ! ! ! ! ! ! ! ! ! ! ! ! !</li>
+<li><span class="color-box" style="background:#80c2d4;border-color:#80c2d4;"></span>vulnerabilita della risorsa sotteranea</li>
+<li><span class="color-box" style="background:#80c2d4;border-color:#80c2d4;"></span>Fontanili e zone di tutela assoluta di fontanili</li>
+<li><span class="color-box" style="background:#fabddb;border-color:#fabddb;"></span>Aree di ricarica diretta dell&#x27;acquifero C, oltre B e A</li>
+<li><span class="color-box" style="background:#f4dfff;border-color:#f4dfff;"></span>Zone a vulnerabilità a sensibilità attenuata</li>
+<li><span class="color-box" style="background:#e5bdfa;border-color:#e5bdfa;"></span>Zone a vulnerabilità a sensibilità elevata</li>
+<li><span class="color-box" style="background:#9eaad7;border-color:#9eaad7;"></span>Zone di vulnerabilità ai nitrati</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>pericolosità idrogeologica della risorsa</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Fascia B* di protezione dal rischio idraulico e</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Area inondabile</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Zone di deflusso di piena - Ambito A1 - Alveo</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Zone di deflusso di piena - Ambito A2</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Zone di tutela dei caratteri ambientali di laghi, bacini</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>e corsi d&#x27;acqua integrate con zone di tutela</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>idraulica (Fascia fluviale B)</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Fascia B progetto</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Casse di espansione esistenti del Parma e del</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>canale Naviglio</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Chiara Vernizzi Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>Pasquale Criscuolo Dirigente del Settore Pianificazione e Sviluppo del Territorio:</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>arch. Emanuela Montanini</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Milena Mancini, arch. Bianca Pelizza, arch. Patrizia Rota, arch. Federica Zatti,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>ing. Devis Sbarzaglia, arch. Nicole Mariotti, arch. Sabino Pellegrino</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Andreas Faoro</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.</li></ul>
       </aside>
     </div>
   </main>
@@ -140,6 +147,8 @@
     var width = 2978.99;
     var height = 3369.74;
     var hasVectors = true;
+    var legendItems = [{"label":"sistema delle acque principali naturali:","fill":"#9eaad7"},{"label":"Parma, Bagnaza, Taro, Enza Cinghio","fill":"#9eaad7"},{"label":"reticolo secondario articiale e naturale","stroke":"#6677cd"},{"label":"(libero/intubato)","stroke":"#6677cd"},{"label":"reticolo minore irriguo fontanili","stroke":"#73b2ff"},{"label":"paleoalveo del Baganza","stroke":"#0084a8"},{"label":"reticolo minore di rilevanza paesistica","stroke":"#e9ffbe"},{"label":"ambientale","stroke":"#e9ffbe"},{"label":"stato qualitativo della risorsa: stato ecologico","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"cattivo","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"! !","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"non buono","fill":"#cccccc"},{"label":"! !","fill":"#cccccc"},{"label":"scarso","fill":"#cccccc"},{"label":"sufficiente","fill":"#bed2ff","stroke":"#bed2ff"},{"label":"! !","fill":"#cccccc","stroke":"#cccccc"},{"label":"buono","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"! !","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"elevato","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"vulnerabilità della risorsa idropotabile","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Pozzi ad uso idropotabile ed aree di tutela assoluta (10m)","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"Zona di rispetto ristretta (60gg.-200 m)","stroke":"#0070ff"},{"label":"Zona di rispetto allargata (180gg)","stroke":"#a8a800"},{"label":"Zona di riserva pozzi n.1 istituita con l'ordinanza","stroke":"#a8a800"},{"label":"del MM.LL.PP 1937-1966","stroke":"#a8a800"},{"label":"Zone di riserva per pozzi idropotabili","stroke":"#66b5cb"},{"label":"! ! ! ! ! ! ! ! ! ! ! ! ! ! !","fill":"#cccccc"},{"label":"vulnerabilita della risorsa sotteranea","stroke":"#80c2d4"},{"label":"Fontanili e zone di tutela assoluta di fontanili","stroke":"#80c2d4"},{"label":"Aree di ricarica diretta dell'acquifero C, oltre B e A","fill":"#fabddb"},{"label":"Zone a vulnerabilità a sensibilità attenuata","fill":"#f4dfff"},{"label":"Zone a vulnerabilità a sensibilità elevata","fill":"#e5bdfa"},{"label":"Zone di vulnerabilità ai nitrati","stroke":"#9eaad7"},{"label":"pericolosità idrogeologica della risorsa","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"Fascia B* di protezione dal rischio idraulico e","stroke":"#000000"},{"label":"Area inondabile","stroke":"#000000"},{"label":"Zone di deflusso di piena - Ambito A1 - Alveo","stroke":"#000000"},{"label":"Zone di deflusso di piena - Ambito A2","stroke":"#000000"},{"label":"Zone di tutela dei caratteri ambientali di laghi, bacini","stroke":"#000000"},{"label":"e corsi d'acqua integrate con zone di tutela","stroke":"#000000"},{"label":"idraulica (Fascia fluviale B)","stroke":"#000000"},{"label":"Fascia B progetto","stroke":"#000000"},{"label":"Casse di espansione esistenti del Parma e del","stroke":"#000000"},{"label":"canale Naviglio","stroke":"#000000"},{"label":"Michele Guerra","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Chiara Vernizzi Direttore Generale e Segretario Generale:","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Pasquale Criscuolo Dirigente del Settore Pianificazione e Sviluppo del Territorio:","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"arch. Emanuela Montanini","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Milena Mancini, arch. Bianca Pelizza, arch. Patrizia Rota, arch. Federica Zatti,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"ing. Devis Sbarzaglia, arch. Nicole Mariotti, arch. Sabino Pellegrino","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Andreas Faoro","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.","fill":"#e1e1e1","stroke":"#e1e1e1"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -147,6 +156,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -165,12 +226,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -182,6 +251,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

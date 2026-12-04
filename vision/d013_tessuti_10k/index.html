@@ -76,51 +76,60 @@
       <div id="map" role="img" aria-label="Mappa interattiva Tessuti urbani e forme aperte (1:10.000)"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>QC.VS.2.2.7 Tessuti urbani e forme aperte (DET) La città elementare</li>
-<li>LEGENDA</li>
-<li>TESSUTI URBANI</li>
-<li>TESSUTO URBANO COMPATTO DEL NUCLEO DI ANTICA FORMAZIONE</li>
-<li>TESSUTO URBANO RETICOLARE A GRANA FINE</li>
-<li>TESSUTO URBANO RETICOLARE AD ALTA INTENSITA’</li>
-<li>TESSUTO URBANO RETICOLARE A GRANA VARIABILE</li>
-<li>TESSUTO URBANO RETICOLARE CON IMPIANTO A CORTE</li>
-<li>TESSUTO APERTO AD ELEMENTI LINEARI ORTOGONALI</li>
-<li>FORMA APERTA AD ELEMENTI DIVERSIFICATI</li>
-<li>FORMA APERTA AD ELEMENTI UNITARI VARIABILI</li>
-<li>FORMA APERTA</li>
-<li>ELEMENTI SINGOLI LINEARI</li>
-<li>ELEMENTI SPARSI ISOLATI</li>
-<li>TESSUTO RETICOLARE PRODUTTIVO</li>
-<li>TESSUTO RETICOLARE COMMERCIALE, LOGISTICO, RICETTIVO</li>
-<li>SERVIZI</li>
-<li>Comune di Parma (confine comunale)</li>
-<li>territorio urbanizzato</li>
-<li>sistema edificato</li>
-<li>rete stradale</li>
-<li>I TESSUTI URBANI E LE FORME APERTE</li>
-<li>PR050</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco: Michele Guerra</li>
-<li>Assessora alla Rigenerazione Urbana: Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo: arch. Andreas Faoro</li>
-<li>SIT: arch. Federico Ghirardelli</li>
-<li>QC.VS.2.2.7</li>
-<li>Tessuti urbani e forme aperte (DET)</li>
-<li>Quadro Conoscitivo (VISION) Scala 1 : 10.000</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. 241 DEL 12/07/2023</li>
-<li>UNLAB</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#dadada;border-color:#dadada;"></span>TESSUTI URBANI</li>
+<li><span class="color-box" style="background:#24326d;border-color:#24326d;"></span>TESSUTO URBANO COMPATTO DEL NUCLEO DI ANTICA FORMAZIONE</li>
+<li><span class="color-box" style="background:#1085a9;border-color:#1085a9;"></span>TESSUTO URBANO RETICOLARE A GRANA FINE</li>
+<li><span class="color-box" style="background:#4c266f;border-color:#4c266f;"></span>TESSUTO URBANO RETICOLARE AD ALTA INTENSITA’</li>
+<li><span class="color-box" style="background:#fba919;border-color:#fba919;"></span>TESSUTO URBANO RETICOLARE A GRANA VARIABILE</li>
+<li><span class="color-box" style="background:#0ba884;border-color:#0ba884;"></span>TESSUTO URBANO RETICOLARE CON IMPIANTO A CORTE</li>
+<li><span class="color-box" style="background:#c6e6dc;border-color:#c6e6dc;"></span>TESSUTO APERTO AD ELEMENTI LINEARI ORTOGONALI</li>
+<li><span class="color-box" style="background:#a62285;border-color:#a62285;"></span>TESSUTO APERTO AD ELEMENTI LINEARI ORTOGONALI</li>
+<li><span class="color-box" style="background:#7e2f92;border-color:#7e2f92;"></span>FORMA APERTA AD ELEMENTI DIVERSIFICATI</li>
+<li><span class="color-box" style="background:#72164e;border-color:#72164e;"></span>FORMA APERTA AD ELEMENTI UNITARI VARIABILI</li>
+<li><span class="color-box" style="background:#fdebae;border-color:#fdebae;"></span>FORMA APERTA</li>
+<li><span class="color-box" style="background:#5cc19b;border-color:#5cc19b;"></span>ELEMENTI SINGOLI LINEARI</li>
+<li><span class="color-box" style="background:#0f50a3;border-color:#0f50a3;"></span>ELEMENTI SPARSI ISOLATI</li>
+<li><span class="color-box" style="background:#b2b3b3;border-color:#b2b3b3;"></span>TESSUTO RETICOLARE PRODUTTIVO</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>TESSUTO RETICOLARE COMMERCIALE, LOGISTICO, RICETTIVO SERVIZI</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>territorio urbanizzato</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>sistema edificato</li>
+<li><span class="color-box" style="background:#9c9c9c;border-color:#9c9c9c;"></span>rete stradale</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>Le parti urbane morfologicamente omogenee della città possono essere distinte in tessuti e forme aperte.</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>Vengono indicati come tessuti le morfologie dell’insediamento caratterizzate da una stretta correlazione tra</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>la forma degli spazi stradali e l’insieme degli edifici, determinata dal fatto che i fronti edificati si dispongono</li>
+<li><span class="color-box" style="background:#724e1f;border-color:#724e1f;"></span>lungo i bordi delle strade.</li>
+<li><span class="color-box" style="background:#724e1f;border-color:#724e1f;"></span>I tessuti vengono essere classificati in base a due caratteri morfologici fondamentali: la conformazione</li>
+<li><span class="color-box" style="background:#724e1f;border-color:#724e1f;"></span>dell’impianto e la grana (il rapporto di copertura, permeabilità) e dalla densità di abitanti per unità</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>morfologica individuata. Quest’ultima viene indicata come “intensità” umana presente in un tessuto o</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>sistema aperto. L’impianto è determinato dalla forma d’insieme della rete stradale, e può essere distinto in</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>compatto, reticolare, radiocentrico, organico, lineare. La grana, invece, indica il grado di frammentazione/</li>
+<li><span class="color-box" style="background:#dddddd;border-color:#dddddd;"></span>reticolari, quindi parte dello stesso tessuto la Cittadella (conosciuto come città giardino), Lubiana, S.</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>Leonardo, Pablo e la parte nord di Montanara.</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>In sostanza, la presenza di un reticolo denota l’esistenza di un disegno insediativo preordinato e</li>
+<li><span class="color-box" style="background:#9c9c9c;border-color:#9c9c9c;"></span>caratterizzato da una conformazione elementare: sia stato esso un atto fondativo, un progetto o Piano</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>urbanistico, un frazionamento particellare.</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Le forme aperte, a differenza dei tessuti, si caratterizzano per l’assenza di complementarità di forma tra</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>la rete delle strade e delle piazze e la trama dei lotti e degli edifici. Le giaciture degli edifici, in questo</li>
+<li><span class="color-box" style="background:#eae9ea;border-color:#eae9ea;"></span>caso, sono geometricamente indipendenti dalla conformazione delle strade, e non costituiscono i margini</li>
+<li><span class="color-box" style="background:#d6d6d6;border-color:#d6d6d6;"></span>di queste, in quanto la loro disposizione d’insieme è determinata da criteri eliotermici, da esigenze di</li>
+<li><span class="color-box" style="background:#dfe0e0;border-color:#dfe0e0;"></span>circolazione stradale oppure da una particolare conformazione dell’impianto urbano. Esse caratterizzano</li>
+<li><span class="color-box" style="background:#dddddd;border-color:#dddddd;"></span>soprattutto parti della città che derivano da progetti urbani unitari di epoca moderna e contemporanea,</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>Chiara Vernizzi</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#9c9c9c;border-color:#9c9c9c;"></span>Pasquale Criscuolo</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>Dirigente del Settore Pianificazione e Sviluppo del Territorio:</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>arch. Emanuela Montanini</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di</li>
+<li><span class="color-box" style="background:#80aedd;border-color:#80aedd;"></span>Urbanistica), arch. Raffaella Gambino, arch. Paolo Castelnovi, arch. Fabio Ceci, arch. Federica</li></ul>
       </aside>
     </div>
   </main>
@@ -128,6 +137,8 @@
     var width = 2979.21;
     var height = 3370.39;
     var hasVectors = true;
+    var legendItems = [{"label":"TESSUTI URBANI","fill":"#dadada","stroke":"#dadada"},{"label":"TESSUTO URBANO COMPATTO DEL NUCLEO DI ANTICA FORMAZIONE","fill":"#24326d"},{"label":"TESSUTO URBANO RETICOLARE A GRANA FINE","fill":"#1085a9"},{"label":"TESSUTO URBANO RETICOLARE AD ALTA INTENSITA’","fill":"#4c266f"},{"label":"TESSUTO URBANO RETICOLARE A GRANA VARIABILE","fill":"#fba919"},{"label":"TESSUTO URBANO RETICOLARE CON IMPIANTO A CORTE","fill":"#0ba884"},{"label":"TESSUTO APERTO AD ELEMENTI LINEARI ORTOGONALI","fill":"#c6e6dc"},{"label":"TESSUTO APERTO AD ELEMENTI LINEARI ORTOGONALI","fill":"#a62285"},{"label":"FORMA APERTA AD ELEMENTI DIVERSIFICATI","fill":"#7e2f92"},{"label":"FORMA APERTA AD ELEMENTI UNITARI VARIABILI","fill":"#72164e"},{"label":"FORMA APERTA","fill":"#fdebae"},{"label":"ELEMENTI SINGOLI LINEARI","fill":"#5cc19b"},{"label":"ELEMENTI SPARSI ISOLATI","fill":"#0f50a3"},{"label":"TESSUTO RETICOLARE PRODUTTIVO","fill":"#b2b3b3"},{"label":"TESSUTO RETICOLARE COMMERCIALE, LOGISTICO, RICETTIVO SERVIZI","fill":"#e1e1e1"},{"label":"territorio urbanizzato","stroke":"#ed1f24"},{"label":"sistema edificato","stroke":"#80aedd"},{"label":"rete stradale","stroke":"#9c9c9c"},{"label":"Le parti urbane morfologicamente omogenee della città possono essere distinte in tessuti e forme aperte.","stroke":"#ed1f24"},{"label":"Vengono indicati come tessuti le morfologie dell’insediamento caratterizzate da una stretta correlazione tra","stroke":"#ed1f24"},{"label":"la forma degli spazi stradali e l’insieme degli edifici, determinata dal fatto che i fronti edificati si dispongono","stroke":"#ed1f24"},{"label":"lungo i bordi delle strade.","stroke":"#724e1f"},{"label":"I tessuti vengono essere classificati in base a due caratteri morfologici fondamentali: la conformazione","stroke":"#724e1f"},{"label":"dell’impianto e la grana (il rapporto di copertura, permeabilità) e dalla densità di abitanti per unità","stroke":"#724e1f"},{"label":"morfologica individuata. Quest’ultima viene indicata come “intensità” umana presente in un tessuto o","stroke":"#ed1f24"},{"label":"sistema aperto. L’impianto è determinato dalla forma d’insieme della rete stradale, e può essere distinto in","stroke":"#ed1f24"},{"label":"compatto, reticolare, radiocentrico, organico, lineare. La grana, invece, indica il grado di frammentazione/","stroke":"#ed1f24"},{"label":"reticolari, quindi parte dello stesso tessuto la Cittadella (conosciuto come città giardino), Lubiana, S.","fill":"#dddddd","stroke":"#dddddd"},{"label":"Leonardo, Pablo e la parte nord di Montanara.","stroke":"#80aedd"},{"label":"In sostanza, la presenza di un reticolo denota l’esistenza di un disegno insediativo preordinato e","stroke":"#80aedd"},{"label":"caratterizzato da una conformazione elementare: sia stato esso un atto fondativo, un progetto o Piano","stroke":"#9c9c9c"},{"label":"urbanistico, un frazionamento particellare.","stroke":"#80aedd"},{"label":"Le forme aperte, a differenza dei tessuti, si caratterizzano per l’assenza di complementarità di forma tra","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"la rete delle strade e delle piazze e la trama dei lotti e degli edifici. Le giaciture degli edifici, in questo","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"caso, sono geometricamente indipendenti dalla conformazione delle strade, e non costituiscono i margini","fill":"#eae9ea","stroke":"#eae9ea"},{"label":"di queste, in quanto la loro disposizione d’insieme è determinata da criteri eliotermici, da esigenze di","fill":"#d6d6d6","stroke":"#d6d6d6"},{"label":"circolazione stradale oppure da una particolare conformazione dell’impianto urbano. Esse caratterizzano","fill":"#dfe0e0","stroke":"#dfe0e0"},{"label":"soprattutto parti della città che derivano da progetti urbani unitari di epoca moderna e contemporanea,","fill":"#dddddd","stroke":"#dddddd"},{"label":"Chiara Vernizzi","stroke":"#ed1f24"},{"label":"Direttore Generale e Segretario Generale:","stroke":"#ed1f24"},{"label":"Pasquale Criscuolo","stroke":"#9c9c9c"},{"label":"Dirigente del Settore Pianificazione e Sviluppo del Territorio:","stroke":"#ed1f24"},{"label":"arch. Emanuela Montanini","stroke":"#80aedd"},{"label":"Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di","stroke":"#80aedd"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Paolo Castelnovi, arch. Fabio Ceci, arch. Federica","stroke":"#80aedd"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -135,6 +146,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -153,12 +216,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -170,6 +241,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

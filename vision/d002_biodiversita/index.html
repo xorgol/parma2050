@@ -76,68 +76,105 @@
       <div id="map" role="img" aria-label="Mappa interattiva Parma città della biodiversità"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>QC.VS.2.1 Parma città della biodiversità</li>
-<li>Legenda</li>
-<li>aree estrattive</li>
-<li>alberature area urbana</li>
-<li>fontanili (PTCP Provincia di Parma)</li>
-<li>filari alberati</li>
-<li>aree protette (Regione Emilia Romagna)</li>
-<li>Rete Natura 2000</li>
-<li>Casse di espansione</li>
-<li>esistente</li>
-<li>progettazione</li>
-<li>sistema delle acque dei canali e del naviglio</li>
-<li>nodi rete ecologica</li>
-<li>nuove aree di forestazione (&quot;Kyoto forest&quot; e aree di mitigazione)</li>
-<li>viale alberato</li>
-<li>agricole di margine</li>
-<li>aree incolte urbane</li>
-<li>aree verdi associate alla viabilita</li>
-<li>fascia di connessione ambientale aste principali</li>
-<li>fascia di pertinenza aste principali</li>
-<li>libere intercluse</li>
-<li>libere intercluse a media dotazione di vegetazione</li>
-<li>sistema bosco e fasce ripariali</li>
-<li>sistema bosco e fasce ripariali in evoluzione</li>
-<li>sistema dei canali</li>
-<li>sistema delle acque</li>
-<li>verde orti urbani</li>
-<li>verde privato di dimensioni ridotte conbuona dotazione di vegetazione</li>
-<li>verde privato ad alta dotazione di vegetazione</li>
-<li>verde privato</li>
-<li>verde pubblico delle fasce ripariali</li>
-<li>verde pubblico ad alta dotazione di vegetazione</li>
-<li>verde pubblico ad media dotazione di vegetazione</li>
-<li>verde pubblico a bassa dotazione di vegetazione</li>
-<li>comune di Parma (confine comunale)</li>
-<li>VISION:</li>
-<li>PARMA CITTÀ DELLA BIODIVERSITA’</li>
-<li>Densità arborea (numero di alberature)</li>
-<li>1 - 6 7 - 14 15 - 29 30 - 68 69 - 116 Territorio urbanizzato</li>
-<li>PR050</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco: Michele Guerra</li>
-<li>Assessora alla Rigenerazione Urbana: Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo: arch. Andreas Faoro</li>
-<li>SIT: arch. Federico Ghirardelli</li>
-<li>QC.VS.2.1</li>
-<li>Parma città della biodiversità</li>
-<li>Quadro Conoscitivo (VISION) Scala 1 : 25.000</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. 241 DEL 12/07/2023</li>
-<li>UNLAB</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#ed1c24;border-color:#ed1c24;"></span>aree estrattive</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>alberature area urbana</li>
+<li><span class="color-box" style="background:#0084bd;border-color:#0084bd;"></span>fontanili (PTCP Provincia di Parma)</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>filari alberati</li>
+<li><span class="color-box" style="background:#065a6f;border-color:#065a6f;"></span>aree protette (Regione Emilia Romagna)</li>
+<li><span class="color-box" style="background:#065a6f;border-color:#065a6f;"></span>Rete Natura 2000</li>
+<li><span class="color-box" style="background:#fdeaea;border-color:#fdeaea;"></span>Casse di espansione</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>esistente</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>progettazione</li>
+<li><span class="color-box" style="background:#595a5c;border-color:#595a5c;"></span>sistema delle acque dei canali e del naviglio</li>
+<li><span class="color-box" style="background:#b12a30;border-color:#b12a30;"></span>nodi rete ecologica</li>
+<li><span class="color-box" style="background:#b12a30;border-color:#b12a30;"></span>nuove aree di forestazione (&quot;Kyoto forest&quot; e aree di mitigazione)</li>
+<li><span class="color-box" style="background:#a6be39;border-color:#a6be39;"></span>viale alberato</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>agricole di margine</li>
+<li><span class="color-box" style="background:#d8cba5;border-color:#d8cba5;"></span>aree incolte urbane</li>
+<li><span class="color-box" style="background:#d8cba5;border-color:#d8cba5;"></span>aree verdi associate alla viabilita fascia di connessione ambientale aste principali fascia di pertinenza aste principali</li>
+<li><span class="color-box" style="background:#d8cba5;border-color:#d8cba5;"></span>libere intercluse</li>
+<li><span class="color-box" style="background:#d8cba5;border-color:#d8cba5;"></span>libere intercluse a media dotazione di vegetazione</li>
+<li><span class="color-box" style="background:#006a65;border-color:#006a65;"></span>sistema bosco e fasce ripariali</li>
+<li><span class="color-box" style="background:#006a65;border-color:#006a65;"></span>sistema bosco e fasce ripariali in evoluzione</li>
+<li><span class="color-box" style="background:#264867;border-color:#264867;"></span>sistema dei canali</li>
+<li><span class="color-box" style="background:#264867;border-color:#264867;"></span>sistema delle acque</li>
+<li><span class="color-box" style="background:#fcb215;border-color:#fcb215;"></span>verde orti urbani</li>
+<li><span class="color-box" style="background:#009eaf;border-color:#009eaf;"></span>verde privato di dimensioni ridotte conbuona dotazione di vegetazione</li>
+<li><span class="color-box" style="background:#009eaf;border-color:#009eaf;"></span>verde privato ad alta dotazione di vegetazione</li>
+<li><span class="color-box" style="background:#009eaf;border-color:#009eaf;"></span>verde privato</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>verde pubblico delle fasce ripariali</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>verde pubblico ad alta dotazione di vegetazione</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>verde pubblico ad media dotazione di vegetazione</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>verde pubblico a bassa dotazione di vegetazione</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>VISION:</li>
+<li><span class="color-box" style="background:#e9e8e8;border-color:#e9e8e8;"></span>PARMA CITTÀ DELLA BIODIVERSITA’</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>Alimenti, materiali, farmaci, svago, salute, benessere: per tutto ciò dipendiamo dalla biodiversità – vale a dire la varietà</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>delle forme di vita sulla Terra, compresa la flora, la fauna, i funghi, i microorganismi e i loro habitat – e dagli ecosistemi</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>formati dalle specie viventi, che puliscono le acque, impollinano le colture, purificano l’aria, assorbono grandi quantità</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>di carbonio, regolano il clima, mantengono fertile il suolo, producono sostanze di uso farmaceutico e forniscono</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>all’industria vari elementi di base. Un ecosistema danneggiato è un ecosistema più fragile, con una capacità limitata di</li>
+<li><span class="color-box" style="background:#e6e6e6;border-color:#e6e6e6;"></span>reagire ad eventi estremi e nuove malattie. Per contro, un ecosistema equilibrato ci protegge da catastrofi impreviste</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>e, se ne facciamo un uso sostenibile, ci offre valide soluzioni alle sfide più pressanti.</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>La perdita di biodiversità e i cambiamenti climatici sono legati da un rapporto di interdipendenza: i cambiamenti</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>climatici sono la terza causa di perdita di biodiversità e la perdita di biodiversità, a sua volta, acuisce i cambiamenti</li>
+<li><span class="color-box" style="background:#e9e8e9;border-color:#e9e8e9;"></span>“Parma Città della biodiversità” descrive il territorio comunale come “Potenziale” Ecologico della Biodiversità del</li>
+<li><span class="color-box" style="background:#e9e8e9;border-color:#e9e8e9;"></span>parmigiano.</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>Un territorio prevalentemente pianeggiante in lenta degradazione verso il fiume Po definisce naturali dislivelli generati</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>dagli alvei fluviali e dalle fasce ripariali dei corsi d’acqua principali, presenta interventi artificiali di arginamento delle</li>
+<li><span class="color-box" style="background:#e0e1e1;border-color:#e0e1e1;"></span>piene e delle casse d’espansione, così come i solchi e terrapieni dei canali e delle opere di antropizzazione sia urbane</li>
+<li><span class="color-box" style="background:#e0e1e1;border-color:#e0e1e1;"></span>che agricole. Soprattutto in aree pianeggianti come il territorio del comune di Parma, i dislivelli del terreno, spesso</li>
+<li><span class="color-box" style="background:#d6d6d5;border-color:#d6d6d5;"></span>minuti e concentrati, rappresentano un indicatore di aree idonee alla biodiversità animale e vegetale.</li>
+<li><span class="color-box" style="background:#d2d2d2;border-color:#d2d2d2;"></span>Fiume Taro, torrente Baganza, torrente Parma e fiume Enza rappresentano le linee d’acqua che offrono gli ambienti</li>
+<li><span class="color-box" style="background:#d1d2d1;border-color:#d1d2d1;"></span>migliori per la proliferazione della biodiversità, ospitando i maggiori nodi della rete ecologica, oltre che essere luogo</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>Il territorio generalmente occupato da superfici agricole e dal reticolo idrografico irriguo, offre una certa diffusione</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>di aree verdi che spesso si configurano come habitat attestati su aree di piccola superficie che, per la loro posizione</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>strategica o per la loro composizione, rappresentano siti importanti per la sosta delle specie in transito in un territorio</li>
+<li><span class="color-box" style="background:#dadada;border-color:#dadada;"></span>non idoneo alla loro vita, inserite in un sistema delle acque che fa da connettore isotropo della biodiversità nel</li>
+<li><span class="color-box" style="background:#d1d2d1;border-color:#d1d2d1;"></span>territorio.</li>
+<li><span class="color-box" style="background:#d9d9da;border-color:#d9d9da;"></span>La rete di canali principali eredita la struttura dove la via Emilia costituiva il Decumano e il Naviglio il Cardo, così come</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>il sistema a raggiera dei canali successivamente realizzati. Il Naviglio, che giunge fino alla Reggia di Colorno, assume</li>
+<li><span class="color-box" style="background:#cecece;border-color:#cecece;"></span>oggi un ruolo rilevante in termini di connessioni ecologiche.</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>Romagna garantendo l’approvvigionamento idrico per le attività agricole, ma anche un’infrastruttura secondaria</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>ortogonale molto più capillare per le connessioni ecologiche.</li>
+<li><span class="color-box" style="background:#b6b5b5;border-color:#b6b5b5;"></span>principali.</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>Corridoi ecologici, aree boscate e Verde urbano offrono un’immagine frammentata del potenziale ecologico del</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>sistema delle aree verdi, quindi luoghi d’attenzione privilegiata. È evidente come la catalizzazione attorno al sistema</li>
+<li><span class="color-box" style="background:#d1d1d1;border-color:#d1d1d1;"></span>urbanizzato suggerisce come la prossimità delle aree verdi del territorio si caratterizzi potenzialmente come una</li>
+<li><span class="color-box" style="background:#b6b6b6;border-color:#b6b6b6;"></span>PROMISCUITÀ fra natura e città. In merito, viene restituita una classificazione del sistema del verde articolata.</li>
+<li><span class="color-box" style="background:#b6b5b5;border-color:#b6b5b5;"></span>In particolare, vengono evidenziate le aree agricole periurbane quali aree di potenziale di biodiversità utile al</li>
+<li><span class="color-box" style="background:#ececec;border-color:#ececec;"></span>metabolismo urbano. Queste aree, spesso frammentate tra frange urbanizzate o “chiuse” dalle infrastrutture</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>viabilistiche si configurano come aree meno interessanti dal punto di vista della produzione agricola specializzata che</li>
+<li><span class="color-box" style="background:#e9e8e8;border-color:#e9e8e8;"></span>necessita di grandi superfici, ma si configurano come aree strategiche di grande importanza per uno sviluppo di aree</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>verdi per la Città.</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>L’immagine Parma città della Biodiversità offre una ricognizione di alcune progettuale in essere su cui aree del</li>
+<li><span class="color-box" style="background:#e9e8e8;border-color:#e9e8e8;"></span>territorio parmigiano ricadono come le aree destinate alla forestazione secondo il “Kyoto Forest Agreement” e aree</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>di mitigazione arborea dalle quali è possibile riconoscere l’ “anello” di forestazione attorno alla circonvallazione e il</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>“Km verde” lungo l’asse autostradale. Essi si pongono come tasselli fondamentali per la costruzione della strategia</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>ecologico-ambientale.</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>Il torrente Parma, quale elemento di Biodiversità superiore e inserito all’interno della città implementa la connessione</li>
+<li><span class="color-box" style="background:#e6e6e6;border-color:#e6e6e6;"></span>con le aree verdi attraverso la presenza delle alberature presenti nello spazio urbano.</li>
+<li><span class="color-box" style="background:#d2d2d2;border-color:#d2d2d2;"></span>Viene data ricognizione inoltre delle cave e delle aree estrattive. Esse rappresentano aree di grande importanza per</li>
+<li><span class="color-box" style="background:#24326d;border-color:#24326d;"></span>la Biodiversità in quanto spesso costituenti aree perturbative per la qualità ecologica se attive e spesso luoghi di</li>
+<li><span class="color-box" style="background:#24326d;border-color:#24326d;"></span>nuove nicchie ecologiche una volta abbandonate e ri-colonizzate dalle specie naturali. Non a caso spesso cave o</li>
+<li><span class="color-box" style="background:#e5e6e6;border-color:#e5e6e6;"></span>Densità arborea (numero di alberature)</li>
+<li><span class="color-box" style="background:#d1d3d4;border-color:#d1d3d4;"></span>Territorio urbanizzato</li>
+<li><span class="color-box" style="background:#e9e8e9;border-color:#e9e8e9;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#e6e6e6;border-color:#e6e6e6;"></span>Assessora alla Rigenerazione Urbana:</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>Chiara Vernizzi</li>
+<li><span class="color-box" style="background:#e2e2e2;border-color:#e2e2e2;"></span>Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>Pasquale Criscuolo</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>arch. Emanuela Montanini, arch. Lucia Sartori, arch. Federica Zatti, arch. Francesca Carluccio,</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>dott.ssa Maria Beatrice Corvi, arch. Antonella Fornari, geom. Alessandra Gatti, arch. Samanta Maccari,</li>
+<li><span class="color-box" style="background:#e4e5e4;border-color:#e4e5e4;"></span>Urbanistica), arch. Raffaella Gambino, arch. Paolo Castelnovi, arch. Fabio Ceci, arch. Federica</li></ul>
       </aside>
     </div>
   </main>
@@ -145,6 +182,8 @@
     var width = 2979.21;
     var height = 3370.39;
     var hasVectors = true;
+    var legendItems = [{"label":"aree estrattive","stroke":"#ed1c24"},{"label":"alberature area urbana","stroke":"#343434"},{"label":"fontanili (PTCP Provincia di Parma)","fill":"#0084bd"},{"label":"filari alberati","stroke":"#00828a"},{"label":"aree protette (Regione Emilia Romagna)","stroke":"#065a6f"},{"label":"Rete Natura 2000","stroke":"#065a6f"},{"label":"Casse di espansione","fill":"#fdeaea","stroke":"#fdeaea"},{"label":"esistente","stroke":"#00828a"},{"label":"progettazione","stroke":"#00828a"},{"label":"sistema delle acque dei canali e del naviglio","stroke":"#595a5c"},{"label":"nodi rete ecologica","stroke":"#b12a30"},{"label":"nuove aree di forestazione (\"Kyoto forest\" e aree di mitigazione)","stroke":"#b12a30"},{"label":"viale alberato","fill":"#a6be39"},{"label":"agricole di margine","fill":"#00828a"},{"label":"aree incolte urbane","fill":"#d8cba5"},{"label":"aree verdi associate alla viabilita fascia di connessione ambientale aste principali fascia di pertinenza aste principali","fill":"#d8cba5"},{"label":"libere intercluse","fill":"#d8cba5"},{"label":"libere intercluse a media dotazione di vegetazione","fill":"#d8cba5"},{"label":"sistema bosco e fasce ripariali","fill":"#006a65"},{"label":"sistema bosco e fasce ripariali in evoluzione","fill":"#006a65"},{"label":"sistema dei canali","fill":"#264867"},{"label":"sistema delle acque","fill":"#264867"},{"label":"verde orti urbani","fill":"#fcb215"},{"label":"verde privato di dimensioni ridotte conbuona dotazione di vegetazione","fill":"#009eaf"},{"label":"verde privato ad alta dotazione di vegetazione","fill":"#009eaf"},{"label":"verde privato","fill":"#009eaf"},{"label":"verde pubblico delle fasce ripariali","fill":"#00828a"},{"label":"verde pubblico ad alta dotazione di vegetazione","fill":"#00828a"},{"label":"verde pubblico ad media dotazione di vegetazione","fill":"#00828a"},{"label":"verde pubblico a bassa dotazione di vegetazione","fill":"#00828a"},{"label":"VISION:","stroke":"#343434"},{"label":"PARMA CITTÀ DELLA BIODIVERSITA’","fill":"#e9e8e8","stroke":"#e9e8e8"},{"label":"Alimenti, materiali, farmaci, svago, salute, benessere: per tutto ciò dipendiamo dalla biodiversità – vale a dire la varietà","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"delle forme di vita sulla Terra, compresa la flora, la fauna, i funghi, i microorganismi e i loro habitat – e dagli ecosistemi","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"formati dalle specie viventi, che puliscono le acque, impollinano le colture, purificano l’aria, assorbono grandi quantità","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"di carbonio, regolano il clima, mantengono fertile il suolo, producono sostanze di uso farmaceutico e forniscono","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"all’industria vari elementi di base. Un ecosistema danneggiato è un ecosistema più fragile, con una capacità limitata di","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"reagire ad eventi estremi e nuove malattie. Per contro, un ecosistema equilibrato ci protegge da catastrofi impreviste","fill":"#e6e6e6","stroke":"#e6e6e6"},{"label":"e, se ne facciamo un uso sostenibile, ci offre valide soluzioni alle sfide più pressanti.","stroke":"#343434"},{"label":"La perdita di biodiversità e i cambiamenti climatici sono legati da un rapporto di interdipendenza: i cambiamenti","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"climatici sono la terza causa di perdita di biodiversità e la perdita di biodiversità, a sua volta, acuisce i cambiamenti","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"“Parma Città della biodiversità” descrive il territorio comunale come “Potenziale” Ecologico della Biodiversità del","fill":"#e9e8e9","stroke":"#e9e8e9"},{"label":"parmigiano.","fill":"#e9e8e9","stroke":"#e9e8e9"},{"label":"Un territorio prevalentemente pianeggiante in lenta degradazione verso il fiume Po definisce naturali dislivelli generati","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"dagli alvei fluviali e dalle fasce ripariali dei corsi d’acqua principali, presenta interventi artificiali di arginamento delle","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"piene e delle casse d’espansione, così come i solchi e terrapieni dei canali e delle opere di antropizzazione sia urbane","fill":"#e0e1e1","stroke":"#e0e1e1"},{"label":"che agricole. Soprattutto in aree pianeggianti come il territorio del comune di Parma, i dislivelli del terreno, spesso","fill":"#e0e1e1","stroke":"#e0e1e1"},{"label":"minuti e concentrati, rappresentano un indicatore di aree idonee alla biodiversità animale e vegetale.","fill":"#d6d6d5","stroke":"#d6d6d5"},{"label":"Fiume Taro, torrente Baganza, torrente Parma e fiume Enza rappresentano le linee d’acqua che offrono gli ambienti","fill":"#d2d2d2","stroke":"#d2d2d2"},{"label":"migliori per la proliferazione della biodiversità, ospitando i maggiori nodi della rete ecologica, oltre che essere luogo","fill":"#d1d2d1","stroke":"#d1d2d1"},{"label":"Il territorio generalmente occupato da superfici agricole e dal reticolo idrografico irriguo, offre una certa diffusione","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"di aree verdi che spesso si configurano come habitat attestati su aree di piccola superficie che, per la loro posizione","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"strategica o per la loro composizione, rappresentano siti importanti per la sosta delle specie in transito in un territorio","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"non idoneo alla loro vita, inserite in un sistema delle acque che fa da connettore isotropo della biodiversità nel","fill":"#dadada","stroke":"#dadada"},{"label":"territorio.","fill":"#d1d2d1","stroke":"#d1d2d1"},{"label":"La rete di canali principali eredita la struttura dove la via Emilia costituiva il Decumano e il Naviglio il Cardo, così come","fill":"#d9d9da","stroke":"#d9d9da"},{"label":"il sistema a raggiera dei canali successivamente realizzati. Il Naviglio, che giunge fino alla Reggia di Colorno, assume","stroke":"#343434"},{"label":"oggi un ruolo rilevante in termini di connessioni ecologiche.","fill":"#cecece","stroke":"#cecece"},{"label":"Romagna garantendo l’approvvigionamento idrico per le attività agricole, ma anche un’infrastruttura secondaria","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"ortogonale molto più capillare per le connessioni ecologiche.","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"principali.","fill":"#b6b5b5","stroke":"#b6b5b5"},{"label":"Corridoi ecologici, aree boscate e Verde urbano offrono un’immagine frammentata del potenziale ecologico del","stroke":"#343434"},{"label":"sistema delle aree verdi, quindi luoghi d’attenzione privilegiata. È evidente come la catalizzazione attorno al sistema","stroke":"#343434"},{"label":"urbanizzato suggerisce come la prossimità delle aree verdi del territorio si caratterizzi potenzialmente come una","fill":"#d1d1d1","stroke":"#d1d1d1"},{"label":"PROMISCUITÀ fra natura e città. In merito, viene restituita una classificazione del sistema del verde articolata.","fill":"#b6b6b6","stroke":"#b6b6b6"},{"label":"In particolare, vengono evidenziate le aree agricole periurbane quali aree di potenziale di biodiversità utile al","fill":"#b6b5b5","stroke":"#b6b5b5"},{"label":"metabolismo urbano. Queste aree, spesso frammentate tra frange urbanizzate o “chiuse” dalle infrastrutture","fill":"#ececec","stroke":"#ececec"},{"label":"viabilistiche si configurano come aree meno interessanti dal punto di vista della produzione agricola specializzata che","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"necessita di grandi superfici, ma si configurano come aree strategiche di grande importanza per uno sviluppo di aree","fill":"#e9e8e8","stroke":"#e9e8e8"},{"label":"verdi per la Città.","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"L’immagine Parma città della Biodiversità offre una ricognizione di alcune progettuale in essere su cui aree del","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"territorio parmigiano ricadono come le aree destinate alla forestazione secondo il “Kyoto Forest Agreement” e aree","fill":"#e9e8e8","stroke":"#e9e8e8"},{"label":"di mitigazione arborea dalle quali è possibile riconoscere l’ “anello” di forestazione attorno alla circonvallazione e il","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"“Km verde” lungo l’asse autostradale. Essi si pongono come tasselli fondamentali per la costruzione della strategia","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"ecologico-ambientale.","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"Il torrente Parma, quale elemento di Biodiversità superiore e inserito all’interno della città implementa la connessione","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"con le aree verdi attraverso la presenza delle alberature presenti nello spazio urbano.","fill":"#e6e6e6","stroke":"#e6e6e6"},{"label":"Viene data ricognizione inoltre delle cave e delle aree estrattive. Esse rappresentano aree di grande importanza per","fill":"#d2d2d2","stroke":"#d2d2d2"},{"label":"la Biodiversità in quanto spesso costituenti aree perturbative per la qualità ecologica se attive e spesso luoghi di","fill":"#24326d"},{"label":"nuove nicchie ecologiche una volta abbandonate e ri-colonizzate dalle specie naturali. Non a caso spesso cave o","fill":"#24326d"},{"label":"Densità arborea (numero di alberature)","fill":"#e5e6e6","stroke":"#e5e6e6"},{"label":"Territorio urbanizzato","fill":"#d1d3d4"},{"label":"Michele Guerra","fill":"#e9e8e9","stroke":"#e9e8e9"},{"label":"Assessora alla Rigenerazione Urbana:","fill":"#e6e6e6","stroke":"#e6e6e6"},{"label":"Chiara Vernizzi","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"Direttore Generale e Segretario Generale:","fill":"#e2e2e2","stroke":"#e2e2e2"},{"label":"Pasquale Criscuolo","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"arch. Emanuela Montanini, arch. Lucia Sartori, arch. Federica Zatti, arch. Francesca Carluccio,","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"dott.ssa Maria Beatrice Corvi, arch. Antonella Fornari, geom. Alessandra Gatti, arch. Samanta Maccari,","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Paolo Castelnovi, arch. Fabio Ceci, arch. Federica","fill":"#e4e5e4","stroke":"#e4e5e4"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -152,6 +191,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -170,12 +261,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -187,6 +286,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

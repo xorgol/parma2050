@@ -76,74 +76,291 @@
       <div id="map" role="img" aria-label="Mappa interattiva Edifici dismessi"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>QC.VS.2.2.1 Edifici dismessi</li>
-<li>Legenda</li>
-<li>aree ed edifici dismessi</li>
-<li>aree dismesse edifici dismessi</li>
-<li>k edificio dismesso ipogeo</li>
-<li>edifici territorio urbanizzato Comune di Parma (confine comunale)</li>
-<li>nn ! ( Edifici facenti parte del Patrimonio del Comune di Parma</li>
-<li>N. SCHEDA TIPO SCHEDA DENOMINAZIONE BENE UBICAZIONE</li>
-<li>PATRIMONIO 1 A | B Ex Scuola materna di Ravadese Strada Traversante Ravadese</li>
-<li>PATRIMONIO 2 A | B Ex Scuola materna di Cervara Strada Commenda - Cervara</li>
-<li>PATRIMONIO 3 A | B Ex Scuola elementare Campanini Strada Baganzola 141</li>
-<li>PATRIMONIO 4 A | B Ex Concerie Ferrari Vicolo Grossardi snc</li>
-<li>PATRIMONIO 5 A | B Serre Petitot (ex Aranciera) Parco Ducale</li>
-<li>PATRIMONIO 6 A | B Oratorio di San Quirino Vicolo San Quirino 1</li>
-<li>PATRIMONIO 7 A | B Ex Scuola materna di Martorano Via Menoni 2</li>
-<li>PATRIMONIO 8 A | B Ex Scuola elementare Angelo Mazza Piazzale San Sepolcro 3</li>
-<li>PATRIMONIO 9 A | B Ex Scuola materna del Cornocchio Strada Baganzola 7</li>
-<li>PATRIMONIO 10 A | B Ex Scuola elementare di Gaione Strada Fontanini 104</li>
-<li>PATRIMONIO 11 A_CE | A | B Area Ex Corradi Strada Farnesiana snc</li>
-<li>PATRIMONIO 12 A | B Ex chiosco Piazzale Barbieri 13</li>
-<li>PATRIMONIO 13 A | B Ex Centro civico PEEP Via Volturno Via Vittorio de Sica 4</li>
-<li>PATRIMONIO 14 A | B Ex Scuola elementare di Pannocchia Via Val Parma 183</li>
-<li>PATRIMONIO 15 A | B Ex Stalle Maria Luigia Strada Cornocchio 2-4</li>
-<li>PATRIMONIO 16 A | B Ex Ostello Cittadella Via Passo Buole 5A</li>
-<li>PATRIMONIO 17 A | B Sala Ulivi (Ex Cobianchi) Piazza Garibaldi 15</li>
-<li>PATRIMONIO 18 A | B Ex Serre Petitot (Biblioteca Alice) Parco Ducale 51A</li>
-<li>PATRIMONIO 19 A | B Palazzetto Eucherio San Vitale Parco Ducale 87A</li>
-<li>PATRIMONIO 20 A | B Ex Teatro del Vicolo Parco Ducale 33A</li>
-<li>PATRIMONIO 21 A | B Ex Cral Bormioli Strada Naviglio Alto 39-41</li>
-<li>PATRIMONIO 22 A_CE| A | B Ex Mercato del bestiame Strada dei Mercati 15</li>
-<li>PATRIMONIO 23 A_CE | A | B Ex Municipio di San Lazzaro Strada Antonio Zarotto 16-16A</li>
-<li>PATRIMONIO 24 A | B Ex Scalo merci di Viale Fratti Viale Fratti snc</li>
-<li>PATRIMONIO 25 A_CE | A | B Ex Scalo merci di Via Reggio Strada dei Mercati 1</li>
-<li>Edifici di proprietà privata e altre proprietà ! (</li>
-<li>67B Strada Manara snc</li>
-<li>1 Strada del Paullo 58</li>
-<li>67C Strada Manara snc</li>
-<li>2 Via Pierino Santini 2</li>
-<li>67D Strada Manara snc</li>
-<li>3 Via Pomponio Torelli 17</li>
-<li>68 Via Volturno snc</li>
-<li>4 Via Paolo Racagni 13</li>
-<li>69A Strada Parasacchi 10</li>
-<li>5 Via Termina 5</li>
-<li>69B Strada Parasacchi 12</li>
-<li>6 Via Trento 4</li>
-<li>70 Via Paradigna 25</li>
-<li>7 Via Trieste 12</li>
-<li>71A Via Paradigna 127</li>
-<li>8 Via Ugolotti snc</li>
-<li>71B Via Paradigna 127</li>
-<li>9A Via Venezia 74</li>
-<li>72A Via Savelli 154</li>
-<li>9B Via Venezia 3</li>
-<li>72B Via Savelli 154</li>
-<li>9C Via Venezia 74</li>
-<li>72C Via Savelli 154</li>
-<li>10 Via Venezia 129-131</li>
-<li>73 Via Sidoli 46</li>
-<li>11 Via Silvio Pellico 19</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#2c3032;border-color:#2c3032;"></span>edifici dismessi</li>
+<li><span class="color-box" style="background:#e49726;border-color:#e49726;"></span>aree dismesse</li>
+<li><span class="color-box" style="background:#e49726;border-color:#2c3032;"></span>edificio dismesso ipogeo</li>
+<li><span class="color-box" style="background:#d1d3d4;border-color:#d1d3d4;"></span>edifici</li>
+<li><span class="color-box" style="background:#e2e3e5;border-color:#e2e3e5;"></span>territorio urbanizzato</li>
+<li><span class="color-box" style="background:#eecccc;border-color:#eecccc;"></span>Edifici facenti parte del Patrimonio del Comune di Parma</li>
+<li><span class="color-box" style="background:#8c8a8b;border-color:#8c8a8b;"></span>TIPO SCHEDA</li>
+<li><span class="color-box" style="background:#757273;border-color:#757273;"></span>DENOMINAZIONE BENE</li>
+<li><span class="color-box" style="background:#a6a4a5;border-color:#a6a4a5;"></span>A | B</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scuola materna di Ravadese</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Strada Traversante Ravadese</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scuola materna di Cervara</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>Strada Commenda - Cervara</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scuola elementare Campanini</li>
+<li><span class="color-box" style="background:#adacac;border-color:#adacac;"></span>Strada Baganzola 141</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Concerie Ferrari</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Serre Petitot (ex Aranciera)</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Oratorio di San Quirino</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scuola materna di Martorano</li>
+<li><span class="color-box" style="background:#adacac;border-color:#adacac;"></span>Via Menoni 2</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scuola elementare Angelo Mazza</li>
+<li><span class="color-box" style="background:#adacac;border-color:#adacac;"></span>Piazzale San Sepolcro 3</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Scuola materna del Cornocchio</li>
+<li><span class="color-box" style="background:#aeacad;border-color:#aeacad;"></span>Strada Baganzola 7</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Scuola elementare di Gaione</li>
+<li><span class="color-box" style="background:#aeacad;border-color:#aeacad;"></span>Strada Fontanini 104</li>
+<li><span class="color-box" style="background:#a6a4a5;border-color:#a6a4a5;"></span>A_CE | A | B</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Area Ex Corradi</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex chiosco</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Centro civico PEEP Via Volturno</li>
+<li><span class="color-box" style="background:#aaa8a8;border-color:#aaa8a8;"></span>Via Vittorio de Sica 4</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scuola elementare di Pannocchia</li>
+<li><span class="color-box" style="background:#adacac;border-color:#adacac;"></span>Via Val Parma 183</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Stalle Maria Luigia</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Ostello Cittadella</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Sala Ulivi (Ex Cobianchi)</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Serre Petitot (Biblioteca Alice)</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>Parco Ducale 51A</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Palazzetto Eucherio San Vitale</li>
+<li><span class="color-box" style="background:#cecdcd;border-color:#cecdcd;"></span>Parco Ducale 87A</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Teatro del Vicolo</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Cral Bormioli</li>
+<li><span class="color-box" style="background:#a6a4a5;border-color:#a6a4a5;"></span>A_CE| A | B</li>
+<li><span class="color-box" style="background:#b8b7b7;border-color:#b8b7b7;"></span>Ex Mercato del bestiame</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Ex Municipio di San Lazzaro</li>
+<li><span class="color-box" style="background:#a5a4a4;border-color:#a5a4a4;"></span>Ex Scalo merci di Viale Fratti</li>
+<li><span class="color-box" style="background:#aeacad;border-color:#aeacad;"></span>Viale Fratti snc</li>
+<li><span class="color-box" style="background:#e4e4e4;border-color:#e4e4e4;"></span>Ex Scalo merci di Via Reggio</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Strada dei Mercati 1</li>
+<li><span class="color-box" style="background:#b3c9d4;border-color:#b3c9d4;"></span>Edifici di proprietà privata e altre proprietà</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>67B</li>
+<li><span class="color-box" style="background:#b6b5b5;border-color:#b6b5b5;"></span>Strada Manara</li>
+<li><span class="color-box" style="background:#e4e4e4;border-color:#e4e4e4;"></span>67C</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Strada Manara</li>
+<li><span class="color-box" style="background:#d6d5d5;border-color:#d6d5d5;"></span>Via Pierino Santini</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>67D</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Strada Manara</li>
+<li><span class="color-box" style="background:#cccbcb;border-color:#cccbcb;"></span>Via Pomponio Torelli</li>
+<li><span class="color-box" style="background:#dddddd;border-color:#dddddd;"></span>Via Volturno</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>69A</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>Strada Parasacchi</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Via Termina</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>Strada Parasacchi</li>
+<li><span class="color-box" style="background:#d2d1d2;border-color:#d2d1d2;"></span>Via Trento</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Via Paradigna</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>Via Trieste</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>71A</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Via Paradigna</li>
+<li><span class="color-box" style="background:#cac9ca;border-color:#cac9ca;"></span>Via Ugolotti</li>
+<li><span class="color-box" style="background:#ebebeb;border-color:#ebebeb;"></span>71B</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>Via Paradigna</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Via Venezia</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>72A</li>
+<li><span class="color-box" style="background:#b4b3b3;border-color:#b4b3b3;"></span>Via Savelli</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Via Venezia</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>72B</li>
+<li><span class="color-box" style="background:#c1c0c1;border-color:#c1c0c1;"></span>Via Savelli</li>
+<li><span class="color-box" style="background:#b4b3b3;border-color:#b4b3b3;"></span>Via Venezia</li>
+<li><span class="color-box" style="background:#b9b8b8;border-color:#b9b8b8;"></span>72C</li>
+<li><span class="color-box" style="background:#ebebeb;border-color:#ebebeb;"></span>Via Savelli</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Via Sidoli</li>
+<li><span class="color-box" style="background:#cdcccc;border-color:#cdcccc;"></span>Via Silvio Pellico</li>
+<li><span class="color-box" style="background:#c8c7c7;border-color:#c8c7c7;"></span>74A</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Via Sironi</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>Borgo Merulo</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>74B</li>
+<li><span class="color-box" style="background:#b7b5b6;border-color:#b7b5b6;"></span>Via Sironi</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Borgo Valla</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Via Teano</li>
+<li><span class="color-box" style="background:#cdcccc;border-color:#cdcccc;"></span>Borgo San Silvestro</li>
+<li><span class="color-box" style="background:#edeced;border-color:#edeced;"></span>76A</li>
+<li><span class="color-box" style="background:#bab9b9;border-color:#bab9b9;"></span>Via Tiberti</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Piazzale Barbieri</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>76B</li>
+<li><span class="color-box" style="background:#b7b5b6;border-color:#b7b5b6;"></span>Via Tiberti</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Piazzale Fiume</li>
+<li><span class="color-box" style="background:#c1c0c0;border-color:#c1c0c0;"></span>Via Tiberti</li>
+<li><span class="color-box" style="background:#dad9d9;border-color:#dad9d9;"></span>Via Cremonese</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Viale della Villetta</li>
+<li><span class="color-box" style="background:#cdcccc;border-color:#cdcccc;"></span>Strada Paonazza</li>
+<li><span class="color-box" style="background:#c6c5c5;border-color:#c6c5c5;"></span>78A</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Viale Europa</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Strada Paonazza</li>
+<li><span class="color-box" style="background:#b7b5b6;border-color:#b7b5b6;"></span>78B</li>
+<li><span class="color-box" style="background:#ebebeb;border-color:#ebebeb;"></span>Viale Europa</li>
+<li><span class="color-box" style="background:#cac9ca;border-color:#cac9ca;"></span>Strada Paonazza</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Viale Milazzo</li>
+<li><span class="color-box" style="background:#bebdbd;border-color:#bebdbd;"></span>Strada Paonazza</li>
+<li><span class="color-box" style="background:#b7b5b6;border-color:#b7b5b6;"></span>Borgo Fiore</li>
+<li><span class="color-box" style="background:#d1d0d1;border-color:#d1d0d1;"></span>Strada Santa Margherita</li>
+<li><span class="color-box" style="background:#e0dfe0;border-color:#e0dfe0;"></span>Borgo Fiore</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>Strada Zarotto</li>
+<li><span class="color-box" style="background:#dddddd;border-color:#dddddd;"></span>Borgo Poi</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Tangenziale Unione Europea</li>
+<li><span class="color-box" style="background:#e6e5e6;border-color:#e6e5e6;"></span>Borgo San Giuseppe</li>
+<li><span class="color-box" style="background:#bfbebe;border-color:#bfbebe;"></span>Tangenziale Unione Europea distributore</li>
+<li><span class="color-box" style="background:#c8c7c7;border-color:#c8c7c7;"></span>84A</li>
+<li><span class="color-box" style="background:#dad9d9;border-color:#dad9d9;"></span>Strada Pontasso</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Via Carra</li>
+<li><span class="color-box" style="background:#e0dfe0;border-color:#e0dfe0;"></span>Strada Pontasso</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Via del Garda</li>
+<li><span class="color-box" style="background:#bfbebe;border-color:#bfbebe;"></span>84C</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Strada Pontasso</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Via Emilio Lepido</li>
+<li><span class="color-box" style="background:#b7b6b6;border-color:#b7b6b6;"></span>Via Antelami</li>
+<li><span class="color-box" style="background:#c2c1c2;border-color:#c2c1c2;"></span>Via Emilio Lepido</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>86A</li>
+<li><span class="color-box" style="background:#b6b5b5;border-color:#b6b5b5;"></span>Via Bologna</li>
+<li><span class="color-box" style="background:#cdcccc;border-color:#cdcccc;"></span>Via Fra&#x27; Salimbene</li>
+<li><span class="color-box" style="background:#edeced;border-color:#edeced;"></span>86B</li>
+<li><span class="color-box" style="background:#c4c3c4;border-color:#c4c3c4;"></span>Via Bologna</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Strada Gaione</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>87A</li>
+<li><span class="color-box" style="background:#eeeded;border-color:#eeeded;"></span>Via Bonvicini</li>
+<li><span class="color-box" style="background:#c6c5c5;border-color:#c6c5c5;"></span>Strada Gaione</li>
+<li><span class="color-box" style="background:#c6c5c5;border-color:#c6c5c5;"></span>87B</li>
+<li><span class="color-box" style="background:#dad9d9;border-color:#dad9d9;"></span>Via Bonvicini</li>
+<li><span class="color-box" style="background:#d0d0d0;border-color:#d0d0d0;"></span>Strada Gaione</li>
+<li><span class="color-box" style="background:#e0dfe0;border-color:#e0dfe0;"></span>Via Bonvicini</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Strada Gaione</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>88A</li>
+<li><span class="color-box" style="background:#d2d1d1;border-color:#d2d1d1;"></span>Strada Gaione</li>
+<li><span class="color-box" style="background:#efeeee;border-color:#efeeee;"></span>88B</li>
+<li><span class="color-box" style="background:#b0aeaf;border-color:#b0aeaf;"></span>Via Bonvicini</li>
+<li><span class="color-box" style="background:#d1d0d1;border-color:#d1d0d1;"></span>Strada Buffolara</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>88C</li>
+<li><span class="color-box" style="background:#d6d6d6;border-color:#d6d6d6;"></span>Via Bonvicini</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Strada Guglielmo Marconi</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>89A</li>
+<li><span class="color-box" style="background:#9a9999;border-color:#9a9999;"></span>Via Campana</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Via Emilia Ovest</li>
+<li><span class="color-box" style="background:#efeeee;border-color:#efeeee;"></span>Via Campana</li>
+<li><span class="color-box" style="background:#d1d0d1;border-color:#d1d0d1;"></span>Via Francesco D&#x27;Accursio</li>
+<li><span class="color-box" style="background:#c8c7c7;border-color:#c8c7c7;"></span>89C</li>
+<li><span class="color-box" style="background:#d6d6d6;border-color:#d6d6d6;"></span>Via Campana</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Via Martiri Liberazione</li>
+<li><span class="color-box" style="background:#b9b8b8;border-color:#b9b8b8;"></span>89D</li>
+<li><span class="color-box" style="background:#b7b5b6;border-color:#b7b5b6;"></span>Via Campana</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Via Martiri Liberazione</li>
+<li><span class="color-box" style="background:#c0bfbf;border-color:#c0bfbf;"></span>89E</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Via Martiri Liberazione</li>
+<li><span class="color-box" style="background:#eae9e9;border-color:#eae9e9;"></span>89F</li>
+<li><span class="color-box" style="background:#dbdada;border-color:#dbdada;"></span>Via Campana</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>Strada Montanara</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>89G</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>Via Campana</li>
+<li><span class="color-box" style="background:#d9d8d9;border-color:#d9d8d9;"></span>Strada Montanara</li>
+<li><span class="color-box" style="background:#b9b8b8;border-color:#b9b8b8;"></span>90A</li>
+<li><span class="color-box" style="background:#d9d8d9;border-color:#d9d8d9;"></span>Strada Cava in Vigatto</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Strada Montanara</li>
+<li><span class="color-box" style="background:#edeced;border-color:#edeced;"></span>90B</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>Strada Cava in Vigatto</li>
+<li><span class="color-box" style="background:#b4b3b3;border-color:#b4b3b3;"></span>Via Niccolo Macchiavelli</li>
+<li><span class="color-box" style="background:#eeeded;border-color:#eeeded;"></span>90C</li>
+<li><span class="color-box" style="background:#c1c0c0;border-color:#c1c0c0;"></span>Strada Cava in Vigatto</li>
+<li><span class="color-box" style="background:#d9d8d9;border-color:#d9d8d9;"></span>Via Cufra</li>
+<li><span class="color-box" style="background:#eeeded;border-color:#eeeded;"></span>90D</li>
+<li><span class="color-box" style="background:#bdbcbd;border-color:#bdbcbd;"></span>Via Spaak</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Via Federico Fellini</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Via Anselmi</li>
+<li><span class="color-box" style="background:#cdcccc;border-color:#cdcccc;"></span>Via Milano</li>
+<li><span class="color-box" style="background:#eae9e9;border-color:#eae9e9;"></span>92A</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#d1d0d1;border-color:#d1d0d1;"></span>Viale Baganza</li>
+<li><span class="color-box" style="background:#d6d5d5;border-color:#d6d5d5;"></span>92B</li>
+<li><span class="color-box" style="background:#c1c0c1;border-color:#c1c0c1;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Vicolo Santa Caterina</li>
+<li><span class="color-box" style="background:#e8e7e7;border-color:#e8e7e7;"></span>92C</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#8d8b8b;border-color:#8d8b8b;"></span>92D</li>
+<li><span class="color-box" style="background:#cac9ca;border-color:#cac9ca;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Via Montebello</li>
+<li><span class="color-box" style="background:#bcbabb;border-color:#bcbabb;"></span>Strada Moletolo</li>
+<li><span class="color-box" style="background:#e1e0e0;border-color:#e1e0e0;"></span>Via Lombardia</li>
+<li><span class="color-box" style="background:#eeedee;border-color:#eeedee;"></span>Via Monte Zovallo</li>
+<li><span class="color-box" style="background:#b6b4b5;border-color:#b6b4b5;"></span>Via Mantova</li>
+<li><span class="color-box" style="background:#c9c8c9;border-color:#c9c8c9;"></span>Via Forlanini</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Via Monfalcone</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>Borgo San Domenico</li>
+<li><span class="color-box" style="background:#d2d1d2;border-color:#d2d1d2;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#c6c5c5;border-color:#c6c5c5;"></span>97A</li>
+<li><span class="color-box" style="background:#d6d6d6;border-color:#d6d6d6;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#aaa9a9;border-color:#aaa9a9;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#e0dfe0;border-color:#e0dfe0;"></span>97B</li>
+<li><span class="color-box" style="background:#afadae;border-color:#afadae;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#b6b4b5;border-color:#b6b4b5;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#d6d6d6;border-color:#d6d6d6;"></span>97C</li>
+<li><span class="color-box" style="background:#dcdbdb;border-color:#dcdbdb;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#e1e0e0;border-color:#e1e0e0;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>97D</li>
+<li><span class="color-box" style="background:#bcbabb;border-color:#bcbabb;"></span>Strada Argini Parma</li>
+<li><span class="color-box" style="background:#e6e6e6;border-color:#e6e6e6;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#eeedee;border-color:#eeedee;"></span>Via Giulio Fornari</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#b6b4b5;border-color:#b6b4b5;"></span>99A</li>
+<li><span class="color-box" style="background:#eeedee;border-color:#eeedee;"></span>Strada Barghetto</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Strada Langhirano</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>99B</li>
+<li><span class="color-box" style="background:#e8e7e7;border-color:#e8e7e7;"></span>Strada Barghetto</li>
+<li><span class="color-box" style="background:#d0d0d0;border-color:#d0d0d0;"></span>Via Emilio Lepido</li>
+<li><span class="color-box" style="background:#d1d0d1;border-color:#d1d0d1;"></span>99C</li>
+<li><span class="color-box" style="background:#bcbabb;border-color:#bcbabb;"></span>Strada Barghetto</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Via Ermete Zacconi</li>
+<li><span class="color-box" style="background:#c6c5c5;border-color:#c6c5c5;"></span>Via Emilia Ovest</li>
+<li><span class="color-box" style="background:#bdbbbc;border-color:#bdbbbc;"></span>Via Don Giovanni Bosco</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Strada Naviglio Alto</li>
+<li><span class="color-box" style="background:#bfbebe;border-color:#bfbebe;"></span>Piazzale San Uldarico</li>
+<li><span class="color-box" style="background:#b9b8b8;border-color:#b9b8b8;"></span>102A</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Borgo Padre Onorio</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Strada Antognano</li>
+<li><span class="color-box" style="background:#eae9e9;border-color:#eae9e9;"></span>102 B</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Strada Antognano</li>
+<li><span class="color-box" style="background:#d3d2d2;border-color:#d3d2d2;"></span>102 C</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Borgo Padre Onorio</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Strada Antognano</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>102 D</li>
+<li><span class="color-box" style="background:#bfbebe;border-color:#bfbebe;"></span>Borgo Padre Onorio</li>
+<li><span class="color-box" style="background:#dad9d9;border-color:#dad9d9;"></span>Strada Baganzola</li>
+<li><span class="color-box" style="background:#e4e4e4;border-color:#e4e4e4;"></span>102 E</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Strada Baganzola</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>103_A</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Viale Villetta</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>Strada Baganzola</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>103_B</li>
+<li><span class="color-box" style="background:#d1d1d1;border-color:#d1d1d1;"></span>Viale Villetta</li>
+<li><span class="color-box" style="background:#dad9d9;border-color:#dad9d9;"></span>Strada Budellungo</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>103_C</li>
+<li><span class="color-box" style="background:#d0d0d0;border-color:#d0d0d0;"></span>Viale Villetta</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Strada Budellungo</li>
+<li><span class="color-box" style="background:#9a9999;border-color:#9a9999;"></span>103_D</li>
+<li><span class="color-box" style="background:#e2e1e1;border-color:#e2e1e1;"></span>Viale Villetta</li>
+<li><span class="color-box" style="background:#b6b4b5;border-color:#b6b4b5;"></span>Strada dei Mercati</li>
+<li><span class="color-box" style="background:#ececec;border-color:#ececec;"></span>103_E</li>
+<li><span class="color-box" style="background:#cac9c9;border-color:#cac9c9;"></span>Strada dei Mercati</li>
+<li><span class="color-box" style="background:#c1c0c0;border-color:#c1c0c0;"></span>Via Emilia Ovest</li>
+<li><span class="color-box" style="background:#b2b1b1;border-color:#b2b1b1;"></span>105A</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Vicolo Santa Caterina</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Strada dei Mercati</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Vicolo Santa Caterina</li>
+<li><span class="color-box" style="background:#d2d1d2;border-color:#d2d1d2;"></span>Strada dei Mercati</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>Strada dei Mercati</li>
+<li><span class="color-box" style="background:#c9c8c8;border-color:#c9c8c8;"></span>Strada Luigi Carlo Farini</li>
+<li><span class="color-box" style="background:#bebdbd;border-color:#bebdbd;"></span>Strada dei Mercati</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Strada del Lazzaretto</li>
+<li><span class="color-box" style="background:#d2d1d1;border-color:#d2d1d1;"></span>Strada del Lazzaretto</li>
+<li><span class="color-box" style="background:#e9e8e8;border-color:#e9e8e8;"></span>Borgo Felino-Borgo Riccio da Parma</li>
+<li><span class="color-box" style="background:#9e9d9d;border-color:#9e9d9d;"></span>Vicolo San Marcellino</li>
+<li><span class="color-box" style="background:#c3c2c2;border-color:#c3c2c2;"></span>109A</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>Via Trento</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>Strada del Taglio</li>
+<li><span class="color-box" style="background:#c9c8c9;border-color:#c9c8c9;"></span>109B</li>
+<li><span class="color-box" style="background:#c2c1c1;border-color:#c2c1c1;"></span>Via Trento</li>
+<li><span class="color-box" style="background:#c5c4c4;border-color:#c5c4c4;"></span>Strada del Taglio</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Viale Conforti</li>
+<li><span class="color-box" style="background:#d2d1d2;border-color:#d2d1d2;"></span>Strada Manara</li>
+<li><span class="color-box" style="background:#dedede;border-color:#dedede;"></span>Strada Traversetolo</li></ul>
       </aside>
     </div>
   </main>
@@ -151,6 +368,8 @@
     var width = 2979.21;
     var height = 3370.39;
     var hasVectors = true;
+    var legendItems = [{"label":"edifici dismessi","fill":"#2c3032"},{"label":"aree dismesse","fill":"#e49726"},{"label":"edificio dismesso ipogeo","fill":"#e49726","stroke":"#2c3032"},{"label":"edifici","fill":"#d1d3d4"},{"label":"territorio urbanizzato","fill":"#e2e3e5"},{"label":"Edifici facenti parte del Patrimonio del Comune di Parma","fill":"#eecccc","stroke":"#eecccc"},{"label":"TIPO SCHEDA","fill":"#8c8a8b","stroke":"#8c8a8b"},{"label":"DENOMINAZIONE BENE","fill":"#757273","stroke":"#757273"},{"label":"A | B","fill":"#a6a4a5","stroke":"#a6a4a5"},{"label":"Ex Scuola materna di Ravadese","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Strada Traversante Ravadese","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Ex Scuola materna di Cervara","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Strada Commenda - Cervara","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"Ex Scuola elementare Campanini","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Strada Baganzola 141","fill":"#adacac","stroke":"#adacac"},{"label":"Ex Concerie Ferrari","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Serre Petitot (ex Aranciera)","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Oratorio di San Quirino","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Ex Scuola materna di Martorano","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Via Menoni 2","fill":"#adacac","stroke":"#adacac"},{"label":"Ex Scuola elementare Angelo Mazza","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Piazzale San Sepolcro 3","fill":"#adacac","stroke":"#adacac"},{"label":"Ex Scuola materna del Cornocchio","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Strada Baganzola 7","fill":"#aeacad","stroke":"#aeacad"},{"label":"Ex Scuola elementare di Gaione","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Strada Fontanini 104","fill":"#aeacad","stroke":"#aeacad"},{"label":"A_CE | A | B","fill":"#a6a4a5","stroke":"#a6a4a5"},{"label":"Area Ex Corradi","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Ex chiosco","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Ex Centro civico PEEP Via Volturno","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Via Vittorio de Sica 4","fill":"#aaa8a8","stroke":"#aaa8a8"},{"label":"Ex Scuola elementare di Pannocchia","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Via Val Parma 183","fill":"#adacac","stroke":"#adacac"},{"label":"Ex Stalle Maria Luigia","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Ex Ostello Cittadella","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Sala Ulivi (Ex Cobianchi)","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Ex Serre Petitot (Biblioteca Alice)","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Parco Ducale 51A","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Palazzetto Eucherio San Vitale","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Parco Ducale 87A","fill":"#cecdcd","stroke":"#cecdcd"},{"label":"Ex Teatro del Vicolo","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Ex Cral Bormioli","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"A_CE| A | B","fill":"#a6a4a5","stroke":"#a6a4a5"},{"label":"Ex Mercato del bestiame","fill":"#b8b7b7","stroke":"#b8b7b7"},{"label":"Ex Municipio di San Lazzaro","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Ex Scalo merci di Viale Fratti","fill":"#a5a4a4","stroke":"#a5a4a4"},{"label":"Viale Fratti snc","fill":"#aeacad","stroke":"#aeacad"},{"label":"Ex Scalo merci di Via Reggio","fill":"#e4e4e4","stroke":"#e4e4e4"},{"label":"Strada dei Mercati 1","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Edifici di proprietà privata e altre proprietà","fill":"#b3c9d4","stroke":"#b3c9d4"},{"label":"67B","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Strada Manara","fill":"#b6b5b5","stroke":"#b6b5b5"},{"label":"67C","fill":"#e4e4e4","stroke":"#e4e4e4"},{"label":"Strada Manara","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Via Pierino Santini","fill":"#d6d5d5","stroke":"#d6d5d5"},{"label":"67D","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Manara","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Via Pomponio Torelli","fill":"#cccbcb","stroke":"#cccbcb"},{"label":"Via Volturno","fill":"#dddddd","stroke":"#dddddd"},{"label":"69A","fill":"#ededed","stroke":"#ededed"},{"label":"Strada Parasacchi","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"Via Termina","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"Strada Parasacchi","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"Via Trento","fill":"#d2d1d2","stroke":"#d2d1d2"},{"label":"Via Paradigna","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Via Trieste","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"71A","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Via Paradigna","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"Via Ugolotti","fill":"#cac9ca","stroke":"#cac9ca"},{"label":"71B","fill":"#ebebeb","stroke":"#ebebeb"},{"label":"Via Paradigna","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Via Venezia","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"72A","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"Via Savelli","fill":"#b4b3b3","stroke":"#b4b3b3"},{"label":"Via Venezia","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"72B","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Via Savelli","fill":"#c1c0c1","stroke":"#c1c0c1"},{"label":"Via Venezia","fill":"#b4b3b3","stroke":"#b4b3b3"},{"label":"72C","fill":"#b9b8b8","stroke":"#b9b8b8"},{"label":"Via Savelli","fill":"#ebebeb","stroke":"#ebebeb"},{"label":"Via Sidoli","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Via Silvio Pellico","fill":"#cdcccc","stroke":"#cdcccc"},{"label":"74A","fill":"#c8c7c7","stroke":"#c8c7c7"},{"label":"Via Sironi","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Borgo Merulo","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"74B","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"Via Sironi","fill":"#b7b5b6","stroke":"#b7b5b6"},{"label":"Borgo Valla","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Via Teano","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Borgo San Silvestro","fill":"#cdcccc","stroke":"#cdcccc"},{"label":"76A","fill":"#edeced","stroke":"#edeced"},{"label":"Via Tiberti","fill":"#bab9b9","stroke":"#bab9b9"},{"label":"Piazzale Barbieri","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"76B","fill":"#ededed","stroke":"#ededed"},{"label":"Via Tiberti","fill":"#b7b5b6","stroke":"#b7b5b6"},{"label":"Piazzale Fiume","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"Via Tiberti","fill":"#c1c0c0","stroke":"#c1c0c0"},{"label":"Via Cremonese","fill":"#dad9d9","stroke":"#dad9d9"},{"label":"Viale della Villetta","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Strada Paonazza","fill":"#cdcccc","stroke":"#cdcccc"},{"label":"78A","fill":"#c6c5c5","stroke":"#c6c5c5"},{"label":"Viale Europa","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Strada Paonazza","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"78B","fill":"#b7b5b6","stroke":"#b7b5b6"},{"label":"Viale Europa","fill":"#ebebeb","stroke":"#ebebeb"},{"label":"Strada Paonazza","fill":"#cac9ca","stroke":"#cac9ca"},{"label":"Viale Milazzo","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Paonazza","fill":"#bebdbd","stroke":"#bebdbd"},{"label":"Borgo Fiore","fill":"#b7b5b6","stroke":"#b7b5b6"},{"label":"Strada Santa Margherita","fill":"#d1d0d1","stroke":"#d1d0d1"},{"label":"Borgo Fiore","fill":"#e0dfe0","stroke":"#e0dfe0"},{"label":"Strada Zarotto","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"Borgo Poi","fill":"#dddddd","stroke":"#dddddd"},{"label":"Tangenziale Unione Europea","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Borgo San Giuseppe","fill":"#e6e5e6","stroke":"#e6e5e6"},{"label":"Tangenziale Unione Europea distributore","fill":"#bfbebe","stroke":"#bfbebe"},{"label":"84A","fill":"#c8c7c7","stroke":"#c8c7c7"},{"label":"Strada Pontasso","fill":"#dad9d9","stroke":"#dad9d9"},{"label":"Via Carra","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"Strada Pontasso","fill":"#e0dfe0","stroke":"#e0dfe0"},{"label":"Via del Garda","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"84C","fill":"#bfbebe","stroke":"#bfbebe"},{"label":"Strada Pontasso","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"Via Emilio Lepido","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Via Antelami","fill":"#b7b6b6","stroke":"#b7b6b6"},{"label":"Via Emilio Lepido","fill":"#c2c1c2","stroke":"#c2c1c2"},{"label":"86A","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Via Bologna","fill":"#b6b5b5","stroke":"#b6b5b5"},{"label":"Via Fra' Salimbene","fill":"#cdcccc","stroke":"#cdcccc"},{"label":"86B","fill":"#edeced","stroke":"#edeced"},{"label":"Via Bologna","fill":"#c4c3c4","stroke":"#c4c3c4"},{"label":"Strada Gaione","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"87A","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"Via Bonvicini","fill":"#eeeded","stroke":"#eeeded"},{"label":"Strada Gaione","fill":"#c6c5c5","stroke":"#c6c5c5"},{"label":"87B","fill":"#c6c5c5","stroke":"#c6c5c5"},{"label":"Via Bonvicini","fill":"#dad9d9","stroke":"#dad9d9"},{"label":"Strada Gaione","fill":"#d0d0d0","stroke":"#d0d0d0"},{"label":"Via Bonvicini","fill":"#e0dfe0","stroke":"#e0dfe0"},{"label":"Strada Gaione","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"88A","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Strada Gaione","fill":"#d2d1d1","stroke":"#d2d1d1"},{"label":"88B","fill":"#efeeee","stroke":"#efeeee"},{"label":"Via Bonvicini","fill":"#b0aeaf","stroke":"#b0aeaf"},{"label":"Strada Buffolara","fill":"#d1d0d1","stroke":"#d1d0d1"},{"label":"88C","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Via Bonvicini","fill":"#d6d6d6","stroke":"#d6d6d6"},{"label":"Strada Guglielmo Marconi","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"89A","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"Via Campana","fill":"#9a9999","stroke":"#9a9999"},{"label":"Via Emilia Ovest","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Via Campana","fill":"#efeeee","stroke":"#efeeee"},{"label":"Via Francesco D'Accursio","fill":"#d1d0d1","stroke":"#d1d0d1"},{"label":"89C","fill":"#c8c7c7","stroke":"#c8c7c7"},{"label":"Via Campana","fill":"#d6d6d6","stroke":"#d6d6d6"},{"label":"Via Martiri Liberazione","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"89D","fill":"#b9b8b8","stroke":"#b9b8b8"},{"label":"Via Campana","fill":"#b7b5b6","stroke":"#b7b5b6"},{"label":"Via Martiri Liberazione","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"89E","fill":"#c0bfbf","stroke":"#c0bfbf"},{"label":"Via Martiri Liberazione","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"89F","fill":"#eae9e9","stroke":"#eae9e9"},{"label":"Via Campana","fill":"#dbdada","stroke":"#dbdada"},{"label":"Strada Montanara","fill":"#ededed","stroke":"#ededed"},{"label":"89G","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Via Campana","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"Strada Montanara","fill":"#d9d8d9","stroke":"#d9d8d9"},{"label":"90A","fill":"#b9b8b8","stroke":"#b9b8b8"},{"label":"Strada Cava in Vigatto","fill":"#d9d8d9","stroke":"#d9d8d9"},{"label":"Strada Montanara","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"90B","fill":"#edeced","stroke":"#edeced"},{"label":"Strada Cava in Vigatto","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Via Niccolo Macchiavelli","fill":"#b4b3b3","stroke":"#b4b3b3"},{"label":"90C","fill":"#eeeded","stroke":"#eeeded"},{"label":"Strada Cava in Vigatto","fill":"#c1c0c0","stroke":"#c1c0c0"},{"label":"Via Cufra","fill":"#d9d8d9","stroke":"#d9d8d9"},{"label":"90D","fill":"#eeeded","stroke":"#eeeded"},{"label":"Via Spaak","fill":"#bdbcbd","stroke":"#bdbcbd"},{"label":"Via Federico Fellini","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"Via Anselmi","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Via Milano","fill":"#cdcccc","stroke":"#cdcccc"},{"label":"92A","fill":"#eae9e9","stroke":"#eae9e9"},{"label":"Strada Argini Parma","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"Viale Baganza","fill":"#d1d0d1","stroke":"#d1d0d1"},{"label":"92B","fill":"#d6d5d5","stroke":"#d6d5d5"},{"label":"Strada Argini Parma","fill":"#c1c0c1","stroke":"#c1c0c1"},{"label":"Vicolo Santa Caterina","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"92C","fill":"#e8e7e7","stroke":"#e8e7e7"},{"label":"Strada Argini Parma","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"92D","fill":"#8d8b8b","stroke":"#8d8b8b"},{"label":"Strada Argini Parma","fill":"#cac9ca","stroke":"#cac9ca"},{"label":"Via Montebello","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Moletolo","fill":"#bcbabb","stroke":"#bcbabb"},{"label":"Via Lombardia","fill":"#e1e0e0","stroke":"#e1e0e0"},{"label":"Via Monte Zovallo","fill":"#eeedee","stroke":"#eeedee"},{"label":"Via Mantova","fill":"#b6b4b5","stroke":"#b6b4b5"},{"label":"Via Forlanini","fill":"#c9c8c9","stroke":"#c9c8c9"},{"label":"Via Monfalcone","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"Borgo San Domenico","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"Strada Langhirano","fill":"#d2d1d2","stroke":"#d2d1d2"},{"label":"97A","fill":"#c6c5c5","stroke":"#c6c5c5"},{"label":"Strada Argini Parma","fill":"#d6d6d6","stroke":"#d6d6d6"},{"label":"Strada Langhirano","fill":"#aaa9a9","stroke":"#aaa9a9"},{"label":"97B","fill":"#e0dfe0","stroke":"#e0dfe0"},{"label":"Strada Argini Parma","fill":"#afadae","stroke":"#afadae"},{"label":"Strada Langhirano","fill":"#b6b4b5","stroke":"#b6b4b5"},{"label":"97C","fill":"#d6d6d6","stroke":"#d6d6d6"},{"label":"Strada Argini Parma","fill":"#dcdbdb","stroke":"#dcdbdb"},{"label":"Strada Langhirano","fill":"#e1e0e0","stroke":"#e1e0e0"},{"label":"97D","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Argini Parma","fill":"#bcbabb","stroke":"#bcbabb"},{"label":"Strada Langhirano","fill":"#e6e6e6","stroke":"#e6e6e6"},{"label":"Via Giulio Fornari","fill":"#eeedee","stroke":"#eeedee"},{"label":"Strada Langhirano","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"99A","fill":"#b6b4b5","stroke":"#b6b4b5"},{"label":"Strada Barghetto","fill":"#eeedee","stroke":"#eeedee"},{"label":"Strada Langhirano","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"99B","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"Strada Barghetto","fill":"#e8e7e7","stroke":"#e8e7e7"},{"label":"Via Emilio Lepido","fill":"#d0d0d0","stroke":"#d0d0d0"},{"label":"99C","fill":"#d1d0d1","stroke":"#d1d0d1"},{"label":"Strada Barghetto","fill":"#bcbabb","stroke":"#bcbabb"},{"label":"Via Ermete Zacconi","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Via Emilia Ovest","fill":"#c6c5c5","stroke":"#c6c5c5"},{"label":"Via Don Giovanni Bosco","fill":"#bdbbbc","stroke":"#bdbbbc"},{"label":"Strada Naviglio Alto","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"Piazzale San Uldarico","fill":"#bfbebe","stroke":"#bfbebe"},{"label":"102A","fill":"#b9b8b8","stroke":"#b9b8b8"},{"label":"Borgo Padre Onorio","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"Strada Antognano","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"102 B","fill":"#eae9e9","stroke":"#eae9e9"},{"label":"Strada Antognano","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"102 C","fill":"#d3d2d2","stroke":"#d3d2d2"},{"label":"Borgo Padre Onorio","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Antognano","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"102 D","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"Borgo Padre Onorio","fill":"#bfbebe","stroke":"#bfbebe"},{"label":"Strada Baganzola","fill":"#dad9d9","stroke":"#dad9d9"},{"label":"102 E","fill":"#e4e4e4","stroke":"#e4e4e4"},{"label":"Strada Baganzola","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"103_A","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"Viale Villetta","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Baganzola","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"103_B","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Viale Villetta","fill":"#d1d1d1","stroke":"#d1d1d1"},{"label":"Strada Budellungo","fill":"#dad9d9","stroke":"#dad9d9"},{"label":"103_C","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Viale Villetta","fill":"#d0d0d0","stroke":"#d0d0d0"},{"label":"Strada Budellungo","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"103_D","fill":"#9a9999","stroke":"#9a9999"},{"label":"Viale Villetta","fill":"#e2e1e1","stroke":"#e2e1e1"},{"label":"Strada dei Mercati","fill":"#b6b4b5","stroke":"#b6b4b5"},{"label":"103_E","fill":"#ececec","stroke":"#ececec"},{"label":"Strada dei Mercati","fill":"#cac9c9","stroke":"#cac9c9"},{"label":"Via Emilia Ovest","fill":"#c1c0c0","stroke":"#c1c0c0"},{"label":"105A","fill":"#b2b1b1","stroke":"#b2b1b1"},{"label":"Vicolo Santa Caterina","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"Strada dei Mercati","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"Vicolo Santa Caterina","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada dei Mercati","fill":"#d2d1d2","stroke":"#d2d1d2"},{"label":"Strada dei Mercati","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"Strada Luigi Carlo Farini","fill":"#c9c8c8","stroke":"#c9c8c8"},{"label":"Strada dei Mercati","fill":"#bebdbd","stroke":"#bebdbd"},{"label":"Strada del Lazzaretto","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada del Lazzaretto","fill":"#d2d1d1","stroke":"#d2d1d1"},{"label":"Borgo Felino-Borgo Riccio da Parma","fill":"#e9e8e8","stroke":"#e9e8e8"},{"label":"Vicolo San Marcellino","fill":"#9e9d9d","stroke":"#9e9d9d"},{"label":"109A","fill":"#c3c2c2","stroke":"#c3c2c2"},{"label":"Via Trento","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"Strada del Taglio","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"109B","fill":"#c9c8c9","stroke":"#c9c8c9"},{"label":"Via Trento","fill":"#c2c1c1","stroke":"#c2c1c1"},{"label":"Strada del Taglio","fill":"#c5c4c4","stroke":"#c5c4c4"},{"label":"Viale Conforti","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Strada Manara","fill":"#d2d1d2","stroke":"#d2d1d2"},{"label":"Strada Traversetolo","fill":"#dedede","stroke":"#dedede"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -158,6 +377,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -176,12 +447,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -193,6 +472,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

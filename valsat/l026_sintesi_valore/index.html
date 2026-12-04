@@ -76,59 +76,44 @@
       <div id="map" role="img" aria-label="Mappa interattiva Sintesi interpretativa: valore"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>VST.6.20 Sintesi interpretativa: valore</li>
-<li>situazione di valore</li>
-<li>struttura ecosistemica</li>
-<li>nodi ecologici territoriali</li>
-<li>nodi ecologici locali</li>
-<li>aree di maggior valore naturalistico (livello 8-10)</li>
-<li>k fontanili e siti puntuali di valore</li>
-<li>fasce ripariali dei canali di valore ambientale e paesistico ambito ecotonale del fiume</li>
-<li>!!! !!!! sistema delle piantate</li>
-<li>ecotono urbano- rurale</li>
-<li>struttura insediativa</li>
-<li>armatura urbana</li>
-<li>via Emilia</li>
-<li>assi radiali</li>
-<li>viabilità extraurbana storica (igm1880)</li>
-<li>rete dei percorsi ciclopedonali</li>
-<li>tessuti</li>
-<li>&quot; ) luoghi o siti di riconoscimento identitario</li>
-<li>ambito a spazio pubblico a progetto unitario</li>
-<li>emergenza visiva / land mark l</li>
-<li>insediamento storico (centro storico ed insediamento diffuso)</li>
-<li>parchi storici monumentali</li>
-<li>tessuti a forte caratterizzazione (ville)</li>
-<li>centralità lineari del commercio</li>
-<li>bordi</li>
-<li>bordi liberi lungo strada</li>
-<li>&gt; &gt; &gt; &gt; &gt; &gt;</li>
-<li>fronte di particolare valore segnico</li>
-<li>!! ! !</li>
-<li>!!!!! !!!</li>
-<li>!! !</li>
-<li>!! !! !! ! !!</li>
-<li>PR050</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco: Michele Guerra</li>
-<li>Assessore alla Rigenerazione Urbana: Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo: arch. Andreas Faoro</li>
-<li>SIT: arch. Federico Ghirardelli</li>
-<li>VST - VALSAT</li>
-<li>Scala 1 : 25.000</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../..... DELIBERA C.C. N. ..... DEL ...../...../.....</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>nodi ecologici territoriali</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>nodi ecologici locali</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>aree di maggior valore naturalistico (livello 8-10) fontanili e siti puntuali di valore</li>
+<li><span class="color-box" style="background:#ffe0e8;border-color:#ffe0e8;"></span>fasce ripariali dei canali di valore ambientale e paesistico</li>
+<li><span class="color-box" style="background:#ffe0e8;border-color:#ffe0e8;"></span>ambito ecotonale del fiume sistema delle piantate</li>
+<li><span class="color-box" style="background:#ebc2d6;border-color:#ebc2d6;"></span>ecotono urbano- rurale</li>
+<li><span class="color-box" style="background:#999999;border-color:#999999;"></span>armatura urbana</li>
+<li><span class="color-box" style="background:#a80000;border-color:#a80000;"></span>via Emilia</li>
+<li><span class="color-box" style="background:#e60000;border-color:#e60000;"></span>assi radiali</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>viabilità extraurbana storica (igm1880)</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>rete dei percorsi ciclopedonali tessuti</li>
+<li><span class="color-box" style="background:#6e6e6e;border-color:#6e6e6e;"></span>luoghi o siti di riconoscimento identitario</li>
+<li><span class="color-box" style="background:#b1b1b1;border-color:#b1b1b1;"></span>ambito a spazio pubblico a progetto unitario emergenza visiva / land mark</li>
+<li><span class="color-box" style="background:#a80000;border-color:#a80000;"></span>insediamento storico (centro storico ed insediamento diffuso)</li>
+<li><span class="color-box" style="background:#a80000;border-color:#a80000;"></span>parchi storici monumentali</li>
+<li><span class="color-box" style="background:#a80084;border-color:#a80084;"></span>tessuti a forte caratterizzazione (ville)</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>centralità lineari del commercio bordi bordi liberi lungo strada</li>
+<li><span class="color-box" style="background:#cd6699;border-color:#cd6699;"></span>fronte di particolare valore segnico</li>
+<li><span class="color-box" style="background:#e60000;border-color:#e60000;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#e7d7df;border-color:#e7d7df;"></span>Chiara Vernizzi Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Pasquale Criscuolo</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>Dirigente del Settore Pianificazione e Sviluppo del Territorio:</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>arch. Emanuela Montanini</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Milena Mancini, arch. Bianca Pelizza, arch. Patrizia Rota, arch. Federica Zatti,</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>ing. Devis Sbarzaglia, arch. Nicole Mariotti, arch. Sabino Pellegrino</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>arch. Andreas Faoro</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.</li></ul>
       </aside>
     </div>
   </main>
@@ -136,6 +121,8 @@
     var width = 2978.99;
     var height = 3369.74;
     var hasVectors = true;
+    var legendItems = [{"label":"nodi ecologici territoriali","stroke":"#ff0000"},{"label":"nodi ecologici locali","stroke":"#ff0000"},{"label":"aree di maggior valore naturalistico (livello 8-10) fontanili e siti puntuali di valore","stroke":"#ff0000"},{"label":"fasce ripariali dei canali di valore ambientale e paesistico","fill":"#ffe0e8"},{"label":"ambito ecotonale del fiume sistema delle piantate","fill":"#ffe0e8"},{"label":"ecotono urbano- rurale","fill":"#ebc2d6"},{"label":"armatura urbana","fill":"#999999","stroke":"#999999"},{"label":"via Emilia","stroke":"#a80000"},{"label":"assi radiali","stroke":"#e60000"},{"label":"viabilità extraurbana storica (igm1880)","stroke":"#ff0000"},{"label":"rete dei percorsi ciclopedonali tessuti","stroke":"#ff00c5"},{"label":"luoghi o siti di riconoscimento identitario","stroke":"#6e6e6e"},{"label":"ambito a spazio pubblico a progetto unitario emergenza visiva / land mark","fill":"#b1b1b1","stroke":"#b1b1b1"},{"label":"insediamento storico (centro storico ed insediamento diffuso)","fill":"#a80000"},{"label":"parchi storici monumentali","stroke":"#a80000"},{"label":"tessuti a forte caratterizzazione (ville)","stroke":"#a80084"},{"label":"centralità lineari del commercio bordi bordi liberi lungo strada","stroke":"#ff0000"},{"label":"fronte di particolare valore segnico","stroke":"#cd6699"},{"label":"Michele Guerra","stroke":"#e60000"},{"label":"Chiara Vernizzi Direttore Generale e Segretario Generale:","fill":"#e7d7df","stroke":"#e7d7df"},{"label":"Pasquale Criscuolo","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Dirigente del Settore Pianificazione e Sviluppo del Territorio:","stroke":"#ff00c5"},{"label":"arch. Emanuela Montanini","stroke":"#ff00c5"},{"label":"arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Milena Mancini, arch. Bianca Pelizza, arch. Patrizia Rota, arch. Federica Zatti,","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"ing. Devis Sbarzaglia, arch. Nicole Mariotti, arch. Sabino Pellegrino","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"arch. Andreas Faoro","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.","fill":"#e1e1e1","stroke":"#e1e1e1"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -143,6 +130,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -161,12 +200,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -178,6 +225,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

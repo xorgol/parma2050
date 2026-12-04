@@ -76,74 +76,163 @@
       <div id="map" role="img" aria-label="Mappa interattiva Quadro condizionamenti: qualità urbana RIT"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>VST.6.24.b Quadro dei condizionamenti della qualità urbana RIT</li>
-<li>!!!!! !!!!!!!!!!!!</li>
-<li>!!!!!!!!!!! !!!!!!</li>
-<li>QUADRO DEI CONDIZIONAMENTI E DELLE OPPORTUNITA&#x27; DELLA QUALITA&#x27; URBANA E TERRITORIALE</li>
-<li>Strade radiali</li>
-<li>Interferenz a traffico di trans ito</li>
-<li>As s i radiali</li>
-<li>Fronti terz iari lungo radiali</li>
-<li>Porte urbane</li>
-<li>Siti adatti alla formaz ione di centralità locali</li>
-<li>Viabilità principale di tessuto</li>
-<li>Viabilità principale di tes s uto (con viali alberati es is tenti)</li>
-<li>!!!!!</li>
-<li>Centralità locali</li>
-<li>Servizi e polarità</li>
-<li>!!!!! !!!!!!!!</li>
-<li>Polarità funz ionali s ovralocali</li>
-<li>(S sport, T ricettività, I istituzioni, R sociale religiosa, H sanità,  C culurale scolastica, K commercio, D direzionale)</li>
-<li>Polarità funz ionali locali</li>
-<li>Fronti urbani (commercio minuto)</li>
-<li>Verde pubblico</li>
-<li>!!!!!!!!!!</li>
-<li>(B boschi Kyoto e bordi alberati, O orti urbani, SI aree sportive non attrezzate)</li>
-<li>Tessuti e insule urbane e residenziali</li>
-<li>Tes s uto res idenz iale</li>
-<li>! !</li>
-<li>Tipologie s pecifich e</li>
-<li>Edifici &gt; 4 Piani</li>
-<li>Pertinenze produttive o rurali</li>
-<li>Ville</li>
-<li>Tes s uti con caratteri tipologici e dimens ionali omogenei</li>
-<li>Permanenz e s torich e</li>
-<li>Siti caratteriz z ati da progetti d’ins ieme</li>
-<li>! ! ! ! ! ! ! ! ! ! ! !</li>
-<li>Edifici in evidenz a per dimens ione, arch itettura o pos iz ione</li>
-<li>Tessuti e insule di attività</li>
-<li>Tes s uti e ins ule per attività con us i</li>
-<li>(A) Agricolo (I) industriale,(K) Comm ingrosso o specializz, (L) Logistica/ depositi, (M) Assist a casa/auto</li>
-<li>Grandi aree di parch eggio</li>
-<li>! !!! !!!</li>
-<li>!!!!! !!!!!!!!!!!!!!! !!!!!!!!!!!! !!!!!!!!!!</li>
-<li>Attrez z ature</li>
-<li>Aree marginali, in abbandono o con us i impropri</li>
-<li>!!!! ! !</li>
-<li>Aree di cantiere o in attes a di intervento</li>
-<li>Tessuti e insule rurali</li>
-<li>Tes s uto rurale as s etto vegetaz ionale da ripris tinare</li>
-<li>Ins ula rurale connes s a alla produz ione</li>
-<li>Ins ula rurale non connes s a alla produz ione</li>
-<li>Luoghi qualificanti</li>
-<li>Siti adatti alla formaz ione di fronti s egnici di bordo</li>
-<li>Affacci s u verde liberi o da liberare</li>
-<li>Ambito ecotonale urbano</li>
-<li>Ambiti fluviali</li>
-<li>Autos trada, tangenz iale e s vincoli</li>
-<li>Ferrovia</li>
-<li>!!!!!!!!!!!!!!!!!!</li>
-<li>!!!!!!!!!!!!!!!!!</li>
-<li>CONFRONTO CON UNITA&#x27; TERRITORIALI</li>
-<li>!! !! !! !</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>DELLA QUALITA&#x27; URBANA E TERRITORIALE Strade radiali</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Interferenz a traffico di trans ito</li>
+<li><span class="color-box" style="background:#eb0000;border-color:#eb0000;"></span>As s i radiali</li>
+<li><span class="color-box" style="background:#d06a04;border-color:#d06a04;"></span>Fronti terz iari lungo radiali</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>Siti adatti alla formaz ione di centralità locali</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>Viabilità principale di tes s uto (con viali alberati es is tenti)</li>
+<li><span class="color-box" style="background:#fe9010;border-color:#fe9010;"></span>Siti adatti alla formaz ione di centralità locali</li>
+<li><span class="color-box" style="background:#d8cbc8;border-color:#d8cbc8;"></span>Polarità funz ionali s ovralocali</li>
+<li><span class="color-box" style="background:#ec6d54;border-color:#ec6d54;"></span>(S sport, T ricettività, I istituzioni, R sociale religiosa,</li>
+<li><span class="color-box" style="background:#ec6d54;border-color:#ec6d54;"></span>H sanità, C culurale scolastica, K commercio, D direzionale)</li>
+<li><span class="color-box" style="background:#ec6d54;border-color:#ec6d54;"></span>Polarità funz ionali locali</li>
+<li><span class="color-box" style="background:#ffbb33;border-color:#ffbb33;"></span>(S sport, T ricettività, I istituzioni, R sociale religiosa,</li>
+<li><span class="color-box" style="background:#ffbb33;border-color:#ffbb33;"></span>H sanità, C culurale scolastica, K commercio, D direzionale)</li>
+<li><span class="color-box" style="background:#ff9600;border-color:#ff9600;"></span>Fronti urbani (commercio minuto)</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Verde pubblico</li>
+<li><span class="color-box" style="background:#94cf76;border-color:#94cf76;"></span>Verde pubblico</li>
+<li><span class="color-box" style="background:#60b933;border-color:#60b933;"></span>(B boschi Kyoto e bordi alberati, O orti urbani,</li>
+<li><span class="color-box" style="background:#60b933;border-color:#60b933;"></span>SI aree sportive non attrezzate)</li>
+<li><span class="color-box" style="background:#e1e1e1;border-color:#e1e1e1;"></span>Tessuti e insule urbane e residenziali</li>
+<li><span class="color-box" style="background:#efd8c0;border-color:#efd8c0;"></span>Tes s uto res idenz iale</li>
+<li><span class="color-box" style="background:#efd8c0;border-color:#efd8c0;"></span>Tipologie s pecifich e</li>
+<li><span class="color-box" style="background:#f8f8ee;border-color:#f8f8ee;"></span>Edifici &gt; 4 Piani</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>Pertinenze produttive o rurali</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>Ville</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>Tes s uti con caratteri tipologici e dimens ionali omogenei</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>Permanenz e s torich e</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#ff0000;"></span>Siti caratteriz z ati da progetti d’ins ieme</li>
+<li><span class="color-box" style="background:#8e2907;border-color:#8e2907;"></span>Edifici in evidenz a per dimens ione, arch itettura o pos iz ione</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>Tessuti e insule di attività</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>Tes s uti e ins ule per attività con us i</li>
+<li><span class="color-box" style="background:#e085ff;border-color:#e085ff;"></span>(A) Agricolo (I) industriale,(K) Comm ingrosso o specializz,</li>
+<li><span class="color-box" style="background:#e085ff;border-color:#e085ff;"></span>(L) Logistica/ depositi, (M) Assist a casa/auto</li>
+<li><span class="color-box" style="background:#b1b1b1;border-color:#b1b1b1;"></span>Grandi aree di parch eggio</li>
+<li><span class="color-box" style="background:#d2d2d2;border-color:#d2d2d2;"></span>Attrez z ature</li>
+<li><span class="color-box" style="background:#c500ff;border-color:#c500ff;"></span>Aree marginali, in abbandono o con us i impropri</li>
+<li><span class="color-box" style="background:#6e6e6e;border-color:#6e6e6e;"></span>Aree di cantiere o in attes a di intervento</li>
+<li><span class="color-box" style="background:#fff580;border-color:#fff580;"></span>Tes s uto rurale as s etto vegetaz ionale da ripris tinare</li>
+<li><span class="color-box" style="background:#ad97c5;border-color:#ad97c5;"></span>Ins ula rurale connes s a alla produz ione</li>
+<li><span class="color-box" style="background:#fbff80;border-color:#fbff80;"></span>Ins ula rurale non connes s a alla produz ione</li>
+<li><span class="color-box" style="background:#ff00c5;border-color:#ff00c5;"></span>Siti adatti alla formaz ione di fronti s egnici di bordo</li>
+<li><span class="color-box" style="background:#00ff00;border-color:#00ff00;"></span>Affacci s u verde liberi o da liberare</li>
+<li><span class="color-box" style="background:#e9ffbe;border-color:#e9ffbe;"></span>Ambito ecotonale urbano</li>
+<li><span class="color-box" style="background:#69b0c7;border-color:#69b0c7;"></span>Ambiti fluviali</li>
+<li><span class="color-box" style="background:#a83800;border-color:#a83800;"></span>Autos trada, tangenz iale e s vincoli</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>Ferrovia</li>
+<li><span class="color-box" style="background:#c4e5b5;border-color:#c4e5b5;"></span>!!!</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>articolazioni nome</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>1a</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>PARMA OLTRETORRENTE</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>OLTRETORRENTE</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>PARMA CENTRO -CENTRO</li>
+<li><span class="color-box" style="background:#a5a5a5;border-color:#a5a5a5;"></span>STORICO</li>
+<li><span class="color-box" style="background:#d6d6d6;border-color:#d6d6d6;"></span>PARMA CENTRO</li>
+<li><span class="color-box" style="background:#a5a5a5;border-color:#a5a5a5;"></span>PARMA CENTRO</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>SAN LEONARDO</li>
+<li><span class="color-box" style="background:#dcdcdc;border-color:#dcdcdc;"></span>SAN LEONARDO</li>
+<li><span class="color-box" style="background:#e2e2e2;border-color:#e2e2e2;"></span>SAN LAZZARO</li>
+<li><span class="color-box" style="background:#cecece;border-color:#cecece;"></span>SAN LAZZARO- RURALE</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>SAN LAZZARO-RURALE</li>
+<li><span class="color-box" style="background:#e8e8e8;border-color:#e8e8e8;"></span>LUBIANA</li>
+<li><span class="color-box" style="background:#a9a9a9;border-color:#a9a9a9;"></span>LUBIANA</li>
+<li><span class="color-box" style="background:#bae0a7;border-color:#bae0a7;"></span>!!!</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>LUBIANA -RURALE</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>LUBIANA</li>
+<li><span class="color-box" style="background:#adadad;border-color:#adadad;"></span>LUBIANA -SAN PROSPERO</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>LUBIANA</li>
+<li><span class="color-box" style="background:#adadad;border-color:#adadad;"></span>CITTADELLA AREA MONTEBELLO</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>CITTADELLA</li>
+<li><span class="color-box" style="background:#b3b3b3;border-color:#b3b3b3;"></span>CITTADELLA RURALE</li>
+<li><span class="color-box" style="background:#ebebeb;border-color:#ebebeb;"></span>CITTADELLA VAL D&#x27;ENZA-</li>
+<li><span class="color-box" style="background:#a9a9a9;border-color:#a9a9a9;"></span>PILASTRELLO</li>
+<li><span class="color-box" style="background:#e5e5e5;border-color:#e5e5e5;"></span>CITTADELLA</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>CITTADELLA VAL D&#x27;ENZA-</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>MARANO</li>
+<li><span class="color-box" style="background:#e6e6e6;border-color:#e6e6e6;"></span>CITTADELLA</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>CITTADELLA VAL D&#x27;ENZA-</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>BOTTEGHINO</li>
+<li><span class="color-box" style="background:#a9a9a9;border-color:#a9a9a9;"></span>CITTADELLA</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>CITTADELLA VAL D&#x27;ENZA-</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>PORPORANO</li>
+<li><span class="color-box" style="background:#ebebeb;border-color:#ebebeb;"></span>MARIANO</li>
+<li><span class="color-box" style="background:#a1a1a1;border-color:#a1a1a1;"></span>CITTADELLA</li>
+<li><span class="color-box" style="background:#b2b2b2;border-color:#b2b2b2;"></span>MONTANARA</li>
+<li><span class="color-box" style="background:#d2eac6;border-color:#d2eac6;"></span>!!!</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>10a</li>
+<li><span class="color-box" style="background:#ececec;border-color:#ececec;"></span>MOLINETTO-COMPARTO SPEZIA</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>MOLINETTO</li>
+<li><span class="color-box" style="background:#b6b6b6;border-color:#b6b6b6;"></span>10b</li>
+<li><span class="color-box" style="background:#a5a5a5;border-color:#a5a5a5;"></span>MOLINETTO</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>MOLINETTO</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>11a</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>MOLINETTO-CISA VIGHEFFIO</li>
+<li><span class="color-box" style="background:#a9a9a9;border-color:#a9a9a9;"></span>MOLINETTO</li>
+<li><span class="color-box" style="background:#a7a7a7;border-color:#a7a7a7;"></span>11b</li>
+<li><span class="color-box" style="background:#a5a5a5;border-color:#a5a5a5;"></span>MOLINETTO-RURALE</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>MOLINETTO</li>
+<li><span class="color-box" style="background:#a5a5a5;border-color:#a5a5a5;"></span>PABLO</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>PABLO</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>VIGATTO -DISTRETTO CAMPUS</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>VIGATTO</li>
+<li><span class="color-box" style="background:#a5a5a5;border-color:#a5a5a5;"></span>VIGATTO -CORCAGNANO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>VIGATTO- RURALE</li>
+<li><span class="color-box" style="background:#adadad;border-color:#adadad;"></span>VIGATTO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>15a</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>VIGATTO -ALBERI</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>VIGATTO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>15b</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>VIGATTO -CARIGNANO</li>
+<li><span class="color-box" style="background:#a1a1a1;border-color:#a1a1a1;"></span>VIGATTO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>15c</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>VIGATTO -GAIONE</li>
+<li><span class="color-box" style="background:#acacac;border-color:#acacac;"></span>VIGATTO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>15d</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>VIGATTO-PANNOCCHIA</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>15e</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>VIGATTO-BORGHETTO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>CORTILE SAN MARTINO</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>CORTILE SAN MARTINO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>CORTILE SAN MARTINO-SPIP</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>CORTILE SAN MARTINO</li>
+<li><span class="color-box" style="background:#4e4e4e;border-color:#4e4e4e;"></span>CORTILE SAN MARTINO- RURALE</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>GOLESE - AEROPORTO -</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>FOGNANO</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>GOLESE</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>GOLESE - RURALE</li>
+<li><span class="color-box" style="background:#d0d0d0;border-color:#d0d0d0;"></span>GOLESE</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>20a</li>
+<li><span class="color-box" style="background:#a6a6a6;border-color:#a6a6a6;"></span>GOLESE - BAGANZOLA</li>
+<li><span class="color-box" style="background:#a2a2a2;border-color:#a2a2a2;"></span>GOLESE</li>
+<li><span class="color-box" style="background:#a1a1a1;border-color:#a1a1a1;"></span>GOLESE -VIAROLO</li>
+<li><span class="color-box" style="background:#b9b9b9;border-color:#b9b9b9;"></span>GOLESE - EXPO</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>SAN PANCRAZIO-VIA EMILIA-</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>FERROVIA</li>
+<li><span class="color-box" style="background:#e9e9e9;border-color:#e9e9e9;"></span>SAN PANCRAZIO</li>
+<li><span class="color-box" style="background:#e2e2e2;border-color:#e2e2e2;"></span>SAN PANCRAZIO - CROCETTA</li>
+<li><span class="color-box" style="background:#9d9d9d;border-color:#9d9d9d;"></span>SAN PANCRAZIO -RURALE</li>
+<li><span class="color-box" style="background:#d5d5d5;border-color:#d5d5d5;"></span>SAN PANCRAZIO</li>
+<li><span class="color-box" style="background:#9d9d9d;border-color:#9d9d9d;"></span>23a</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>SAN PANCRAZIO -VICOFERTILE</li>
+<li><span class="color-box" style="background:#a8a8a8;border-color:#a8a8a8;"></span>SAN PANCRAZIO</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#fff580;border-color:#fff580;"></span>Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#e6f4df;border-color:#e6f4df;"></span>arch. Emanuela Montanini</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>arch. Andreas Faoro</li>
+<li><span class="color-box" style="background:#fff580;border-color:#fff580;"></span>Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di</li>
+<li><span class="color-box" style="background:#fff580;border-color:#fff580;"></span>Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.</li></ul>
       </aside>
     </div>
   </main>
@@ -151,6 +240,8 @@
     var width = 2978.99;
     var height = 3370.51;
     var hasVectors = true;
+    var legendItems = [{"label":"DELLA QUALITA' URBANA E TERRITORIALE Strade radiali","fill":"#ededed","stroke":"#ededed"},{"label":"Interferenz a traffico di trans ito","stroke":"#000000"},{"label":"As s i radiali","stroke":"#eb0000"},{"label":"Fronti terz iari lungo radiali","stroke":"#d06a04"},{"label":"Siti adatti alla formaz ione di centralità locali","stroke":"#ff00c5"},{"label":"Viabilità principale di tes s uto (con viali alberati es is tenti)","stroke":"#ff0000"},{"label":"Siti adatti alla formaz ione di centralità locali","fill":"#fe9010"},{"label":"Polarità funz ionali s ovralocali","fill":"#d8cbc8","stroke":"#d8cbc8"},{"label":"(S sport, T ricettività, I istituzioni, R sociale religiosa,","fill":"#ec6d54"},{"label":"H sanità, C culurale scolastica, K commercio, D direzionale)","fill":"#ec6d54"},{"label":"Polarità funz ionali locali","fill":"#ec6d54"},{"label":"(S sport, T ricettività, I istituzioni, R sociale religiosa,","fill":"#ffbb33"},{"label":"H sanità, C culurale scolastica, K commercio, D direzionale)","fill":"#ffbb33"},{"label":"Fronti urbani (commercio minuto)","stroke":"#ff9600"},{"label":"Verde pubblico","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Verde pubblico","fill":"#94cf76","stroke":"#94cf76"},{"label":"(B boschi Kyoto e bordi alberati, O orti urbani,","fill":"#60b933"},{"label":"SI aree sportive non attrezzate)","fill":"#60b933"},{"label":"Tessuti e insule urbane e residenziali","fill":"#e1e1e1","stroke":"#e1e1e1"},{"label":"Tes s uto res idenz iale","fill":"#efd8c0"},{"label":"Tipologie s pecifich e","fill":"#efd8c0"},{"label":"Edifici > 4 Piani","fill":"#f8f8ee","stroke":"#f8f8ee"},{"label":"Pertinenze produttive o rurali","stroke":"#4e4e4e"},{"label":"Ville","stroke":"#4e4e4e"},{"label":"Tes s uti con caratteri tipologici e dimens ionali omogenei","stroke":"#000000"},{"label":"Permanenz e s torich e","fill":"#ff0000"},{"label":"Siti caratteriz z ati da progetti d’ins ieme","stroke":"#ff0000"},{"label":"Edifici in evidenz a per dimens ione, arch itettura o pos iz ione","stroke":"#8e2907"},{"label":"Tessuti e insule di attività","stroke":"#4e4e4e"},{"label":"Tes s uti e ins ule per attività con us i","stroke":"#4e4e4e"},{"label":"(A) Agricolo (I) industriale,(K) Comm ingrosso o specializz,","fill":"#e085ff"},{"label":"(L) Logistica/ depositi, (M) Assist a casa/auto","fill":"#e085ff"},{"label":"Grandi aree di parch eggio","fill":"#b1b1b1"},{"label":"Attrez z ature","fill":"#d2d2d2"},{"label":"Aree marginali, in abbandono o con us i impropri","stroke":"#c500ff"},{"label":"Aree di cantiere o in attes a di intervento","stroke":"#6e6e6e"},{"label":"Tes s uto rurale as s etto vegetaz ionale da ripris tinare","fill":"#fff580"},{"label":"Ins ula rurale connes s a alla produz ione","fill":"#ad97c5"},{"label":"Ins ula rurale non connes s a alla produz ione","fill":"#fbff80"},{"label":"Siti adatti alla formaz ione di fronti s egnici di bordo","stroke":"#ff00c5"},{"label":"Affacci s u verde liberi o da liberare","stroke":"#00ff00"},{"label":"Ambito ecotonale urbano","fill":"#e9ffbe"},{"label":"Ambiti fluviali","fill":"#69b0c7"},{"label":"Autos trada, tangenz iale e s vincoli","stroke":"#a83800"},{"label":"Ferrovia","stroke":"#4e4e4e"},{"label":"!!!","fill":"#c4e5b5","stroke":"#c4e5b5"},{"label":"articolazioni nome","fill":"#ededed","stroke":"#ededed"},{"label":"1a","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"PARMA OLTRETORRENTE","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"OLTRETORRENTE","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"PARMA CENTRO -CENTRO","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"STORICO","fill":"#a5a5a5","stroke":"#a5a5a5"},{"label":"PARMA CENTRO","fill":"#d6d6d6","stroke":"#d6d6d6"},{"label":"PARMA CENTRO","fill":"#a5a5a5","stroke":"#a5a5a5"},{"label":"SAN LEONARDO","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"SAN LEONARDO","fill":"#dcdcdc","stroke":"#dcdcdc"},{"label":"SAN LAZZARO","fill":"#e2e2e2","stroke":"#e2e2e2"},{"label":"SAN LAZZARO- RURALE","fill":"#cecece","stroke":"#cecece"},{"label":"SAN LAZZARO-RURALE","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"LUBIANA","fill":"#e8e8e8","stroke":"#e8e8e8"},{"label":"LUBIANA","fill":"#a9a9a9","stroke":"#a9a9a9"},{"label":"!!!","fill":"#bae0a7","stroke":"#bae0a7"},{"label":"LUBIANA -RURALE","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"LUBIANA","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"LUBIANA -SAN PROSPERO","fill":"#adadad","stroke":"#adadad"},{"label":"LUBIANA","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"CITTADELLA AREA MONTEBELLO","fill":"#adadad","stroke":"#adadad"},{"label":"CITTADELLA","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"CITTADELLA RURALE","fill":"#b3b3b3","stroke":"#b3b3b3"},{"label":"CITTADELLA VAL D'ENZA-","fill":"#ebebeb","stroke":"#ebebeb"},{"label":"PILASTRELLO","fill":"#a9a9a9","stroke":"#a9a9a9"},{"label":"CITTADELLA","fill":"#e5e5e5","stroke":"#e5e5e5"},{"label":"CITTADELLA VAL D'ENZA-","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"MARANO","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"CITTADELLA","fill":"#e6e6e6","stroke":"#e6e6e6"},{"label":"CITTADELLA VAL D'ENZA-","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"BOTTEGHINO","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"CITTADELLA","fill":"#a9a9a9","stroke":"#a9a9a9"},{"label":"CITTADELLA VAL D'ENZA-","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"PORPORANO","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"MARIANO","fill":"#ebebeb","stroke":"#ebebeb"},{"label":"CITTADELLA","fill":"#a1a1a1","stroke":"#a1a1a1"},{"label":"MONTANARA","fill":"#b2b2b2","stroke":"#b2b2b2"},{"label":"!!!","fill":"#d2eac6","stroke":"#d2eac6"},{"label":"10a","fill":"#ededed","stroke":"#ededed"},{"label":"MOLINETTO-COMPARTO SPEZIA","fill":"#ececec","stroke":"#ececec"},{"label":"MOLINETTO","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"10b","fill":"#b6b6b6","stroke":"#b6b6b6"},{"label":"MOLINETTO","fill":"#a5a5a5","stroke":"#a5a5a5"},{"label":"MOLINETTO","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"11a","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"MOLINETTO-CISA VIGHEFFIO","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"MOLINETTO","fill":"#a9a9a9","stroke":"#a9a9a9"},{"label":"11b","fill":"#a7a7a7","stroke":"#a7a7a7"},{"label":"MOLINETTO-RURALE","fill":"#a5a5a5","stroke":"#a5a5a5"},{"label":"MOLINETTO","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"PABLO","fill":"#a5a5a5","stroke":"#a5a5a5"},{"label":"PABLO","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"VIGATTO -DISTRETTO CAMPUS","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"VIGATTO","fill":"#d4d4d4","stroke":"#d4d4d4"},{"label":"VIGATTO -CORCAGNANO","fill":"#a5a5a5","stroke":"#a5a5a5"},{"label":"VIGATTO- RURALE","stroke":"#4e4e4e"},{"label":"VIGATTO","fill":"#adadad","stroke":"#adadad"},{"label":"15a","stroke":"#4e4e4e"},{"label":"VIGATTO -ALBERI","stroke":"#4e4e4e"},{"label":"VIGATTO","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"15b","stroke":"#4e4e4e"},{"label":"VIGATTO -CARIGNANO","stroke":"#4e4e4e"},{"label":"VIGATTO","fill":"#a1a1a1","stroke":"#a1a1a1"},{"label":"15c","stroke":"#4e4e4e"},{"label":"VIGATTO -GAIONE","stroke":"#4e4e4e"},{"label":"VIGATTO","fill":"#acacac","stroke":"#acacac"},{"label":"15d","stroke":"#4e4e4e"},{"label":"VIGATTO-PANNOCCHIA","stroke":"#4e4e4e"},{"label":"15e","stroke":"#4e4e4e"},{"label":"VIGATTO-BORGHETTO","stroke":"#4e4e4e"},{"label":"CORTILE SAN MARTINO","stroke":"#4e4e4e"},{"label":"CORTILE SAN MARTINO","fill":"#d4d4d4","stroke":"#d4d4d4"},{"label":"CORTILE SAN MARTINO-SPIP","stroke":"#4e4e4e"},{"label":"CORTILE SAN MARTINO","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"CORTILE SAN MARTINO- RURALE","stroke":"#4e4e4e"},{"label":"GOLESE - AEROPORTO -","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"FOGNANO","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"GOLESE","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"GOLESE - RURALE","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"GOLESE","fill":"#d0d0d0","stroke":"#d0d0d0"},{"label":"20a","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"GOLESE - BAGANZOLA","fill":"#a6a6a6","stroke":"#a6a6a6"},{"label":"GOLESE","fill":"#a2a2a2","stroke":"#a2a2a2"},{"label":"GOLESE -VIAROLO","fill":"#a1a1a1","stroke":"#a1a1a1"},{"label":"GOLESE - EXPO","fill":"#b9b9b9","stroke":"#b9b9b9"},{"label":"SAN PANCRAZIO-VIA EMILIA-","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"FERROVIA","fill":"#ededed","stroke":"#ededed"},{"label":"SAN PANCRAZIO","fill":"#e9e9e9","stroke":"#e9e9e9"},{"label":"SAN PANCRAZIO - CROCETTA","fill":"#e2e2e2","stroke":"#e2e2e2"},{"label":"SAN PANCRAZIO -RURALE","fill":"#9d9d9d","stroke":"#9d9d9d"},{"label":"SAN PANCRAZIO","fill":"#d5d5d5","stroke":"#d5d5d5"},{"label":"23a","fill":"#9d9d9d","stroke":"#9d9d9d"},{"label":"SAN PANCRAZIO -VICOFERTILE","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"SAN PANCRAZIO","fill":"#a8a8a8","stroke":"#a8a8a8"},{"label":"Michele Guerra","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Direttore Generale e Segretario Generale:","fill":"#fff580","stroke":"#fff580"},{"label":"arch. Emanuela Montanini","fill":"#e6f4df","stroke":"#e6f4df"},{"label":"arch. Emanuela Montanini, arch. Lucia Sartori, arch. Beatrice Peri, arch. Samanta Maccari,","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"arch. Andrea Cantini, arch. Antonella Fornari, geom. Alessandra Gatti, dott.ssa M. Beatrice Corvi,","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"arch. Andreas Faoro","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di","fill":"#fff580","stroke":"#fff580"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Fabio Ceci (ubi urbs), arch. Paolo Castelnovi, arch.","fill":"#fff580","stroke":"#fff580"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -158,6 +249,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -176,12 +319,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -193,6 +344,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

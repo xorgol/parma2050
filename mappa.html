@@ -228,6 +228,37 @@
       margin-right: 5px;
       border-radius: 2px;
     }
+    .inspector-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .inspector-close {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--ink);
+      border-radius: 3px;
+      padding: 0 6px;
+      font-size: 0.85rem;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    .inspector-meaning {
+      margin: 4px 0 8px 0;
+      padding: 6px 8px;
+      background: var(--brand-soft);
+      border-left: 3px solid var(--brand);
+      border-radius: 3px;
+      font-size: 0.86rem;
+      line-height: 1.35;
+    }
+    .inspector-tech {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
     #swipe-handle {
       display: none;
       position: absolute;
@@ -737,14 +768,119 @@
       updateSwipeClip();
     }
 
+    var EXACT_PAIR_MAX_DIST = 10;
+    var SINGLE_COLOR_MAX_DIST = 28;
+
+    function escapeHtml(text) {
+      return String(text || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function parseCssColorToRgb(colorStr) {
+      if (!colorStr || colorStr === 'none') return null;
+      var s = colorStr.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1] + s[1], 16), parseInt(s[2] + s[2], 16), parseInt(s[3] + s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(meta, props) {
+      var legend = meta && meta.legend ? meta.legend : [];
+      if (!legend.length) return null;
+      var fRgb = parseCssColorToRgb(props.fill);
+      var sRgb = parseCssColorToRgb(props.stroke);
+
+      if (fRgb && sRgb) {
+        var bestExact = null;
+        var bestDist = EXACT_PAIR_MAX_DIST;
+        legend.forEach(function(it) {
+          var lf = parseCssColorToRgb(it.fill);
+          var ls = parseCssColorToRgb(it.stroke);
+          if (lf && ls) {
+            var d = rgbDistance(fRgb, lf) + rgbDistance(sRgb, ls);
+            if (d < bestDist) {
+              bestDist = d;
+              bestExact = it.label;
+            }
+          }
+        });
+        if (bestExact) return { exactPairLabel: bestExact };
+      }
+
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null;
+        var bestD = SINGLE_COLOR_MAX_DIST;
+        legend.forEach(function(it) {
+          var targetRgb = parseCssColorToRgb(it[prefKey] || it[altKey]);
+          var d = rgbDistance(rgb, targetRgb);
+          if (d < bestD) {
+            bestD = d;
+            best = it.label;
+          }
+        });
+        return best;
+      }
+
+      var fillLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var strokeLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fillLabel && !strokeLabel) return null;
+      return { fillLabel: fillLabel, strokeLabel: strokeLabel };
+    }
+
+    function hideInspector() {
+      var box = document.getElementById('feature-inspector');
+      if (box) box.style.display = 'none';
+    }
+
     function showInspector(meta, props) {
       var box = document.getElementById('feature-inspector');
       var fill = props.fill || 'Nessuno';
       var stroke = props.stroke || 'Nessuno';
       var linkTarget = IS_EMBED ? ' target="_blank" rel="noopener"' : '';
-      box.innerHTML = '<strong>' + meta.code + ' — ' + meta.title + '</strong><br>' +
-        '<span class="swatch" style="background:' + (props.fill || 'transparent') + '"></span>Riempimento: ' + fill + '<br>' +
-        '<span class="swatch" style="background:' + (props.stroke || 'transparent') + '"></span>Tratto: ' + stroke + '<br>' +
+      var matched = lookupLegendMeaning(meta, props);
+      var meaningHtml = '';
+
+      if (matched && matched.exactPairLabel) {
+        meaningHtml = '<span class="swatch" style="background:' + (props.fill || props.stroke || 'transparent') + '"></span><strong>' + escapeHtml(matched.exactPairLabel) + '</strong>';
+      } else if (matched && matched.fillLabel && matched.strokeLabel && matched.fillLabel !== matched.strokeLabel) {
+        meaningHtml =
+          '<div><span class="swatch" style="background:' + props.fill + '"></span>Riempimento: <strong>' + escapeHtml(matched.fillLabel) + '</strong></div>' +
+          '<div style="margin-top:3px;"><span class="swatch" style="background:' + props.stroke + '"></span>Tratto: <strong>' + escapeHtml(matched.strokeLabel) + '</strong></div>';
+      } else if (matched && (matched.fillLabel || matched.strokeLabel)) {
+        var singleCol = matched.fillLabel ? (props.fill || props.stroke) : (props.stroke || props.fill);
+        meaningHtml = '<span class="swatch" style="background:' + (singleCol || 'transparent') + '"></span><strong>' + escapeHtml(matched.fillLabel || matched.strokeLabel) + '</strong>';
+      } else {
+        meaningHtml = '<span class="swatch" style="background:' + (props.fill || props.stroke || 'transparent') + '"></span>Elemento cartografico (vedi legenda nella scheda)';
+      }
+
+      box.innerHTML =
+        '<div class="inspector-head">' +
+          '<strong>' + escapeHtml(meta.code) + ' &mdash; ' + escapeHtml(meta.title) + '</strong>' +
+          '<button class="inspector-close" type="button" onclick="hideInspector()" aria-label="Chiudi">&times;</button>' +
+        '</div>' +
+        '<div class="inspector-meaning">' + meaningHtml + '</div>' +
+        '<div class="inspector-tech">' +
+          '<span class="swatch" style="background:' + (props.fill || 'transparent') + '"></span>Fill: ' + escapeHtml(fill) +
+          ' &nbsp;|&nbsp; <span class="swatch" style="background:' + (props.stroke || 'transparent') + '"></span>Tratto: ' + escapeHtml(stroke) +
+        '</div>' +
         '<a href="' + meta.pageUrl + '"' + linkTarget + ' style="font-weight:700;">Apri scheda completa &rarr;</a>';
       box.style.display = 'block';
     }

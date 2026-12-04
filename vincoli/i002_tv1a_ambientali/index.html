@@ -78,45 +78,26 @@
         <h3>Dettagli Elemento</h3>
         <p id="info-help">Questa tavola è distribuita in formato raster ad alta definizione dall'archivio comunale.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>Comune di San Secondo Parmense</li>
-<li>Comune di Sissa Trecasali</li>
-<li>Comune di Torrile</li>
-<li>IT4020017</li>
-<li>Comune di Sorbolo Mezzani</li>
-<li>Comune di Fontanellato</li>
-<li>IT4020021</li>
-<li>Comune di Fontevivo</li>
-<li>Comune di</li>
-<li>Noceto</li>
-<li>IT4030023</li>
-<li>Comune di Gattatico</li>
-<li>Comune di Collecchio</li>
-<li>Comune di Sant&#x27;Ilario d&#x27;Enza</li>
-<li>PR050</li>
-<li>Comune di Sala Baganza</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco Michele Guerra</li>
-<li>Assessora alla Rigenerazione Urbana Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio Emanuela Montanini</li>
-<li>Comune di Montechiarugolo Comune di Felino</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo arch. Andreas Faoro UNLAB</li>
-<li>Tavola dei vincoli Tutele e vincoli ambientali</li>
-<li>TV_1A</li>
-<li>FOGLIO</li>
-<li>Territorio comunale Scala 1:25.000</li>
-<li>Comune di Langhirano</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. ..... DEL ..../..../.... DELIBERA C.C. N. ..... DEL ..../..../....</li>
-<li>Comune di Traversetolo</li>
-<li>Comune di Lesignano de Bagni</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#0070ff;border-color:#0070ff;"></span>Zone di tutela dei fontanili, tutela assoluta</li>
+<li><span class="color-box" style="background:#c4c4c4;border-color:#c4c4c4;"></span>Tutele e vincoli ambientali FOGLIO /</li>
+<li><span class="color-box" style="background:#ff0000;border-color:#6e6e6e;"></span>Zona di tutela assoluta</li>
+<li><span class="color-box" style="background:#005ce6;border-color:#005ce6;"></span>Zone di tutela dei fontanili, tutela allargata</li>
+<li><span class="color-box" style="background:#c4c4c4;border-color:#c4c4c4;"></span>TV_1A</li>
+<li><span class="color-box" style="background:#c4c4c4;border-color:#c4c4c4;"></span>Territorio comunale</li>
+<li><span class="color-box" style="background:#73b2ff;border-color:#73b2ff;"></span>Zona di rispetto ristretta (60 gg. e/o 200 mt)</li>
+<li><span class="color-box" style="background:#ffffbe;border-color:#ffffbe;"></span>Zona di rispetto allargata (180 gg.)</li>
+<li><span class="color-box" style="background:#c4c4c4;border-color:#c4c4c4;"></span>Firmato digitalmente da:</li>
+<li><span class="color-box" style="background:#c4c4c4;border-color:#c4c4c4;"></span>ANDREAS FAORO</li>
+<li><span class="color-box" style="background:#c4c4c4;border-color:#c4c4c4;"></span>Data: 19/03/2025 15:32:25</li>
+<li><span class="color-box" style="background:#f1f1f1;border-color:#f1f1f1;"></span>Le disposizioni normative relative a tutele e vincoli contenute nelle</li>
+<li><span class="color-box" style="background:#f1f1f1;border-color:#f1f1f1;"></span>serie degli elaborati TV_1A sono descritte nel documento Scheda</li></ul>
       </aside>
     </div>
   </main>
@@ -124,6 +105,8 @@
     var width = 2384.25;
     var height = 3370.51;
     var hasVectors = false;
+    var legendItems = [{"label":"Zone di tutela dei fontanili, tutela assoluta","stroke":"#0070ff"},{"label":"Tutele e vincoli ambientali FOGLIO /","fill":"#c4c4c4","stroke":"#c4c4c4"},{"label":"Zona di tutela assoluta","fill":"#ff0000","stroke":"#6e6e6e"},{"label":"Zone di tutela dei fontanili, tutela allargata","stroke":"#005ce6"},{"label":"TV_1A","fill":"#c4c4c4","stroke":"#c4c4c4"},{"label":"Territorio comunale","fill":"#c4c4c4","stroke":"#c4c4c4"},{"label":"Zona di rispetto ristretta (60 gg. e/o 200 mt)","fill":"#73b2ff"},{"label":"Zona di rispetto allargata (180 gg.)","fill":"#ffffbe"},{"label":"Firmato digitalmente da:","fill":"#c4c4c4","stroke":"#c4c4c4"},{"label":"ANDREAS FAORO","fill":"#c4c4c4","stroke":"#c4c4c4"},{"label":"Data: 19/03/2025 15:32:25","fill":"#c4c4c4","stroke":"#c4c4c4"},{"label":"Le disposizioni normative relative a tutele e vincoli contenute nelle","fill":"#f1f1f1","stroke":"#f1f1f1"},{"label":"serie degli elaborati TV_1A sono descritte nel documento Scheda","fill":"#f1f1f1","stroke":"#f1f1f1"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -131,6 +114,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -149,12 +184,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -166,6 +209,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';

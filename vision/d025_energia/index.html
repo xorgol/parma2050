@@ -76,50 +76,71 @@
       <div id="map" role="img" aria-label="Mappa interattiva Parma città dell&#x27;energia rinnovabile"></div>
       <aside id="info-panel">
         <h3>Dettagli Elemento</h3>
-        <p id="info-help">Passa il mouse sopra un elemento vettoriale per leggerne le proprietà cromatiche.</p>
+        <p id="info-help">Clicca o passa il mouse sopra un elemento vettoriale per leggerne il significato dalla legenda.</p>
         <div id="info-content" style="display:none;">
-          <p><strong>Riempimento:</strong><br><span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
-          <p><strong>Tratto:</strong><br><span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
-          <p><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
+          <p id="prop-meaning-wrap"><strong>Significato (Legenda):</strong><br><span id="prop-meaning-box" class="color-box"></span><strong id="prop-meaning">-</strong></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Riempimento:</strong> <span id="prop-fill-box" class="color-box"></span><span id="prop-fill">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:6px;"><strong>Tratto:</strong> <span id="prop-stroke-box" class="color-box"></span><span id="prop-stroke">-</span></p>
+          <p style="font-size:0.84rem;color:var(--ink-muted);"><strong>Spessore:</strong> <span id="prop-weight">-</span> px</p>
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-        <h4>Legenda Testuale Estratta</h4>
-        <ul><li>QC.VS.2.9 Parma città dell’energia rinnovabile</li>
-<li>Legenda</li>
-<li>comune di Parma (confine comunale)</li>
-<li>elettrodotti AT-AAT</li>
-<li>rete metanodotti</li>
-<li>rete metanodotti dismessi</li>
-<li>! stazioni di ricarica elettrica ! impianti di biomasse, combustibili fossili, geotermici (ARPAE) ! depuratori</li>
-<li>Sistema fognario</li>
-<li>rete elettrica media tensione</li>
-<li>rete teleriscaldamento</li>
-<li>cabine elettriche</li>
-<li>impianti fotovoltaici</li>
-<li>ospedale</li>
-<li>fiumi e torrenti</li>
-<li>corsi d&#x27;acqua</li>
-<li>aree a rischio &quot;isola di calore&quot;</li>
-<li>superfici agricole</li>
-<li>VISION</li>
-<li>PARMA CITTÀ DELL’ENERGIA RINNOVABILE</li>
-<li>IMPERMEABILIZZAZIONE DEL SUOLO (INDICE)</li>
-<li>ALBEDO (indice)</li>
-<li>PR050</li>
-<li>PUG - Piano Urbanistico Generale</li>
-<li>Sindaco: Michele Guerra</li>
-<li>Assessora alla Rigenerazione Urbana: Chiara Vernizzi</li>
-<li>Direttore Generale e Segretario Generale: Pasquale Criscuolo</li>
-<li>Dirigente del Settore Pianificazione e Sviluppo del Territorio: arch. Emanuela Montanini</li>
-<li>Gruppo di lavoro incaricato</li>
-<li>Capogruppo: arch. Andreas Faoro</li>
-<li>SIT: arch. Federico Ghirardelli</li>
-<li>QC.VS.2.9</li>
-<li>Parma città dell’energia rinnovabile</li>
-<li>Quadro Conoscitivo (VISION) Scala 1 : 25.000</li>
-<li>Assunzione Adozione Approvazione</li>
-<li>DELIBERA G.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. 241 DEL 12/07/2023 DELIBERA C.C. N. 241 DEL 12/07/2023</li>
-<li>UNLAB</li></ul>
+        <h4>Legenda</h4>
+        <ul><li><span class="color-box" style="background:#009eaf;border-color:#009eaf;"></span>elettrodotti AT-AAT</li>
+<li><span class="color-box" style="background:#000000;border-color:#000000;"></span>rete metanodotti</li>
+<li><span class="color-box" style="background:#10aae2;border-color:#10aae2;"></span>rete metanodotti dismessi</li>
+<li><span class="color-box" style="background:#5cba47;border-color:#5cba47;"></span>stazioni di ricarica elettrica</li>
+<li><span class="color-box" style="background:#fcb315;border-color:#fcb315;"></span>impianti di biomasse, combustibili fossili, geotermici (ARPAE)</li>
+<li><span class="color-box" style="background:#065a6f;border-color:#065a6f;"></span>depuratori</li>
+<li><span class="color-box" style="background:#007393;border-color:#007393;"></span>Sistema fognario</li>
+<li><span class="color-box" style="background:#00828a;border-color:#00828a;"></span>rete elettrica media tensione</li>
+<li><span class="color-box" style="background:#fcb215;border-color:#fcb215;"></span>rete teleriscaldamento</li>
+<li><span class="color-box" style="background:#009eaf;border-color:#009eaf;"></span>cabine elettriche</li>
+<li><span class="color-box" style="background:#ed1c24;border-color:#ed1c24;"></span>impianti fotovoltaici</li>
+<li><span class="color-box" style="background:#231f20;border-color:#231f20;"></span>ospedale</li>
+<li><span class="color-box" style="background:#595a5c;border-color:#595a5c;"></span>fiumi e torrenti</li>
+<li><span class="color-box" style="background:#595a5c;border-color:#595a5c;"></span>corsi d&#x27;acqua</li>
+<li><span class="color-box" style="background:#ffd48e;border-color:#ffd48e;"></span>aree a rischio &quot;isola di calore&quot;</li>
+<li><span class="color-box" style="background:#343434;border-color:#343434;"></span>superfici agricole</li>
+<li><span class="color-box" style="background:#f1f1f1;border-color:#f1f1f1;"></span>VISION</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>PARMA CITTÀ DELL’ENERGIA RINNOVABILE</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>energetico sostenibile del territorio comunale.</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>La mappatura offre una ricognizione sulle linee alta-media tensione della rete elettrica, la presenza di cabine di</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>generazione, le condotte del sistema fognario, i depuratori, gli impianti di biomassa, la rete del teleriscaldamento, gli</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>impianti di produzione fotovoltaica.</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>Oltre a questi vengono individuate quelle parti di città che presentano particolari caratteristiche in termini copertura</li>
+<li><span class="color-box" style="background:#f0f0f0;border-color:#f0f0f0;"></span>del suolo e dei manufatti: esse si differenziano dalle restanti aree della città coma aree a rischio per l’effetto “isola</li>
+<li><span class="color-box" style="background:#f1f1f1;border-color:#f1f1f1;"></span>di calore”. L’impermeabilizzazione e la materialità si pongono come fattori di rischio per la salute umana, ma anche</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>IMPERMEABILIZZAZIONE DEL SUOLO (INDICE)</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>come potenziali aree per l’immagazzinamento di energia pulita per usi civici e non. I tetti degli insediamenti produttivi</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>ospitano molti impianti di pannelli fotovoltaici, specialmente nell’area del quartiere SPIP. Gli impianti produttivi</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>sprovvisti sono ancora molti e sicuramente utilizzare tali superfici consente di produrre energia attraverso fonti</li>
+<li><span class="color-box" style="background:#edeeee;border-color:#edeeee;"></span>rinnovabili evitando di occupare nuovo suolo.</li>
+<li><span class="color-box" style="background:#ededed;border-color:#ededed;"></span>Viene data una ricognizione analitica dell’effetto Albedo in tutto il territorio comunale in modo da riconoscere quelle</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>aree maggiormente a rischio e potenzialmente utili per la produzione di energia.</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>In termini energetici viene data particolare attenzione al tema delle Acque. Viene restituita un’analisi complessiva</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>del grado di impermeabilizzazione dei suoli nel territorio comunale in modo da individuare quelle aree dove attuare</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>in maniera prioritaria le opere di de-impermeabilizzazione in modo da favorire il deflusso delle acque e l’eventuale</li>
+<li><span class="color-box" style="background:#d9dada;border-color:#d9dada;"></span>riutilizzo delle reflue per usi civici e domestici.</li>
+<li><span class="color-box" style="background:#dadbda;border-color:#dadbda;"></span>In ultima analisi viene dato riscontro sul ruolo termo-regolativo operato dalle alberature presenti in ambiente urbano.</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>Un’analisi delle aree a maggior densità di copertura arborea permette di individuare quali aree cittadine godono</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>di uno spazio pubblico maggiormente dotato di alberature e dove probabilmente il micro clima urbano è meglio</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>regolato, soprattutto nei mesi estivi, dalla presenza di naturalità. In termini di presenza del verde l’analisi non prende in</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>considerazione il verde come parco e quindi come area di fruizione, ma piuttosto come presenza vegetativa in grado</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>di migliorare il benessere di aree urbane non necessariamente “verdi”.</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>Si prenda l’esempio del quartiere “Pablo”: il quartiere non ha molte superfici verdi, ma è uno dei quartieri meglio</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>dotati dal punto di vista della presenza arborea. Un indicatore di una qualità micro-climatica dello spazio pubblico.</li>
+<li><span class="color-box" style="background:#ed1f24;border-color:#ed1f24;"></span>ALBEDO (indice)</li>
+<li><span class="color-box" style="background:#c4e8da;border-color:#c4e8da;"></span>Michele Guerra</li>
+<li><span class="color-box" style="background:#4e8b74;border-color:#4e8b74;"></span>Assessora alla Rigenerazione Urbana:</li>
+<li><span class="color-box" style="background:#4e8c74;border-color:#4e8c74;"></span>Chiara Vernizzi</li>
+<li><span class="color-box" style="background:#c9eadd;border-color:#c9eadd;"></span>Direttore Generale e Segretario Generale:</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>arch. Emanuela Montanini, arch. Lucia Sartori, arch. Federica Zatti, arch. Francesca Carluccio,</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>dott.ssa Maria Beatrice Corvi, arch. Antonella Fornari, geom. Alessandra Gatti, arch. Samanta Maccari,</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>arch. Nicole Mariotti, arch. Alessandro Massera, arch. Bianca Pelizza, arch. Beatrice Peri,</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>arch. Patrizia Rota, ing. Devis Sbarzaglia, urb. Edy Zatta</li>
+<li><span class="color-box" style="background:#f1f1f1;border-color:#f1f1f1;"></span>arch. Andreas Faoro</li>
+<li><span class="color-box" style="background:#eaeaea;border-color:#eaeaea;"></span>Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di</li>
+<li><span class="color-box" style="background:#eeeeee;border-color:#eeeeee;"></span>Urbanistica), arch. Raffaella Gambino, arch. Paolo Castelnovi, arch. Fabio Ceci, arch. Federica</li></ul>
       </aside>
     </div>
   </main>
@@ -127,6 +148,8 @@
     var width = 2979.21;
     var height = 3370.39;
     var hasVectors = true;
+    var legendItems = [{"label":"elettrodotti AT-AAT","stroke":"#009eaf"},{"label":"rete metanodotti","stroke":"#000000"},{"label":"rete metanodotti dismessi","stroke":"#10aae2"},{"label":"stazioni di ricarica elettrica","fill":"#5cba47","stroke":"#5cba47"},{"label":"impianti di biomasse, combustibili fossili, geotermici (ARPAE)","fill":"#fcb315","stroke":"#fcb315"},{"label":"depuratori","fill":"#065a6f","stroke":"#065a6f"},{"label":"Sistema fognario","stroke":"#007393"},{"label":"rete elettrica media tensione","stroke":"#00828a"},{"label":"rete teleriscaldamento","stroke":"#fcb215"},{"label":"cabine elettriche","fill":"#009eaf"},{"label":"impianti fotovoltaici","fill":"#ed1c24"},{"label":"ospedale","fill":"#231f20"},{"label":"fiumi e torrenti","fill":"#595a5c"},{"label":"corsi d'acqua","stroke":"#595a5c"},{"label":"aree a rischio \"isola di calore\"","fill":"#ffd48e"},{"label":"superfici agricole","stroke":"#343434"},{"label":"VISION","fill":"#f1f1f1","stroke":"#f1f1f1"},{"label":"PARMA CITTÀ DELL’ENERGIA RINNOVABILE","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"energetico sostenibile del territorio comunale.","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"La mappatura offre una ricognizione sulle linee alta-media tensione della rete elettrica, la presenza di cabine di","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"generazione, le condotte del sistema fognario, i depuratori, gli impianti di biomassa, la rete del teleriscaldamento, gli","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"impianti di produzione fotovoltaica.","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"Oltre a questi vengono individuate quelle parti di città che presentano particolari caratteristiche in termini copertura","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"del suolo e dei manufatti: esse si differenziano dalle restanti aree della città coma aree a rischio per l’effetto “isola","fill":"#f0f0f0","stroke":"#f0f0f0"},{"label":"di calore”. L’impermeabilizzazione e la materialità si pongono come fattori di rischio per la salute umana, ma anche","fill":"#f1f1f1","stroke":"#f1f1f1"},{"label":"IMPERMEABILIZZAZIONE DEL SUOLO (INDICE)","fill":"#ededed","stroke":"#ededed"},{"label":"come potenziali aree per l’immagazzinamento di energia pulita per usi civici e non. I tetti degli insediamenti produttivi","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"ospitano molti impianti di pannelli fotovoltaici, specialmente nell’area del quartiere SPIP. Gli impianti produttivi","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"sprovvisti sono ancora molti e sicuramente utilizzare tali superfici consente di produrre energia attraverso fonti","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"rinnovabili evitando di occupare nuovo suolo.","fill":"#edeeee","stroke":"#edeeee"},{"label":"Viene data una ricognizione analitica dell’effetto Albedo in tutto il territorio comunale in modo da riconoscere quelle","fill":"#ededed","stroke":"#ededed"},{"label":"aree maggiormente a rischio e potenzialmente utili per la produzione di energia.","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"In termini energetici viene data particolare attenzione al tema delle Acque. Viene restituita un’analisi complessiva","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"del grado di impermeabilizzazione dei suoli nel territorio comunale in modo da individuare quelle aree dove attuare","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"in maniera prioritaria le opere di de-impermeabilizzazione in modo da favorire il deflusso delle acque e l’eventuale","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"riutilizzo delle reflue per usi civici e domestici.","fill":"#d9dada","stroke":"#d9dada"},{"label":"In ultima analisi viene dato riscontro sul ruolo termo-regolativo operato dalle alberature presenti in ambiente urbano.","fill":"#dadbda","stroke":"#dadbda"},{"label":"Un’analisi delle aree a maggior densità di copertura arborea permette di individuare quali aree cittadine godono","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"di uno spazio pubblico maggiormente dotato di alberature e dove probabilmente il micro clima urbano è meglio","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"regolato, soprattutto nei mesi estivi, dalla presenza di naturalità. In termini di presenza del verde l’analisi non prende in","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"considerazione il verde come parco e quindi come area di fruizione, ma piuttosto come presenza vegetativa in grado","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"di migliorare il benessere di aree urbane non necessariamente “verdi”.","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"Si prenda l’esempio del quartiere “Pablo”: il quartiere non ha molte superfici verdi, ma è uno dei quartieri meglio","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"dotati dal punto di vista della presenza arborea. Un indicatore di una qualità micro-climatica dello spazio pubblico.","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"ALBEDO (indice)","fill":"#ed1f24"},{"label":"Michele Guerra","fill":"#c4e8da","stroke":"#c4e8da"},{"label":"Assessora alla Rigenerazione Urbana:","fill":"#4e8b74","stroke":"#4e8b74"},{"label":"Chiara Vernizzi","fill":"#4e8c74","stroke":"#4e8c74"},{"label":"Direttore Generale e Segretario Generale:","fill":"#c9eadd","stroke":"#c9eadd"},{"label":"arch. Emanuela Montanini, arch. Lucia Sartori, arch. Federica Zatti, arch. Francesca Carluccio,","fill":"#eeeeee","stroke":"#eeeeee"},{"label":"dott.ssa Maria Beatrice Corvi, arch. Antonella Fornari, geom. Alessandra Gatti, arch. Samanta Maccari,","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"arch. Nicole Mariotti, arch. Alessandro Massera, arch. Bianca Pelizza, arch. Beatrice Peri,","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"arch. Patrizia Rota, ing. Devis Sbarzaglia, urb. Edy Zatta","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"arch. Andreas Faoro","fill":"#f1f1f1","stroke":"#f1f1f1"},{"label":"Tombolan Associati), ing. Alberto Mazzucchelli (MPMA), arch. Luca Pagliettini (Collettivo di","fill":"#eaeaea","stroke":"#eaeaea"},{"label":"Urbanistica), arch. Raffaella Gambino, arch. Paolo Castelnovi, arch. Fabio Ceci, arch. Federica","fill":"#eeeeee","stroke":"#eeeeee"}];
+    var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
     map.fitBounds(bounds);
@@ -134,6 +157,58 @@
     var rasterLayer = L.imageOverlay('map.webp', bounds, { opacity: hasVectors ? 0.55 : 1.0 }).addTo(map);
     var overlays = { "Tavola Completa (Raster)": rasterLayer };
     var ctrl = L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+
+    function parseCssColorToRgb(col) {
+      if (!col || col === 'none') return null;
+      var s = col.trim().toLowerCase();
+      if (s[0] === '#') {
+        if (s.length === 4) {
+          return [parseInt(s[1]+s[1], 16), parseInt(s[2]+s[2], 16), parseInt(s[3]+s[3], 16)];
+        }
+        if (s.length >= 7) {
+          return [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+        }
+      }
+      var m = s.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+      if (m) return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+      return null;
+    }
+
+    function rgbDistance(a, b) {
+      if (!a || !b) return 999;
+      var dr = a[0] - b[0], dg = a[1] - b[1], db = a[2] - b[2];
+      return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
+
+    function lookupLegendMeaning(items, p) {
+      if (!items || !items.length) return null;
+      var fRgb = parseCssColorToRgb(p.fill);
+      var sRgb = parseCssColorToRgb(p.stroke);
+      if (fRgb && sRgb) {
+        var bestExact = null, exactDist = 18;
+        items.forEach(function(it) {
+          var ifRgb = parseCssColorToRgb(it.fill), isRgb = parseCssColorToRgb(it.stroke);
+          if (ifRgb && isRgb) {
+            var d = rgbDistance(fRgb, ifRgb) + rgbDistance(sRgb, isRgb);
+            if (d < exactDist) { exactDist = d; bestExact = it.label; }
+          }
+        });
+        if (bestExact) return { exact: bestExact };
+      }
+      function matchSingle(rgb, prefKey, altKey) {
+        if (!rgb) return null;
+        var best = null, bestD = 28;
+        items.forEach(function(it) {
+          var d = rgbDistance(rgb, parseCssColorToRgb(it[prefKey] || it[altKey]));
+          if (d < bestD) { bestD = d; best = it.label; }
+        });
+        return best;
+      }
+      var fLabel = matchSingle(fRgb, 'fill', 'stroke');
+      var sLabel = matchSingle(sRgb, 'stroke', 'fill');
+      if (!fLabel && !sLabel) return null;
+      return { fillLabel: fLabel, strokeLabel: sLabel };
+    }
 
     if (hasVectors) {
       fetch('vectors.geojson')
@@ -152,12 +227,20 @@
             },
             onEachFeature: function(f, layer) {
               layer.on({
+                click: function(e) {
+                  L.DomEvent.stopPropagation(e);
+                  lockedProps = f.properties || {};
+                  showProps(lockedProps);
+                },
                 mouseover: function(e) {
                   var l = e.target;
                   l.setStyle({ color: '#ffcc00', weight: 3, fillOpacity: 0.85 });
                   showProps(f.properties || {});
                 },
-                mouseout: function(e) { vecLayer.resetStyle(e.target); }
+                mouseout: function(e) {
+                  vecLayer.resetStyle(e.target);
+                  if (lockedProps) showProps(lockedProps);
+                }
               });
             }
           }).addTo(map);
@@ -169,6 +252,18 @@
     function showProps(p) {
       document.getElementById('info-help').style.display = 'none';
       document.getElementById('info-content').style.display = 'block';
+      var res = lookupLegendMeaning(legendItems, p);
+      var meaning = 'Elemento cartografico (vedi legenda)';
+      if (res) {
+        if (res.exact) meaning = res.exact;
+        else if (res.fillLabel && res.strokeLabel && res.fillLabel !== res.strokeLabel) {
+          meaning = 'Riempimento: ' + res.fillLabel + ' | Tratto: ' + res.strokeLabel;
+        } else {
+          meaning = res.fillLabel || res.strokeLabel;
+        }
+      }
+      document.getElementById('prop-meaning').textContent = meaning;
+      document.getElementById('prop-meaning-box').style.backgroundColor = p.fill || p.stroke || 'transparent';
       document.getElementById('prop-fill').textContent = p.fill || 'Nessuno';
       document.getElementById('prop-fill-box').style.backgroundColor = p.fill || 'transparent';
       document.getElementById('prop-stroke').textContent = p.stroke || 'Nessuno';
