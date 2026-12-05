@@ -41,6 +41,23 @@
         font-size: 0.9em;
         margin-bottom: 15px;
       }
+      .legend-swatches {
+        list-style: none;
+        padding-left: 0;
+      }
+      .legend-swatches li {
+        margin: 6px 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .legend-swatches .color-box {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border: 1px solid #333333;
+        flex-shrink: 0;
+      }
       @media only screen and (max-width: 600px) {
         #map {
           height: 400px;
@@ -83,12 +100,16 @@
 </section>
 <hr/>
 <section id="dati-accessibili">
-<h3>Legenda e Informazioni</h3>
-<ul>
-<li><strong>Nucleo storico (Centro Storico)</strong>: il tessuto antico romano, medievale e ducale.</li>
-<li><strong>Espansione ottocentesca e primo Novecento</strong>: le prime cinture oltre le mura abbattute.</li>
-<li><strong>Quartieri del secondo dopoguerra</strong>: i quartieri residenziali popolari e le aree industriali storiche.</li>
-<li><strong>Tessuti contemporanei</strong>: insediamenti recenti e aree commerciali periurbane.</li>
+<h3>Legenda &mdash; Crescita della citt&agrave; (soglie storiche)</h3>
+<ul class="legend-swatches">
+<li><span class="color-box" style="background:#8d4b37;border-color:#8d4b37;"></span><strong>1887</strong></li>
+<li><span class="color-box" style="background:#b25932;border-color:#b25932;"></span><strong>1938</strong></li>
+<li><span class="color-box" style="background:#df6c27;border-color:#df6c27;"></span><strong>1950</strong></li>
+<li><span class="color-box" style="background:#fcb215;border-color:#fcb215;"></span><strong>1956-63</strong></li>
+<li><span class="color-box" style="background:#f4d09d;border-color:#f4d09d;"></span><strong>1969-74</strong></li>
+<li><span class="color-box" style="background:#d7bd9f;border-color:#d7bd9f;"></span><strong>1989</strong></li>
+<li><span class="color-box" style="background:#ffe9c3;border-color:#ffe9c3;"></span><strong>2001</strong></li>
+<li><span class="color-box" style="background:rgba(219,33,40,0.25);border-color:#db2128;border-width:2px;"></span><strong>Citt&agrave; edificata - Ortofoto 2018</strong></li>
 </ul>
 <h4>Comuni limitrofi visualizzati sulla carta:</h4>
 <p class="municipalities-list" style="background-color: #f9f9f9; padding: 10px; border-radius: 5px;">
@@ -97,14 +118,14 @@
 </section>
 </main>
 <script>
-      // Real dimensions of the map image
-      var imgW = 6207;
-      var imgH = 7022;
+      // PDF point dimensions matching vectors.geojson coordinate space
+      var imgW = 2979.21;
+      var imgH = 3370.39;
 
-      // Initialize the Leaflet map with a simple coordinate system (pixels)
+      // Initialize the Leaflet map with a simple coordinate system (PDF points)
       var map = L.map('map', {
         crs: L.CRS.Simple,
-        minZoom: -4,
+        minZoom: -3,
         maxZoom: 2,
         zoomSnap: 0.5,
         zoomDelta: 0.5
@@ -180,7 +201,15 @@
         var vLayer = L.geoJSON(data, {
           style: function(f){
             var p = f.properties || {};
-            return { fillColor: p.fill || p.stroke || '#445566', fillOpacity: p.fill ? 0.55 : 0, color: p.stroke || p.fill || '#445566', weight: Math.max(1, p.w || 1.5), opacity: 0.85 };
+            var fillFactor = (typeof p.fo === 'number') ? p.fo : 0.6;
+            var hasStroke = Boolean(p.stroke);
+            return {
+              fillColor: p.fill || p.stroke || '#996633',
+              fillOpacity: p.fill ? fillFactor : 0,
+              color: p.stroke || p.fill || '#996633',
+              weight: hasStroke ? Math.max(0.6, p.w || 1.2) : 0.5,
+              opacity: hasStroke ? 0.9 : 0.65
+            };
           },
           onEachFeature: function(f, layer){
             layer.on('click', function(e){

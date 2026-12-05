@@ -550,12 +550,14 @@
               var p = feat.properties || {};
               var strokeCol = p.stroke || p.fill || meta.defaultColor;
               var fillCol = p.fill || meta.defaultColor;
+              var fillFactor = (typeof p.fo === 'number') ? p.fo : 0.75;
+              var hasStroke = Boolean(p.stroke);
               return {
                 fillColor: fillCol,
-                fillOpacity: p.fill ? entry.opacity * 0.75 : 0,
+                fillOpacity: p.fill ? entry.opacity * fillFactor : 0,
                 color: strokeCol,
-                weight: Math.max(1.2, p.w || 1.6),
-                opacity: Math.min(1, entry.opacity + 0.15)
+                weight: hasStroke ? Math.max(0.6, p.w || 1.4) : 0.5,
+                opacity: hasStroke ? Math.min(1, entry.opacity + 0.15) : Math.min(0.85, entry.opacity * 0.6)
               };
             },
             onEachFeature: function(feat, layer) {
@@ -591,9 +593,11 @@
       if (!entry.vectorLayer) return;
       entry.vectorLayer.eachLayer(function(l) {
         var p = (l.feature && l.feature.properties) || {};
+        var fillFactor = (typeof p.fo === 'number') ? p.fo : 0.75;
+        var hasStroke = Boolean(p.stroke);
         l.setStyle({
-          fillOpacity: p.fill ? entry.opacity * 0.75 : 0,
-          opacity: Math.min(1, entry.opacity + 0.15)
+          fillOpacity: p.fill ? entry.opacity * fillFactor : 0,
+          opacity: hasStroke ? Math.min(1, entry.opacity + 0.15) : Math.min(0.85, entry.opacity * 0.6)
         });
       });
     }

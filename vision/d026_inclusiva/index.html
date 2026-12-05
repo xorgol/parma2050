@@ -184,12 +184,14 @@
           var vecLayer = L.geoJSON(data, {
             style: function(f) {
               var p = f.properties || {};
+              var fillFactor = (typeof p.fo === 'number') ? p.fo : 0.6;
+              var hasStroke = Boolean(p.stroke);
               return {
                 fillColor: p.fill || p.stroke || '#229999',
-                fillOpacity: p.fill ? 0.6 : 0,
+                fillOpacity: p.fill ? fillFactor : 0,
                 color: p.stroke || p.fill || '#229999',
-                weight: Math.max(1, p.w || 1.5),
-                opacity: 0.9
+                weight: hasStroke ? Math.max(0.6, p.w || 1.2) : 0.5,
+                opacity: hasStroke ? 0.9 : 0.65
               };
             },
             onEachFeature: function(f, layer) {

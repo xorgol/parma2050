@@ -85,8 +85,12 @@
         </div>
         <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
         <h4>Legenda</h4>
-        <ul><li><span class="color-box" style="background:#f5c0d8;border-color:#a62285;"></span>1949-1963 INA</li>
+        <ul><li><span class="color-box" style="background:#fbf8c0;border-color:#f6ec14;"></span>1855-1920</li>
+<li><span class="color-box" style="background:#9ebbd8;border-color:#064c74;"></span>1920-1940</li>
+<li><span class="color-box" style="background:#ffd37f;border-color:#fba919;"></span>1945-1955</li>
+<li><span class="color-box" style="background:#f5c0d8;border-color:#a62285;"></span>1949-1963 INA</li>
 <li><span class="color-box" style="background:#dc7db3;border-color:#72164e;"></span>1949-1963 INA CASA ATTREZZATURE</li>
+<li><span class="color-box" style="background:#9ed6c1;border-color:#448970;"></span>1955-1965</li>
 <li><span class="color-box" style="background:#2f4b81;border-color:#c2d1eb;"></span>1963-1973 GESCAL</li></ul>
       </aside>
     </div>
@@ -95,7 +99,7 @@
     var width = 2979.21;
     var height = 3370.39;
     var hasVectors = true;
-    var legendItems = [{"label":"1949-1963 INA","fill":"#f5c0d8","stroke":"#a62285"},{"label":"1949-1963 INA CASA ATTREZZATURE","fill":"#dc7db3","stroke":"#72164e"},{"label":"1963-1973 GESCAL","fill":"#2f4b81","stroke":"#c2d1eb"}];
+    var legendItems = [{"label":"1855-1920","fill":"#fbf8c0","stroke":"#f6ec14"},{"label":"1920-1940","fill":"#9ebbd8","stroke":"#064c74"},{"label":"1945-1955","fill":"#ffd37f","stroke":"#fba919"},{"label":"1949-1963 INA","fill":"#f5c0d8","stroke":"#a62285"},{"label":"1949-1963 INA CASA ATTREZZATURE","fill":"#dc7db3","stroke":"#72164e"},{"label":"1955-1965","fill":"#9ed6c1","stroke":"#448970"},{"label":"1963-1973 GESCAL","fill":"#2f4b81","stroke":"#c2d1eb"}];
     var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
@@ -164,12 +168,14 @@
           var vecLayer = L.geoJSON(data, {
             style: function(f) {
               var p = f.properties || {};
+              var fillFactor = (typeof p.fo === 'number') ? p.fo : 0.6;
+              var hasStroke = Boolean(p.stroke);
               return {
                 fillColor: p.fill || p.stroke || '#aa4433',
-                fillOpacity: p.fill ? 0.6 : 0,
+                fillOpacity: p.fill ? fillFactor : 0,
                 color: p.stroke || p.fill || '#aa4433',
-                weight: Math.max(1, p.w || 1.5),
-                opacity: 0.9
+                weight: hasStroke ? Math.max(0.6, p.w || 1.2) : 0.5,
+                opacity: hasStroke ? 0.9 : 0.65
               };
             },
             onEachFeature: function(f, layer) {

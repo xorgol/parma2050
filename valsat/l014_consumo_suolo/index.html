@@ -94,13 +94,18 @@
 <li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>regionale, aggiornamento 2021)</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>% rispetto alla ST</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>variazione sul periodo</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>1853</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>2,19%</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>1976</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>13,43%</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>513,81%</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>1994</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>19,28%</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>781,14%</li>
+<li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>2008</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>24,18%</li>
 <li><span class="color-box" style="background:#cccccc;border-color:#cccccc;"></span>25,46%</li>
+<li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>2021</li>
 <li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>27,40%</li>
 <li><span class="color-box" style="background:#d4d4d4;border-color:#d4d4d4;"></span>13,29%</li></ul>
       </aside>
@@ -110,7 +115,7 @@
     var width = 2978.99;
     var height = 3370.51;
     var hasVectors = false;
-    var legendItems = [{"label":"suoli urbanizzati 1853","fill":"#343434"},{"label":"suoli urbanizzati 1976","fill":"#4e4e4e"},{"label":"suoli urbanizzati 1994","fill":"#828282"},{"label":"suoli urbanizzati 2008","fill":"#ffaa00"},{"label":"suoli urbanizzati 2021","fill":"#ffd37f"},{"label":"dinamiche consumo di suolo urbano ( dato uso del suolo","fill":"#d4d4d4"},{"label":"regionale, aggiornamento 2021)","fill":"#d4d4d4"},{"label":"% rispetto alla ST","fill":"#cccccc","stroke":"#cccccc"},{"label":"variazione sul periodo","fill":"#cccccc","stroke":"#cccccc"},{"label":"2,19%","fill":"#cccccc","stroke":"#cccccc"},{"label":"13,43%","fill":"#cccccc","stroke":"#cccccc"},{"label":"513,81%","fill":"#cccccc","stroke":"#cccccc"},{"label":"19,28%","fill":"#cccccc","stroke":"#cccccc"},{"label":"781,14%","fill":"#cccccc","stroke":"#cccccc"},{"label":"24,18%","fill":"#cccccc","stroke":"#cccccc"},{"label":"25,46%","fill":"#cccccc","stroke":"#cccccc"},{"label":"27,40%","fill":"#d4d4d4"},{"label":"13,29%","fill":"#d4d4d4"}];
+    var legendItems = [{"label":"suoli urbanizzati 1853","fill":"#343434"},{"label":"suoli urbanizzati 1976","fill":"#4e4e4e"},{"label":"suoli urbanizzati 1994","fill":"#828282"},{"label":"suoli urbanizzati 2008","fill":"#ffaa00"},{"label":"suoli urbanizzati 2021","fill":"#ffd37f"},{"label":"dinamiche consumo di suolo urbano ( dato uso del suolo","fill":"#d4d4d4"},{"label":"regionale, aggiornamento 2021)","fill":"#d4d4d4"},{"label":"% rispetto alla ST","fill":"#cccccc","stroke":"#cccccc"},{"label":"variazione sul periodo","fill":"#cccccc","stroke":"#cccccc"},{"label":"1853","fill":"#cccccc","stroke":"#cccccc"},{"label":"2,19%","fill":"#cccccc","stroke":"#cccccc"},{"label":"1976","fill":"#cccccc","stroke":"#cccccc"},{"label":"13,43%","fill":"#cccccc","stroke":"#cccccc"},{"label":"513,81%","fill":"#cccccc","stroke":"#cccccc"},{"label":"1994","fill":"#cccccc","stroke":"#cccccc"},{"label":"19,28%","fill":"#cccccc","stroke":"#cccccc"},{"label":"781,14%","fill":"#cccccc","stroke":"#cccccc"},{"label":"2008","fill":"#cccccc","stroke":"#cccccc"},{"label":"24,18%","fill":"#cccccc","stroke":"#cccccc"},{"label":"25,46%","fill":"#cccccc","stroke":"#cccccc"},{"label":"2021","fill":"#d4d4d4"},{"label":"27,40%","fill":"#d4d4d4"},{"label":"13,29%","fill":"#d4d4d4"}];
     var lockedProps = null;
     var map = L.map('map', { crs: L.CRS.Simple, minZoom: -3, maxZoom: 3, zoomSnap: 0.5, renderer: L.canvas({ padding: 0.5 }) });
     var bounds = [[0, 0], [height, width]];
@@ -179,12 +184,14 @@
           var vecLayer = L.geoJSON(data, {
             style: function(f) {
               var p = f.properties || {};
+              var fillFactor = (typeof p.fo === 'number') ? p.fo : 0.6;
+              var hasStroke = Boolean(p.stroke);
               return {
                 fillColor: p.fill || p.stroke || '#cc4433',
-                fillOpacity: p.fill ? 0.6 : 0,
+                fillOpacity: p.fill ? fillFactor : 0,
                 color: p.stroke || p.fill || '#cc4433',
-                weight: Math.max(1, p.w || 1.5),
-                opacity: 0.9
+                weight: hasStroke ? Math.max(0.6, p.w || 1.2) : 0.5,
+                opacity: hasStroke ? 0.9 : 0.65
               };
             },
             onEachFeature: function(f, layer) {

@@ -110,7 +110,7 @@
       "rasterUrl": "temi/tessuti/tessuti.webp",
       "vectorUrl": "temi/tessuti/vectors.geojson",
       "isVector": true,
-      "featureCount": 3231,
+      "featureCount": 2842,
       "width": 2979.21,
       "height": 3370.39,
       "mapFrame": [
@@ -133,6 +133,34 @@
       "officialPdfUrl": "https://pianificazioneterritoriale.comune.parma.it/Handlers/Document.ashx?id=3a1d79fb-f387-426e-9748-03016c33a283&tipo=ord",
       "officialPdfKind": "pdf",
       "legend": [
+        {
+          "label": "1887",
+          "fill": "#8d4b37"
+        },
+        {
+          "label": "1938",
+          "fill": "#b25932"
+        },
+        {
+          "label": "1950",
+          "fill": "#df6c27"
+        },
+        {
+          "label": "1956-63",
+          "fill": "#fcb215"
+        },
+        {
+          "label": "1969-74",
+          "fill": "#f4d09d"
+        },
+        {
+          "label": "1989",
+          "fill": "#d7bd9f"
+        },
+        {
+          "label": "2001",
+          "fill": "#ffe9c3"
+        },
         {
           "label": "Città edificata - Ortofoto 2018",
           "stroke": "#db2128"
@@ -4632,6 +4660,21 @@
       "officialPdfKind": "pdf",
       "legend": [
         {
+          "label": "1855-1920",
+          "fill": "#fbf8c0",
+          "stroke": "#f6ec14"
+        },
+        {
+          "label": "1920-1940",
+          "fill": "#9ebbd8",
+          "stroke": "#064c74"
+        },
+        {
+          "label": "1945-1955",
+          "fill": "#ffd37f",
+          "stroke": "#fba919"
+        },
+        {
           "label": "1949-1963 INA",
           "fill": "#f5c0d8",
           "stroke": "#a62285"
@@ -4640,6 +4683,11 @@
           "label": "1949-1963 INA CASA ATTREZZATURE",
           "fill": "#dc7db3",
           "stroke": "#72164e"
+        },
+        {
+          "label": "1955-1965",
+          "fill": "#9ed6c1",
+          "stroke": "#448970"
         },
         {
           "label": "1963-1973 GESCAL",
@@ -9542,7 +9590,17 @@
           "stroke": "#cccccc"
         },
         {
+          "label": "1853",
+          "fill": "#cccccc",
+          "stroke": "#cccccc"
+        },
+        {
           "label": "2,19%",
+          "fill": "#cccccc",
+          "stroke": "#cccccc"
+        },
+        {
+          "label": "1976",
           "fill": "#cccccc",
           "stroke": "#cccccc"
         },
@@ -9557,12 +9615,22 @@
           "stroke": "#cccccc"
         },
         {
+          "label": "1994",
+          "fill": "#cccccc",
+          "stroke": "#cccccc"
+        },
+        {
           "label": "19,28%",
           "fill": "#cccccc",
           "stroke": "#cccccc"
         },
         {
           "label": "781,14%",
+          "fill": "#cccccc",
+          "stroke": "#cccccc"
+        },
+        {
+          "label": "2008",
           "fill": "#cccccc",
           "stroke": "#cccccc"
         },
@@ -9575,6 +9643,10 @@
           "label": "25,46%",
           "fill": "#cccccc",
           "stroke": "#cccccc"
+        },
+        {
+          "label": "2021",
+          "fill": "#d4d4d4"
         },
         {
           "label": "27,40%",
